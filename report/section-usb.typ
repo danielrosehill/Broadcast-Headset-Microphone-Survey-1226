@@ -1,10 +1,11 @@
 // Section: USB vs XLR vs 3.5 mm. Detail and sources: docs/analysis-usb-vs-xlr.md
+#import "style.typ": *
 #let usb-section(incat, short, np) = [
 = USB, XLR or 3.5 mm: can you get flat audio without an interface?
 
 Full detail and sources: `docs/analysis-usb-vs-xlr.md`. *[I]* marks a claim that is inferred, not confirmed by a source.
 
-#block(fill: rgb("#e8f1fb"), inset: 8pt, radius: 3pt, width: 100%)[
+#callout(label: "Bottom line")[
   - *Unprocessed USB is possible, but the operating system is usually the problem, not the headset.* No on-board DSP is documented for Audio-Technica's USB StreamSets (absence inferred: the manual wasn't read in full). On Android, record with the `UNPROCESSED` audio source (no AGC, high-pass or echo cancellation; if a phone doesn't support it, it quietly falls back to `DEFAULT`) or `VOICE_RECOGNITION` (noise suppression off). Never use `VOICE_COMMUNICATION`, the call path with AGC and echo cancellation. On Windows, request raw mode or turn off "audio enhancements" for the device. Vendor layers (MaxxAudio and the like) can switch processing back on.
   - *Bit depth isn't the bottleneck; the analogue front end is.* 16-bit already gives about 96 dB of dynamic range, beyond what a headset capsule delivers. A hot electret (A-T StreamSets, about 6 mV/Pa) suits a built-in USB converter. A low-output dynamic (Sennheiser HMD, 0.4 mV/Pa) needs about 55–60 dB of clean gain. That favours XLR into a good interface, or an inline booster such as the Cloudlifter CL-1 (about +25 dB, runs on phantom power, dynamic mics only).
   - *No head-worn unit offers both USB and XLR.* Audio-Technica sells the analogue (XLR) and USB StreamSets as separate products.

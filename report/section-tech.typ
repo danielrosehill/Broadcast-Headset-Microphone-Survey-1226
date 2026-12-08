@@ -1,4 +1,5 @@
 // Section: capsule technology, performance ceiling, desk-mic comparison. Detail and sources: docs/analysis-technology.md
+#import "style.typ": *
 #let tech-section(incat, short, np) = [
 = Technology: what fits on a boom, and how good can it get?
 
@@ -60,7 +61,7 @@ Most broadcast headsets publish no self-noise figure. AKG's HSD dynamics list 15
   table.hline(stroke: 0.6pt),
 )
 
-#block(fill: rgb("#e8f1fb"), inset: 8pt, radius: 3pt, width: 100%)[
+#callout(label: "Verdict", hot: true)[
   *Verdict [I]:* on paper, yes, at least for the Q2U. The best condenser broadcast headsets match the AT2020's bandwidth and come within about 2–6 dB of its self-noise. The capsule's position decides it: at 2.5 cm instead of 30 cm, the voice arrives about *21 dB louder* (20·log₁₀ 12) while the room stays the same. That outweighs the noise gap and gives *less* room sound than a desk mic in an untreated room. A headset also keeps the mic-to-mouth distance constant while you move, which a desk mic can't.
 
   *Where it falls short:* breath and plosives (the capsule sits in the airflow), boom and cable thumps, tone shifts if the boom moves between sessions, and bass tilt on directional capsules. Mainstream audiobook guidance still recommends a cardioid desk mic, and *no documented use of headset mics for TTS datasets was found*.

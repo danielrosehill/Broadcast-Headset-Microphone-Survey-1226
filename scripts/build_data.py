@@ -177,7 +177,16 @@ def price_grade(usd):
     """5 = most affordable."""
     if usd is None:
         return None
-    return 5 if usd < 150 else 4 if usd < 300 else 3 if usd < 450 else 2 if usd < 600 else 1
+    return 5 if usd < 200 else 4 if usd < 300 else 3 if usd < 400 else 2 if usd < 500 else 1
+
+
+BANDS = ["Under $200", "$200–299", "$300–399", "$400–499", "$500 and up"]
+
+
+def band(usd):
+    if usd is None:
+        return None
+    return BANDS[0] if usd < 200 else BANDS[1] if usd < 300 else BANDS[2] if usd < 400 else BANDS[3] if usd < 500 else BANDS[4]
 
 
 # Reference desk mics: graded with the same rubric. Specs: docs/analysis-technology.md (Samson page; SoundGuys/A-T datasheet).
@@ -197,6 +206,15 @@ for m in out:
     m["price_grade"] = price_grade(m["price_usd"])
     m["parity"] = [] if m["quality_points"] is None else [r["model"].split(" (")[0] for r in REFERENCES if m["quality_points"] >= r["quality_points"]]
 
+for m in out:
+    m["price_band"] = band(m["price_usd"]) if m["in_category"] else None
+    m["best_in_band"] = False
+for b in BANDS:
+    cands = [m for m in out if m["price_band"] == b and m["quality_points"] is not None]
+    if cands:
+        best = sorted(cands, key=lambda m: (-m["quality_points"], m["price_usd"]))[0]
+        best["best_in_band"] = True
+
 # Pareto frontier over in-category, priced models: no other model is at least as good for no more money.
 priced = [m for m in out if m["in_category"] and m["price_usd"] is not None and m["quality_points"] is not None]
 for m in out:
@@ -205,6 +223,34 @@ for m in out:
         and (o["quality_points"] > m["quality_points"] or o["price_usd"] < m["price_usd"]) for o in priced)
 
 meta = json.loads((root / "data/meta.json").read_text())
-(root / "data/all.json").write_text(json.dumps({"generated_from": "data/headsets/*.json", "checked": meta["checked"], "references": REFERENCES,
+(root / "data/all.json").write_text(json.dumps({"generated_from": "data/headsets/*.json", "checked": meta["checked"], "references": REFERENCES, "bands": BANDS,
                                                  "models": out}, indent=1, ensure_ascii=False))
 print(f"{len(out)} models -> data/all.json")
+
+
+# ---------- raw records, flattened for the PDF appendix ----------
+def flatten(o, path=""):
+    """[[dotted.key, value], ...]; lists of scalars are joined, lists of objects are numbered."""
+    if isinstance(o, dict):
+        rows = []
+        for k, v in o.items():
+            if k not in ("sources", "$comment"):
+                rows += flatten(v, f"{path}.{k}" if path else k)
+        return rows
+    if isinstance(o, list) and any(isinstance(x, dict) for x in o):
+        rows = []
+        for i, x in enumerate(o):
+            rows += flatten(x, f"{path}[{i + 1}]")
+        return rows
+    if o is None or o == "" or o == []:
+        return []
+    return [[path, ", ".join(map(str, o)) if isinstance(o, list) else str(o)]]
+
+
+raw = []
+for f in sorted((root / "data/headsets").glob("*.json")):
+    d = json.loads(f.read_text())
+    raw.append({"file": f.name, "model": d.get("model", f.stem), "manufacturer": d.get("manufacturer", ""),
+                "in_category": d.get("in_category") is not False, "fields": flatten(d),
+                "sources": [[x.get("what", ""), x.get("url", ""), x.get("accessed", "")] for x in d.get("sources") or [] if isinstance(x, dict)]})
+(root / "data/raw-flat.json").write_text(json.dumps(raw, indent=1, ensure_ascii=False))

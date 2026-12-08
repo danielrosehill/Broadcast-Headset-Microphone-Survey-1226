@@ -6,8 +6,8 @@
 #let c-xlr = rgb("#257de0")
 #let c-usb = rgb("#f47230")
 #let c-35 = rgb("#00b894")
-#let ink = rgb("#191919")
-#let ink2 = rgb("#666666")
+#import "style.typ": *
+#let ink2 = mute
 #let grid-c = luma(225)
 
 #let conn-group(m) = if m.connector == "USB" { "usb" } else if m.connector.starts-with("3.5") { "35" } else { "xlr" }
@@ -26,8 +26,7 @@
   })
 }
 
-#let overview(models, refs, short, np) = {
-  set heading(numbering: none)
+#let glance(models, refs, short, np) = {
   let incat = models.filter(m => m.in_category)
   let graded = incat.filter(m => m.quality_points != none)
   let plotted = graded.filter(m => m.price_usd != none)
@@ -35,14 +34,13 @@
   let at2020 = refs.at(1).quality_points
   let q2u = refs.at(0).quality_points
 
-  [= At a glance: quality, price and value]
 
   // ---- stat tiles ----
-  let tile(big, label) = box(width: 100%, inset: 9pt, radius: 4pt, fill: luma(246))[
-    #text(22pt, weight: "bold", fill: ink, big) \
+  let tile(big, label) = box(width: 100%, inset: 9pt, fill: wash, stroke: (top: 2pt + main))[
+    #text(font: monos, size: 20pt, weight: "bold", fill: main, big) \
     #text(8.5pt, fill: ink2, label)
   ]
-  grid(columns: (1fr, 1fr, 1fr, 1fr), column-gutter: 8pt,
+  grid(columns: (1fr, 1fr), column-gutter: 8pt, row-gutter: 8pt,
     tile(str(incat.len()), [in-category headsets graded from published mic specs]),
     tile(str(graded.filter(m => m.quality_points >= at2020).len()), [reach *AT2020 parity* on paper (grade 5)]),
     tile(str(graded.filter(m => m.quality_points >= q2u).len()), [reach *Samson Q2U parity* on paper (grade 4+)]),
@@ -51,15 +49,14 @@
   v(6pt)
 
   // ---- Pareto chart ----
-  let W = 24cm
-  let H = 6.6cm
+  let W = 15.2cm
+  let H = 7.2cm
   let xmax = 700
   let ymax = 4.2
   let px(usd) = usd / xmax * W
   let py(q) = H - q / ymax * H
 
-  [== Mic quality vs price: which headsets give the most for the money?]
-  text(8.5pt, fill: ink2)[Quality points (0–4) from the published spec sheet (see the rubric below); price is the US list price, or one dated US street listing when no list price exists. A headset is *on the frontier* when no other headset scores at least as high for less money. Diamonds are the desk-mic references. #(incat.len() - plotted.len()) in-category models have no US price or no published response and are left off the chart (see the scorecard).]
+  text(8.5pt, fill: ink2)[Quality points (0–4) from the published spec sheet (rubric in section 4); price is the US list price, or one dated US street listing when no list price exists. A headset is *on the frontier* when no other headset scores at least as high for less money. Diamonds are the desk-mic references. #(incat.len() - plotted.len()) in-category models have no US price or no published response and are left off the chart (see the scorecard).]
   v(4pt)
   let chart = box(width: W, height: H)[
     // grid + y labels
@@ -110,34 +107,37 @@
 
   v(4pt)
   pad(left: 34pt, bottom: 26pt, chart)
-  block(fill: rgb("#e8f1fb"), inset: 8pt, radius: 3pt, width: 100%, text(9pt)[
+  callout(label: "Reading the chart", hot: true, text(9.5pt)[
     *Reading it.* On published specs, value tops out early. The *Audio-Technica ATH-M20xSTS* (US\$99) already matches the Samson Q2U on paper. The *AKG HSC 271* (about US\$270) is the cheapest headset at AT2020 level. Everything above US\$300 buys durability, isolation, headphone quality or broadcast-standard connectors, not a better mic spec. *[I]* The grades come from spec sheets, which manufacturers measure differently. They rank what is published, not how each mic sounds.
   ])
 
-  // ---- rubric ----
-  [== How the grades are computed]
-  grid(columns: (1fr, 1fr), column-gutter: 14pt, text(8.5pt)[
+}
+
+#let rubric(refs) = {
+  grid(columns: (1fr, 1fr), column-gutter: 14pt, text(9pt)[
     *Quality points (0–4)* come only from published mic specs:
     - *Top end (0–2):* ≥18 kHz = 2 · ≥15 kHz = 1.5 · ≥12 kHz = 1 · ≥10 kHz = 0.5
     - *Low end (0–1):* ≤50 Hz = 1 · ≤100 Hz = 0.5
     - *Output (0.25–1):* ≥10 mV/Pa = 1 · ≥4 = 0.75 · ≥1 = 0.5 · lower or unpublished = 0.25 (low output needs more clean gain)
     *Quality grade* = 1 + whole points (max 5). A model with no published frequency response is *not gradable* rather than guessed.
-  ], text(8.5pt)[
-    *Desk-mic parity:* the references are graded with the same rubric. Samson Q2U (dynamic, 50 Hz–15 kHz, ≈2 mV/Pa) = #refs.at(0).quality_points points, grade #refs.at(0).quality_grade. AT2020 (condenser, 20 Hz–20 kHz, 14.1 mV/Pa) = #refs.at(1).quality_points points, grade #refs.at(1).quality_grade. A headset "should achieve parity" when it scores at least as many points. Self-noise isn't scored because most headsets don't publish it; see section 7 for how that changes the picture.
+  ], text(9pt)[
+    *Desk-mic parity:* the references are graded with the same rubric. Samson Q2U (dynamic, 50 Hz–15 kHz, ≈2 mV/Pa) = #refs.at(0).quality_points points, grade #refs.at(0).quality_grade. AT2020 (condenser, 20 Hz–20 kHz, 14.1 mV/Pa) = #refs.at(1).quality_points points, grade #refs.at(1).quality_grade. A headset "should achieve parity" when it scores at least as many points. Self-noise isn't scored because most headsets don't publish it; the Technology section covers how that changes the picture.
 
-    *Price grade (5 = most affordable):* <\$150 = 5 · <\$300 = 4 · <\$450 = 3 · <\$600 = 2 · \$600+ = 1. Reference prices are approximate US street prices (2026-12-08).
+    *Price grade (5 = most affordable):* <\$200 = 5 · \$200–299 = 4 · \$300–399 = 3 · \$400–499 = 2 · \$500+ = 1. Reference prices are approximate US street prices (2026-12-08).
   ])
 
-  // ---- scorecard ----
-  [== Scorecard]
+}
+
+#let scorecard(models, short, np) = {
+  let incat = models.filter(m => m.in_category)
   let rows = incat.sorted(key: m => (if m.quality_points == none { 99 } else { -m.quality_points }, if m.price_usd == none { 99999 } else { m.price_usd }))
   table(
     columns: (auto, auto, auto, auto, auto, auto, auto, auto),
     stroke: none, inset: (x: 4pt, y: 2.6pt),
-    fill: (x, y) => if y > 0 and calc.even(y) { luma(246) },
+    fill: zebra,
     align: (left, left, left, left, right, left, left, center),
     table.hline(stroke: 0.6pt),
-    table.header(..([Model], [Conn.], [Quality], [Desk parity], [Price], [Price grade], [Element / response], [Frontier]).map(c => text(weight: "bold", size: 8pt, c))),
+    th[Model][Conn.][Quality][Desk parity][Price][Price grade][Element / response][Frontier],
     table.hline(stroke: 0.4pt),
     ..rows.map(m => (
       text(8.5pt, weight: "bold", short(m)),

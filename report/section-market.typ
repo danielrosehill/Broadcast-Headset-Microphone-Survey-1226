@@ -1,4 +1,5 @@
 // Section: market, naming, who is still launching. Detail and sources: docs/analysis-market.md
+#import "style.typ": *
 #let market-section(models, short, np) = [
 = Market: growth, naming and who is still launching
 
