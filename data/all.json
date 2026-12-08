@@ -1,6 +1,26 @@
 {
  "generated_from": "data/headsets/*.json",
  "checked": "2026-12-08",
+ "references": [
+  {
+   "model": "Samson Q2U (desk, dynamic)",
+   "fr_low": 50,
+   "fr_high": 15000,
+   "sens_mv_pa": 2.0,
+   "usd": 70,
+   "quality_points": 3.0,
+   "quality_grade": 4
+  },
+  {
+   "model": "Audio-Technica AT2020 (desk, condenser)",
+   "fr_low": 20,
+   "fr_high": 20000,
+   "sens_mv_pa": 14.1,
+   "usd": 99,
+   "quality_points": 4,
+   "quality_grade": 5
+  }
+ ],
  "models": [
   {
    "file": "akg-hsc-171.json",
@@ -34,7 +54,16 @@
    },
    "confidence": "confirmed (spec sheet)",
    "category_note": "Publishes mic element, pattern, frequency range, sensitivity, max SPL and noise on a manufacturer spec table; sold for broadcast/commentary. Fits the category.",
-   "source": "https://archive.org/download/manualsonline-id-f737147a-d837-3cc4-05b4-c1c7741721a4/f737147a-d837-3cc4-05b4-c1c7741721a4.pdf"
+   "source": "https://archive.org/download/manualsonline-id-f737147a-d837-3cc4-05b4-c1c7741721a4/f737147a-d837-3cc4-05b4-c1c7741721a4.pdf",
+   "quality_points": 4,
+   "quality_grade": 5,
+   "price_usd": 279.99,
+   "price_grade": 4,
+   "parity": [
+    "Samson Q2U",
+    "Audio-Technica AT2020"
+   ],
+   "pareto": false
   },
   {
    "file": "akg-hsc-271.json",
@@ -68,7 +97,16 @@
    },
    "confidence": "confirmed (spec sheet)",
    "category_note": "Publishes mic element, pattern, frequency range, sensitivity, max SPL and noise on a manufacturer spec table; sold for broadcast/commentary. Fits the category.",
-   "source": "https://archive.org/download/manualsonline-id-f737147a-d837-3cc4-05b4-c1c7741721a4/f737147a-d837-3cc4-05b4-c1c7741721a4.pdf"
+   "source": "https://archive.org/download/manualsonline-id-f737147a-d837-3cc4-05b4-c1c7741721a4/f737147a-d837-3cc4-05b4-c1c7741721a4.pdf",
+   "quality_points": 4,
+   "quality_grade": 5,
+   "price_usd": 272,
+   "price_grade": 4,
+   "parity": [
+    "Samson Q2U",
+    "Audio-Technica AT2020"
+   ],
+   "pareto": true
   },
   {
    "file": "akg-hsd-171.json",
@@ -102,7 +140,13 @@
    },
    "confidence": "confirmed (spec sheet)",
    "category_note": "Publishes mic element, pattern, frequency range, sensitivity, max SPL and noise on a manufacturer spec table; sold for broadcast/commentary. Fits the category.",
-   "source": "https://archive.org/download/manualsonline-id-f737147a-d837-3cc4-05b4-c1c7741721a4/f737147a-d837-3cc4-05b4-c1c7741721a4.pdf"
+   "source": "https://archive.org/download/manualsonline-id-f737147a-d837-3cc4-05b4-c1c7741721a4/f737147a-d837-3cc4-05b4-c1c7741721a4.pdf",
+   "quality_points": 2.5,
+   "quality_grade": 3,
+   "price_usd": 470,
+   "price_grade": 2,
+   "parity": [],
+   "pareto": false
   },
   {
    "file": "akg-hsd-271.json",
@@ -136,7 +180,13 @@
    },
    "confidence": "confirmed (spec sheet)",
    "category_note": "Publishes mic element, pattern, frequency range, sensitivity, max SPL and noise on a manufacturer spec table; sold for broadcast/commentary. Fits the category.",
-   "source": "https://archive.org/download/manualsonline-id-f737147a-d837-3cc4-05b4-c1c7741721a4/f737147a-d837-3cc4-05b4-c1c7741721a4.pdf"
+   "source": "https://archive.org/download/manualsonline-id-f737147a-d837-3cc4-05b4-c1c7741721a4/f737147a-d837-3cc4-05b4-c1c7741721a4.pdf",
+   "quality_points": 2.5,
+   "quality_grade": 3,
+   "price_usd": 273,
+   "price_grade": 4,
+   "parity": [],
+   "pareto": false
   },
   {
    "file": "antlion-audio-modmic-usb-2.json",
@@ -176,7 +226,13 @@
    },
    "confidence": "partial (manufacturer page",
    "category_note": "Not a headset: an add-on boom mic that clips (adhesive base + magnetic clasp) onto any headphones, so it is a head-worn mic with native USB. Included because it is the only native-USB head-worn mic found with a published sensitivity/SPL/SNR and no stated DSP, and it lets the author pair it with headphones of choice. Mic frequency response is NOT published for the USB 2.",
-   "source": "https://antlionaudio.com/products/modmic-usb-2"
+   "source": "https://antlionaudio.com/products/modmic-usb-2",
+   "quality_points": null,
+   "quality_grade": null,
+   "price_usd": 99.95,
+   "price_grade": 5,
+   "parity": [],
+   "pareto": false
   },
   {
    "file": "audio-technica-ath-m20xsts.json",
@@ -216,7 +272,15 @@
    },
    "confidence": "confirmed (spec sheet)",
    "category_note": "Budget entry; mic spec table identical to ATH-M50xSTS (but wideband 50-20,000 Hz at 3 cm). Not a traditional broadcast headset; qualifies because it publishes element, pattern and response.",
-   "source": "https://www.audio-technica.com/en-us/ath-m20xsts"
+   "source": "https://www.audio-technica.com/en-us/ath-m20xsts",
+   "quality_points": 3.75,
+   "quality_grade": 4,
+   "price_usd": 99,
+   "price_grade": 5,
+   "parity": [
+    "Samson Q2U"
+   ],
+   "pareto": true
   },
   {
    "file": "audio-technica-ath-m50xsts-usb.json",
@@ -256,7 +320,15 @@
    },
    "confidence": "confirmed (spec sheet)",
    "category_note": "Native-USB broadcast-style headset with on-board ADC; one of the few native-USB models.",
-   "source": "https://www.audio-technica.com/en-us/ath-m50xsts"
+   "source": "https://www.audio-technica.com/en-us/ath-m50xsts",
+   "quality_points": 3.25,
+   "quality_grade": 4,
+   "price_usd": 229,
+   "price_grade": 4,
+   "parity": [
+    "Samson Q2U"
+   ],
+   "pareto": false
   },
   {
    "file": "audio-technica-ath-m50xsts-wl.json",
@@ -296,7 +368,15 @@
    },
    "confidence": "confirmed (spec sheet)",
    "category_note": "Wireless/USB streaming headset, same mic family; included as another current native-USB-style model.",
-   "source": "https://www.audio-technica.com/en-us/ath-m50xsts-wl"
+   "source": "https://www.audio-technica.com/en-us/ath-m50xsts-wl",
+   "quality_points": 3.25,
+   "quality_grade": 4,
+   "price_usd": 299,
+   "price_grade": 4,
+   "parity": [
+    "Samson Q2U"
+   ],
+   "pareto": false
   },
   {
    "file": "audio-technica-ath-m50xsts.json",
@@ -336,7 +416,15 @@
    },
    "confidence": "confirmed (spec sheet)",
    "category_note": "Streaming headset with published condenser mic specs; analog XLR output is the closest to broadcast practice in the STS line.",
-   "source": "https://www.audio-technica.com/en-us/ath-m50xsts"
+   "source": "https://www.audio-technica.com/en-us/ath-m50xsts",
+   "quality_points": 3.75,
+   "quality_grade": 4,
+   "price_usd": 219,
+   "price_grade": 4,
+   "parity": [
+    "Samson Q2U"
+   ],
+   "pareto": false
   },
   {
    "file": "audio-technica-bphs1.json",
@@ -376,7 +464,15 @@
    },
    "confidence": "confirmed (spec sheet)",
    "category_note": "Classic broadcast headset, dynamic mic on gooseneck.",
-   "source": "https://www.audio-technica.com/en-us/bphs1"
+   "source": "https://www.audio-technica.com/en-us/bphs1",
+   "quality_points": 3.5,
+   "quality_grade": 4,
+   "price_usd": 239,
+   "price_grade": 4,
+   "parity": [
+    "Samson Q2U"
+   ],
+   "pareto": false
   },
   {
    "file": "audio-technica-bphs2.json",
@@ -416,7 +512,13 @@
    },
    "confidence": "confirmed (spec sheet)",
    "category_note": "Broadcast headset (news/sports) with published mic spec.",
-   "source": "https://www.audio-technica.com/en-us/bphs2"
+   "source": "https://www.audio-technica.com/en-us/bphs2",
+   "quality_points": 2.5,
+   "quality_grade": 3,
+   "price_usd": 359,
+   "price_grade": 3,
+   "parity": [],
+   "pareto": false
   },
   {
    "file": "audio-technica-bphs2c.json",
@@ -456,7 +558,13 @@
    },
    "confidence": "confirmed (spec sheet)",
    "category_note": "Broadcast headset (news/sports) with published mic spec.",
-   "source": "https://www.audio-technica.com/en-us/bphs2c"
+   "source": "https://www.audio-technica.com/en-us/bphs2c",
+   "quality_points": 2.75,
+   "quality_grade": 3,
+   "price_usd": 419,
+   "price_grade": 3,
+   "parity": [],
+   "pareto": false
   },
   {
    "file": "audio-technica-bphs2s.json",
@@ -496,7 +604,13 @@
    },
    "confidence": "confirmed (spec sheet)",
    "category_note": "Broadcast headset (news/sports) with published mic spec.",
-   "source": "https://www.audio-technica.com/en-us/bphs2s"
+   "source": "https://www.audio-technica.com/en-us/bphs2s",
+   "quality_points": 2.5,
+   "quality_grade": 3,
+   "price_usd": 339,
+   "price_grade": 3,
+   "parity": [],
+   "pareto": false
   },
   {
    "file": "beyerdynamic-dt-109.json",
@@ -524,7 +638,13 @@
    "street": null,
    "confidence": "confirmed (datasheet)",
    "category_note": "Long-standing broadcast/ENG headset with dynamic hypercardioid mic; response (40-12,000 Hz) and output voltage published. Upper limit 12 kHz is above the ~10 kHz cut-off but narrower than the DT 297 / DT 797 class. DT 108 mono variant has an identical mic spec, so it is recorded here, not as a separate file.",
-   "source": "https://www.hhb.co.uk/wp-content/uploads/DAT_DT109_EN_A4.pdf"
+   "source": "https://www.hhb.co.uk/wp-content/uploads/DAT_DT109_EN_A4.pdf",
+   "quality_points": 2.25,
+   "quality_grade": 3,
+   "price_usd": null,
+   "price_grade": null,
+   "parity": [],
+   "pareto": false
   },
   {
    "file": "beyerdynamic-dt-290.json",
@@ -564,7 +684,13 @@
    },
    "confidence": "confirmed (spec sheet)",
    "category_note": "Lightweight broadcast/intercom headset; mic spec published but narrowband-ish (40-12 kHz), so a weak choice for TTS-quality capture.",
-   "source": "https://api.beyerdynamic.de/amfile/file/download/file/1614/"
+   "source": "https://api.beyerdynamic.de/amfile/file/download/file/1614/",
+   "quality_points": 2.5,
+   "quality_grade": 3,
+   "price_usd": 549.99,
+   "price_grade": 2,
+   "parity": [],
+   "pareto": false
   },
   {
    "file": "beyerdynamic-dt-297.json",
@@ -604,7 +730,15 @@
    },
    "confidence": "confirmed (spec sheet)",
    "category_note": "Back-electret condenser broadcast headset, fully published mic spec, cardioid, 40-20 kHz; one of the best fits in the survey.",
-   "source": "https://api.beyerdynamic.de/amfile/file/download/file/1607/"
+   "source": "https://api.beyerdynamic.de/amfile/file/download/file/1607/",
+   "quality_points": 3.75,
+   "quality_grade": 4,
+   "price_usd": 529.99,
+   "price_grade": 2,
+   "parity": [
+    "Samson Q2U"
+   ],
+   "pareto": false
   },
   {
    "file": "beyerdynamic-dt-797.json",
@@ -644,7 +778,15 @@
    },
    "confidence": "confirmed (spec sheet)",
    "category_note": "DT 770 PRO-based closed headset with DT 297 condenser mic; mic spec fully published. Best isolation in the survey.",
-   "source": "https://api.beyerdynamic.de/amfile/file/download/file/364/"
+   "source": "https://api.beyerdynamic.de/amfile/file/download/file/364/",
+   "quality_points": 3.75,
+   "quality_grade": 4,
+   "price_usd": 569.99,
+   "price_grade": 2,
+   "parity": [
+    "Samson Q2U"
+   ],
+   "pareto": false
   },
   {
    "file": "beyerdynamic-mmx-300-pro.json",
@@ -684,7 +826,16 @@
    },
    "confidence": "confirmed (spec sheet)",
    "category_note": "Judged OUT. It does meet the brief's 'publishes mic specs' sign (full element/pattern/response/sensitivity/SPL sheet), but it is marketed as a gaming headset, ends in 3.5 mm unbalanced with console adapter, and has no XLR/phantom option. Keep as a borderline reference for an unbalanced 3.5 mm condenser mic.",
-   "source": "https://api.beyerdynamic.de/amfile/file/download/file/1759/"
+   "source": "https://api.beyerdynamic.de/amfile/file/download/file/1759/",
+   "quality_points": 4,
+   "quality_grade": 5,
+   "price_usd": 329.99,
+   "price_grade": 3,
+   "parity": [
+    "Samson Q2U",
+    "Audio-Technica AT2020"
+   ],
+   "pareto": false
   },
   {
    "file": "clear-com-cc-220.json",
@@ -712,7 +863,13 @@
    "street": null,
    "confidence": "partial (product page confirmed",
    "category_note": "Pro intercom headset with published dynamic cardioid mic; 250 Hz low limit.",
-   "source": "https://clearcom.com/Product/cc-220"
+   "source": "https://clearcom.com/Product/cc-220",
+   "quality_points": 2.25,
+   "quality_grade": 3,
+   "price_usd": null,
+   "price_grade": null,
+   "parity": [],
+   "pareto": false
   },
   {
    "file": "clear-com-cc-300.json",
@@ -740,7 +897,13 @@
    "street": null,
    "confidence": "confirmed (manufacturer product page)",
    "category_note": "Professional broadcast intercom headset, dynamic hypercardioid mic with published response. Mic low limit is 300 Hz, so voice fundamentals are thinner than on 40-50 Hz broadcast mics.",
-   "source": "https://clearcom.com/Product/cc-300"
+   "source": "https://clearcom.com/Product/cc-300",
+   "quality_points": 2.25,
+   "quality_grade": 3,
+   "price_usd": null,
+   "price_grade": null,
+   "parity": [],
+   "pareto": false
   },
   {
    "file": "clear-com-cc-400.json",
@@ -768,7 +931,13 @@
    "street": null,
    "confidence": "confirmed (manufacturer product page)",
    "category_note": "Professional broadcast intercom headset, dynamic hypercardioid mic with published response. Mic low limit is 300 Hz, so voice fundamentals are thinner than on 40-50 Hz broadcast mics.",
-   "source": "https://clearcom.com/Product/cc-400"
+   "source": "https://clearcom.com/Product/cc-400",
+   "quality_points": 2.25,
+   "quality_grade": 3,
+   "price_usd": null,
+   "price_grade": null,
+   "parity": [],
+   "pareto": false
   },
   {
    "file": "dpa-dfine-in-ear-broadcast.json",
@@ -796,7 +965,15 @@
    "street": null,
    "confidence": "confirmed (spec table via B&H)",
    "category_note": "Broadcast headset mic with integrated in-ear monitors (host/guest IFB use); capsule spec is published. In-ear plugs rather than ear cups, so it is not a conventional circumaural headset; ordinary d:fine headset mics without IEMs are excluded.",
-   "source": "https://www.bhphotovideo.com/c/product/1124206-REG/dpa_microphones_fiof00_2_ie2_b_d_fine.html/overview"
+   "source": "https://www.bhphotovideo.com/c/product/1124206-REG/dpa_microphones_fiof00_2_ie2_b_d_fine.html/overview",
+   "quality_points": 3.75,
+   "quality_grade": 4,
+   "price_usd": null,
+   "price_grade": null,
+   "parity": [
+    "Samson Q2U"
+   ],
+   "pareto": false
   },
   {
    "file": "heil-pro-set-6.json",
@@ -824,7 +1001,13 @@
    "street": null,
    "confidence": "confirmed (manufacturer spec sheet)",
    "category_note": "Sold as an amateur-radio contest boomset; the sheet only notes the HC-6 element 'was designed for commercial broadcast applications'. Same mic as the Elite 6, but 200 ohm speakers rolled off at 8 kHz make it a ham receive headset. Borderline, not marketed as broadcast, commentary or podcast.",
-   "source": "https://woo.gpscentral.ca/wp-content/uploads/HeilSound-ProSet-headset-SpecSheet.pdf"
+   "source": "https://woo.gpscentral.ca/wp-content/uploads/HeilSound-ProSet-headset-SpecSheet.pdf",
+   "quality_points": 1.75,
+   "quality_grade": 2,
+   "price_usd": null,
+   "price_grade": null,
+   "parity": [],
+   "pareto": false
   },
   {
    "file": "heil-pro-set-elite.json",
@@ -858,7 +1041,13 @@
    },
    "confidence": "confirmed (manufacturer spec sheet)",
    "category_note": "Heil's spec sheet says the Elite 'has been designed for commercial sportscasters, podcasters and amateur radio operators', with a dynamic broadcast element and published response. This reverses the earlier weak rejection of the Pro Set line; the Pro Set 3 itself is headphones-only (see sweep reject list).",
-   "source": "https://woo.gpscentral.ca/wp-content/uploads/HeilSound-ProSetElite-SpecSheet.pdf"
+   "source": "https://woo.gpscentral.ca/wp-content/uploads/HeilSound-ProSetElite-SpecSheet.pdf",
+   "quality_points": 1.75,
+   "quality_grade": 2,
+   "price_usd": 229.95,
+   "price_grade": 4,
+   "parity": [],
+   "pareto": false
   },
   {
    "file": "pliant-phs-sb210.json",
@@ -892,7 +1081,15 @@
    },
    "confidence": "partial (retailer pages",
    "category_note": "Pro intercom headset with published dynamic mic response 50-20,000 Hz (Markertek page).",
-   "source": "https://www.markertek.com/product/pli-phs-sb210-u/pliant-technologies-phs-sb210-u-smartboom-reg-pro-dual-ear-pliant-reg-headset-with-unterminated-cable"
+   "source": "https://www.markertek.com/product/pli-phs-sb210-u/pliant-technologies-phs-sb210-u-smartboom-reg-pro-dual-ear-pliant-reg-headset-with-unterminated-cable",
+   "quality_points": 3.25,
+   "quality_grade": 4,
+   "price_usd": 440,
+   "price_grade": 3,
+   "parity": [
+    "Samson Q2U"
+   ],
+   "pareto": false
   },
   {
    "file": "pliant-phs-sb210e.json",
@@ -920,7 +1117,13 @@
    "street": null,
    "confidence": "partial (retailer page",
    "category_note": "Electret sibling of the SB210; published 20-16,000 Hz unidirectional condenser. Electret needs bias power from the intercom beltpack.",
-   "source": "https://www.fullcompass.com/prod/587903-pliant-technologies-phs-sb210-u-smartboom-dual-ear-headset-unterminated"
+   "source": "https://www.fullcompass.com/prod/587903-pliant-technologies-phs-sb210-u-smartboom-dual-ear-headset-unterminated",
+   "quality_points": 2.75,
+   "quality_grade": 3,
+   "price_usd": null,
+   "price_grade": null,
+   "parity": [],
+   "pareto": false
   },
   {
    "file": "riedel-air.json",
@@ -948,7 +1151,13 @@
    "street": null,
    "confidence": "confirmed (manufacturer brochure)",
    "category_note": "Ultra-light pro intercom headset; borderline on mic bandwidth (150 Hz low limit; dynamic version stops at 10 kHz, electret at 15 kHz). Set borderline by the 2026-12-08 sweep merge: published mic response tops out at 10 kHz, below the survey's wideband bar.",
-   "source": "https://www.riedel.net/fileadmin/user_upload/202604_Headset_Broschu__re_EN_02_2026_HK.pdf"
+   "source": "https://www.riedel.net/fileadmin/user_upload/202604_Headset_Broschu__re_EN_02_2026_HK.pdf",
+   "quality_points": 0.75,
+   "quality_grade": 1,
+   "price_usd": null,
+   "price_grade": null,
+   "parity": [],
+   "pareto": false
   },
   {
    "file": "riedel-max.json",
@@ -976,7 +1185,13 @@
    "street": null,
    "confidence": "confirmed (manufacturer brochure)",
    "category_note": "High-noise intercom headset (motorsport pit wall, concerts). Only the dynamic D versions (40 Hz-12 kHz) qualify; the E electret version is narrowband.",
-   "source": "https://www.riedel.net/fileadmin/user_upload/202604_Headset_Broschu__re_EN_02_2026_HK.pdf"
+   "source": "https://www.riedel.net/fileadmin/user_upload/202604_Headset_Broschu__re_EN_02_2026_HK.pdf",
+   "quality_points": 2.25,
+   "quality_grade": 3,
+   "price_usd": null,
+   "price_grade": null,
+   "parity": [],
+   "pareto": false
   },
   {
    "file": "riedel-pro.json",
@@ -1004,7 +1219,13 @@
    "street": null,
    "confidence": "confirmed (manufacturer brochure)",
    "category_note": "Closed professional intercom headset designed with beyerdynamic; brochure publishes dynamic hypercardioid mic with 40 Hz-12 kHz and offers a commentary omni condenser option.",
-   "source": "https://www.riedel.net/fileadmin/user_upload/202604_Headset_Broschu__re_EN_02_2026_HK.pdf"
+   "source": "https://www.riedel.net/fileadmin/user_upload/202604_Headset_Broschu__re_EN_02_2026_HK.pdf",
+   "quality_points": 2.25,
+   "quality_grade": 3,
+   "price_usd": null,
+   "price_grade": null,
+   "parity": [],
+   "pareto": false
   },
   {
    "file": "rode-nth-100m.json",
@@ -1038,7 +1259,15 @@
    },
    "confidence": "confirmed (manufacturer datasheet)",
    "category_note": "Rode markets it for media, broadcast, podcasting and streaming and publishes a mic datasheet (pattern, 20 Hz-20 kHz, SNR, max SPL). Analogue only, so there is no USB ADC and no DSP stage. Mic is omnidirectional, which is a poor fit for a noisy room but suits close-spoken capture.",
-   "source": "https://edge.rode.com/pdf/products/1072/NTH-100M_DS_02.pdf"
+   "source": "https://edge.rode.com/pdf/products/1072/NTH-100M_DS_02.pdf",
+   "quality_points": 3.25,
+   "quality_grade": 4,
+   "price_usd": 175.12,
+   "price_grade": 4,
+   "parity": [
+    "Samson Q2U"
+   ],
+   "pareto": false
   },
   {
    "file": "rts-ph-44.json",
@@ -1072,7 +1301,13 @@
    },
    "confidence": "partial",
    "category_note": "Borderline: pro intercom headset with a dynamic noise-cancelling boom mic, but RTS publishes no mic frequency response or pattern on the product page (a 300 Hz-15 kHz figure appeared only in a search snippet of a retailer page, unverified). Fails the 'manufacturer publishes mic response' rule until the PH-44 data sheet is read.",
-   "source": "https://products.rtsintercoms.com/na/en/ph-44"
+   "source": "https://products.rtsintercoms.com/na/en/ph-44",
+   "quality_points": null,
+   "quality_grade": null,
+   "price_usd": 334,
+   "price_grade": 3,
+   "parity": [],
+   "pareto": false
   },
   {
    "file": "samson-deu1.json",
@@ -1106,7 +1341,15 @@
    },
    "confidence": "partial (UP1 from manufacturer",
    "category_note": "Borderline. A real head-worn mic (double-ear frame, 5 mm back-electret capsule) marketed as a broadcast headset mic, with a published full mic spec, plus a USB-C adapter that gives plug-in USB. USB is NOT native to the mic: it is a separate analogue-to-digital dongle. No headphones, so it is a mic only; the UP1 has a 3.5 mm headphone out. Samson's own site lists it as unavailable; stock is thin.",
-   "source": "https://samsontech.com/products/microphones/headworn-microphones/deu1/"
+   "source": "https://samsontech.com/products/microphones/headworn-microphones/deu1/",
+   "quality_points": 3.75,
+   "quality_grade": 4,
+   "price_usd": 34.99,
+   "price_grade": 5,
+   "parity": [
+    "Samson Q2U"
+   ],
+   "pareto": false
   },
   {
    "file": "senal-smh-1010ch.json",
@@ -1140,7 +1383,15 @@
    },
    "confidence": "partial (retailer listing)",
    "category_note": "Sold for TV and radio broadcast, sports and theatre comms; B&H publishes dynamic cardioid mic with 50 Hz-18 kHz. Spec is from the B&H listing, not a Senal page (Senal/Anubis-style bot walls blocked the manufacturer pages).",
-   "source": "https://www.bhphotovideo.com/c/product/1098505-REG/senal_smh_1010ch_dual_sided_broadcast_communication_headset.html"
+   "source": "https://www.bhphotovideo.com/c/product/1098505-REG/senal_smh_1010ch_dual_sided_broadcast_communication_headset.html",
+   "quality_points": 3.25,
+   "quality_grade": 4,
+   "price_usd": 179,
+   "price_grade": 4,
+   "parity": [
+    "Samson Q2U"
+   ],
+   "pareto": false
   },
   {
    "file": "senal-smh-1020ch2.json",
@@ -1174,7 +1425,15 @@
    },
    "confidence": "inferred (mic response from sibling model)",
    "category_note": "Dual-sided sibling of the SMH-1010CH, sold for TV/radio broadcast and sports. Mic response is inferred from the 1010CH listing, so treat as provisional.",
-   "source": "https://www.bhphotovideo.com/c/product/1739441-REG/senal_smh_1020ch2_dual_sided_brodcast_comunication.html/specs"
+   "source": "https://www.bhphotovideo.com/c/product/1739441-REG/senal_smh_1020ch2_dual_sided_brodcast_comunication.html/specs",
+   "quality_points": 3.25,
+   "quality_grade": 4,
+   "price_usd": 169.95,
+   "price_grade": 4,
+   "parity": [
+    "Samson Q2U"
+   ],
+   "pareto": false
   },
   {
    "file": "sennheiser-hmd-26-ii.json",
@@ -1208,7 +1467,13 @@
    },
    "confidence": "inferred",
    "category_note": "Classic sports-commentator headset; full mic spec published (type, pattern, response, sensitivity, impedance). Supra-aural (on-ear), not circumaural.",
-   "source": "https://www.fullcompass.com/common/files/47087-HMD26IIHMDC26IIHME26IIHD26PROInstructionManual.pdf"
+   "source": "https://www.fullcompass.com/common/files/47087-HMD26IIHMDC26IIHME26IIHD26PROInstructionManual.pdf",
+   "quality_points": 2.75,
+   "quality_grade": 3,
+   "price_usd": 549,
+   "price_grade": 2,
+   "parity": [],
+   "pareto": false
   },
   {
    "file": "sennheiser-hmd-27.json",
@@ -1242,7 +1507,15 @@
    },
    "confidence": "confirmed (spec sheet)",
    "category_note": "Flagship dynamic-mic circumaural broadcast headset; full mic spec published.",
-   "source": "https://assets.sennheiser.com/download/assets/SP_1235_v1.0_HMx_27_Product_Specification_EN.pdf/aeab16d2e7ba11f088db768ee8e97aea"
+   "source": "https://assets.sennheiser.com/download/assets/SP_1235_v1.0_HMx_27_Product_Specification_EN.pdf/aeab16d2e7ba11f088db768ee8e97aea",
+   "quality_points": 3.25,
+   "quality_grade": 4,
+   "price_usd": 599,
+   "price_grade": 2,
+   "parity": [
+    "Samson Q2U"
+   ],
+   "pareto": false
   },
   {
    "file": "sennheiser-hmd-280-pro.json",
@@ -1270,7 +1543,13 @@
    "street": null,
    "confidence": "partial (datasheet of the -13 variant",
    "category_note": "Closed-back circumaural dynamic-mic headset built on the HD 280 PRO; mic response and sensitivity published in Sennheiser datasheet. Borderline on 'sold as broadcast': Sennheiser describes it as a communications headset for high-noise environments. Mic 50-13,500 Hz. Listed because it publishes the mic spec and is sold through broadcast channels (Canford, Adorama).",
-   "source": "https://datasheet.octopart.com/502714-Sennheiser-datasheet-13154019.pdf"
+   "source": "https://datasheet.octopart.com/502714-Sennheiser-datasheet-13154019.pdf",
+   "quality_points": 2.5,
+   "quality_grade": 3,
+   "price_usd": null,
+   "price_grade": null,
+   "parity": [],
+   "pareto": false
   },
   {
    "file": "sennheiser-hmd-300-pro.json",
@@ -1298,7 +1577,13 @@
    "street": null,
    "confidence": "confirmed (spec sheet)",
    "category_note": "Predecessor to HMD 300 (discontinued); mic spec published.",
-   "source": "https://www.sennheiser.com/globalassets/digizuite/41632-en-sp_1185_v1.0_hmd_30x_pro_product_specification_en.pdf"
+   "source": "https://www.sennheiser.com/globalassets/digizuite/41632-en-sp_1185_v1.0_hmd_30x_pro_product_specification_en.pdf",
+   "quality_points": 2.25,
+   "quality_grade": 3,
+   "price_usd": null,
+   "price_grade": null,
+   "parity": [],
+   "pareto": false
   },
   {
    "file": "sennheiser-hmd-300.json",
@@ -1332,7 +1617,15 @@
    },
    "confidence": "confirmed (spec sheet)",
    "category_note": "Current entry-level Sennheiser broadcast line; full mic spec published. No HME 300 or HMDC 300 exists in any Sennheiser source found.",
-   "source": "https://www.canford.co.uk/ProductResources/resources/S/Sennheiser/Headphones%20&%20Headsets/Headsets/2024%20HMD_E%20range/HMD_300_Family_Product_Specification_EN.pdf"
+   "source": "https://www.canford.co.uk/ProductResources/resources/S/Sennheiser/Headphones%20&%20Headsets/Headsets/2024%20HMD_E%20range/HMD_300_Family_Product_Specification_EN.pdf",
+   "quality_points": 3.25,
+   "quality_grade": 4,
+   "price_usd": 349,
+   "price_grade": 3,
+   "parity": [
+    "Samson Q2U"
+   ],
+   "pareto": false
   },
   {
    "file": "sennheiser-hmdc-26-ii.json",
@@ -1360,7 +1653,13 @@
    "street": null,
    "confidence": "inferred",
    "category_note": "Broadcast headset with published mic specs; same BMD 424 dynamic mic as HMD 26-II, plus ANC headphones.",
-   "source": "https://www.fullcompass.com/common/files/47087-HMD26IIHMDC26IIHME26IIHD26PROInstructionManual.pdf"
+   "source": "https://www.fullcompass.com/common/files/47087-HMD26IIHMDC26IIHME26IIHD26PROInstructionManual.pdf",
+   "quality_points": 2.75,
+   "quality_grade": 3,
+   "price_usd": null,
+   "price_grade": null,
+   "parity": [],
+   "pareto": false
   },
   {
    "file": "sennheiser-hmdc-27.json",
@@ -1394,7 +1693,15 @@
    },
    "confidence": "confirmed (spec sheet)",
    "category_note": "Top-of-line ANC broadcast headset; same BMD 434 dynamic mic as HMD 27.",
-   "source": "https://assets.sennheiser.com/download/assets/SP_1235_v1.0_HMx_27_Product_Specification_EN.pdf/aeab16d2e7ba11f088db768ee8e97aea"
+   "source": "https://assets.sennheiser.com/download/assets/SP_1235_v1.0_HMx_27_Product_Specification_EN.pdf/aeab16d2e7ba11f088db768ee8e97aea",
+   "quality_points": 3.25,
+   "quality_grade": 4,
+   "price_usd": 649,
+   "price_grade": 1,
+   "parity": [
+    "Samson Q2U"
+   ],
+   "pareto": false
   },
   {
    "file": "sennheiser-hme-26-ii.json",
@@ -1428,7 +1735,15 @@
    },
    "confidence": "inferred",
    "category_note": "Condenser broadcast headset with fully published mic specs; the cardioid (4) variants are the studio-relevant ones.",
-   "source": "https://www.fullcompass.com/common/files/47087-HMD26IIHMDC26IIHME26IIHD26PROInstructionManual.pdf"
+   "source": "https://www.fullcompass.com/common/files/47087-HMD26IIHMDC26IIHME26IIHD26PROInstructionManual.pdf",
+   "quality_points": 3.75,
+   "quality_grade": 4,
+   "price_usd": 474.95,
+   "price_grade": 2,
+   "parity": [
+    "Samson Q2U"
+   ],
+   "pareto": false
   },
   {
    "file": "sennheiser-hme-27.json",
@@ -1462,7 +1777,16 @@
    },
    "confidence": "confirmed (spec sheet)",
    "category_note": "Cardioid condenser broadcast headset with P48; strongest Sennheiser mic for voice capture in the surveyed set (max SPL 150 dB).",
-   "source": "https://assets.sennheiser.com/download/assets/SP_1235_v1.0_HMx_27_Product_Specification_EN.pdf/aeab16d2e7ba11f088db768ee8e97aea"
+   "source": "https://assets.sennheiser.com/download/assets/SP_1235_v1.0_HMx_27_Product_Specification_EN.pdf/aeab16d2e7ba11f088db768ee8e97aea",
+   "quality_points": 4,
+   "quality_grade": 5,
+   "price_usd": 599,
+   "price_grade": 2,
+   "parity": [
+    "Samson Q2U",
+    "Audio-Technica AT2020"
+   ],
+   "pareto": false
   },
   {
    "file": "sennheiser-hme-46.json",
@@ -1496,7 +1820,15 @@
    },
    "confidence": "partial",
    "category_note": "BORDERLINE. Condenser broadcast headset with published mic response (100-15,000 Hz) but the mic needs 48 V phantom per a retailer, the low end is only 100 Hz, and the manufacturer pages and the polar pattern could not be fully verified (Sennheiser pages for 700314 returned 404 to the fetch tool; B&H returned 403). Fit is on-ear, open-back dual ear, which leaks into a mic. Flagged for a human decision.",
-   "source": "https://cinegear.nl/product/sennheiser-hme-46-broadcast-headset-with-condenser-microphone/"
+   "source": "https://cinegear.nl/product/sennheiser-hme-46-broadcast-headset-with-condenser-microphone/",
+   "quality_points": 3.0,
+   "quality_grade": 4,
+   "price_usd": null,
+   "price_grade": null,
+   "parity": [
+    "Samson Q2U"
+   ],
+   "pareto": false
   },
   {
    "file": "shure-brh31m.json",
@@ -1536,7 +1868,13 @@
    },
    "confidence": "confirmed (spec sheet / user guide)",
    "category_note": "Lightweight single-sided (mono) broadcast headset; full dynamic cardioid mic spec published (50-15,000 Hz, sensitivity, impedance). Passive analogue, no DSP. Supra-aural, so lighter and less isolating than the BRH440M/441M.",
-   "source": "https://www.markertek.com/Attachments/Manuals/Shure/BRH31M-NXLR5M-Manual.pdf"
+   "source": "https://www.markertek.com/Attachments/Manuals/Shure/BRH31M-NXLR5M-Manual.pdf",
+   "quality_points": 2.75,
+   "quality_grade": 3,
+   "price_usd": 199,
+   "price_grade": 4,
+   "parity": [],
+   "pareto": false
   },
   {
    "file": "shure-brh440m.json",
@@ -1570,7 +1908,13 @@
    "street": null,
    "confidence": "confirmed (spec sheet)",
    "category_note": "Shure markets as broadcast headset and publishes mic spec. Mic is dynamic with a communication-tuned (not full-range) response.",
-   "source": "https://www.markertek.com/Attachments/Specifications/Shure/BRH441M-LC-Specifications.pdf"
+   "source": "https://www.markertek.com/Attachments/Specifications/Shure/BRH441M-LC-Specifications.pdf",
+   "quality_points": 2.75,
+   "quality_grade": 3,
+   "price_usd": 299,
+   "price_grade": 4,
+   "parity": [],
+   "pareto": false
   },
   {
    "file": "shure-brh441m.json",
@@ -1610,7 +1954,13 @@
    },
    "confidence": "confirmed (spec sheet)",
    "category_note": "Shure markets as broadcast headset and publishes mic spec. Mic is dynamic with a communication-tuned (not full-range) response.",
-   "source": "https://www.markertek.com/Attachments/Specifications/Shure/BRH441M-LC-Specifications.pdf"
+   "source": "https://www.markertek.com/Attachments/Specifications/Shure/BRH441M-LC-Specifications.pdf",
+   "quality_points": 2.75,
+   "quality_grade": 3,
+   "price_usd": 249,
+   "price_grade": 4,
+   "parity": [],
+   "pareto": false
   },
   {
    "file": "shure-brh50m.json",
@@ -1644,7 +1994,13 @@
    "street": null,
    "confidence": "partial",
    "category_note": "Shure markets as broadcast headset; lightweight on-camera design. Numeric mic specs not found (spec sheet not located).",
-   "source": "https://www.shure.com/en-US/products/microphones/brh50m-lc"
+   "source": "https://www.shure.com/en-US/products/microphones/brh50m-lc",
+   "quality_points": null,
+   "quality_grade": null,
+   "price_usd": 461,
+   "price_grade": 2,
+   "parity": [],
+   "pareto": false
   },
   {
    "file": "superlux-hmc660x.json",
@@ -1672,7 +2028,15 @@
    "street": null,
    "confidence": "confirmed (datasheet)",
    "category_note": "Condenser sibling of the HMD660X; datasheet markets it for live broadcasts and publishes full mic spec.",
-   "source": "https://images.static-thomann.de/pics/atg/atgdata/document/specs/294465_datasheet_en_online.pdf"
+   "source": "https://images.static-thomann.de/pics/atg/atgdata/document/specs/294465_datasheet_en_online.pdf",
+   "quality_points": 3.5,
+   "quality_grade": 4,
+   "price_usd": null,
+   "price_grade": null,
+   "parity": [
+    "Samson Q2U"
+   ],
+   "pareto": false
   },
   {
    "file": "superlux-hmd660x.json",
@@ -1700,7 +2064,13 @@
    "street": null,
    "confidence": "confirmed (datasheet hosted by Thomann",
    "category_note": "Datasheet markets it for live broadcasts and DJs and publishes element, pattern, response, sensitivity. Mic upper limit is exactly 10 kHz and low limit 150 Hz, so it only just passes the wideband rule. Set borderline by the 2026-12-08 sweep merge: published mic response tops out at 10 kHz, below the survey's wideband bar.",
-   "source": "https://im.static-thomann.de/pics/atg/atgdata/document/specs/275915_402211_datasheet_en_online.pdf"
+   "source": "https://im.static-thomann.de/pics/atg/atgdata/document/specs/275915_402211_datasheet_en_online.pdf",
+   "quality_points": 0.75,
+   "quality_grade": 1,
+   "price_usd": null,
+   "price_grade": null,
+   "parity": [],
+   "pareto": false
   },
   {
    "file": "yamaha-hph-250m.json",
@@ -1734,7 +2104,13 @@
    },
    "confidence": "partial",
    "category_note": "'HBH250M' as heard does not exist in search results; the real model is the Yamaha HPH-250M, a closed headphone with electret condenser boom mic, marketed for monitoring/communication ('broadcast, film sets, theater' per some retailers). Yamaha publishes only the mic element type; no pattern, frequency response or sensitivity for the mic, so it does not meet the brief's 'publishes mic specs' test.",
-   "source": "https://www.musicorp.com.au/pro-audio/yamaha-hph250m/693215-4925846/"
+   "source": "https://www.musicorp.com.au/pro-audio/yamaha-hph250m/693215-4925846/",
+   "quality_points": null,
+   "quality_grade": null,
+   "price_usd": 179.99,
+   "price_grade": 4,
+   "parity": [],
+   "pareto": false
   }
  ]
 }

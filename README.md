@@ -1,5 +1,7 @@
 # Broadcast Headset Microphone Survey (December 2026)
 
+**[📄 Read the report (PDF)](report/Broadcast-Headset-Microphone-Survey-1226.pdf)**: quality grades (1–5), parity with the Samson Q2U and AT2020 desk mics, price grades, a price/quality frontier chart, and per-model spec tables.
+
 A point-in-time survey of **broadcast headsets**: head-worn headphone + boom-mic combos made for sports commentary and now sold for podcasting and streaming. Each one is judged **only on its microphone**. The goal is to find out which head-worn mics capture wideband, low-DSP audio that is clean enough for both ASR and TTS (voice cloning) training while the speaker moves around.
 
 > **Date caveat.** Prices, availability and model lineups were checked in December 2026 and start going out of date the day they're published. Every price and spec carries an access date and a source.

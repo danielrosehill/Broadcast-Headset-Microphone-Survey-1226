@@ -6,6 +6,7 @@
 #import "section-usb.typ": usb-section
 #import "section-tech.typ": tech-section
 #import "section-market.typ": market-section
+#import "section-overview.typ": overview
 
 #let data = json("../data/all.json")
 #let models = data.models
@@ -70,6 +71,9 @@
   *Point-in-time caveat.* Every price, availability status and model lineup here is a snapshot taken on #checked. Product research goes out of date the moment it is published. Prices are either the manufacturer's list price (RRP) or one dated street listing, and each carries its source in the repository. `n/p` means *not published*: the manufacturer doesn't state it, and nothing is guessed.
 ]
 
+#overview(models, data.references, short, np)
+
+#pagebreak()
 = Scope and method
 
 These products are two things in one: a headphone and a head-worn microphone. This survey looks *only at the microphone*. The question behind it: which head-worn mics capture wideband audio with little DSP, clean enough to use for both ASR fine-tuning and TTS voice cloning while the speaker moves around? The business and call-centre headsets this survey grew out of (Jabra, Yealink) record narrowband and are heavily processed, so they're excluded. A useful rule for spotting the category: broadcast headsets *publish their mic specs* (element, pattern, frequency response), while business headsets rarely do. Specs come from manufacturer spec sheets where possible and from retailers otherwise. Each value is cited in `data/headsets/*.json`. Sensitivity is converted to mV/Pa (from dB re 1 V/Pa where needed) so models can be compared.

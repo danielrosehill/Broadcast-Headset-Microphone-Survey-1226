@@ -148,7 +148,63 @@ for f in sorted((root / "data/headsets").glob("*.json")):
         "source": ((d.get("sources") or [{}])[0] or {}).get("url", ""),
     })
 
+# ---------- grading (rubric documented in docs/grading.md and in the PDF) ----------
+def quality_points(m):
+    """0-4 paper score from published mic specs. Unpublished = lowest band, never guessed."""
+    hi, lo, sens = m["fr_high"], m["fr_low"], m["sens_mv_pa"]
+    p_hi = 0 if hi is None else 2 if hi >= 18000 else 1.5 if hi >= 15000 else 1 if hi >= 12000 else 0.5 if hi >= 10000 else 0
+    p_lo = 0 if lo is None else 1 if lo <= 50 else 0.5 if lo <= 100 else 0
+    p_out = 0.25 if sens is None else 1 if sens >= 10 else 0.75 if sens >= 4 else 0.5 if sens >= 1 else 0.25
+    return p_hi + p_lo + p_out
+
+
+def quality_grade(points):
+    return min(5, 1 + int(points))
+
+
+def gradable(m):
+    return m["fr_high"] is not None and m["fr_low"] is not None
+
+
+def usd_price(m):
+    for p in (m["rrp"], m["street"]):
+        if p and p.get("currency") == "USD":
+            return p["amount"]
+    return None
+
+
+def price_grade(usd):
+    """5 = most affordable."""
+    if usd is None:
+        return None
+    return 5 if usd < 150 else 4 if usd < 300 else 3 if usd < 450 else 2 if usd < 600 else 1
+
+
+# Reference desk mics: graded with the same rubric. Specs: docs/analysis-technology.md (Samson page; SoundGuys/A-T datasheet).
+# Prices are approximate US street prices, checked 2026-12-08 against search results only (not part of the dataset).
+REFERENCES = [
+    {"model": "Samson Q2U (desk, dynamic)", "fr_low": 50, "fr_high": 15000, "sens_mv_pa": 2.0, "usd": 70},
+    {"model": "Audio-Technica AT2020 (desk, condenser)", "fr_low": 20, "fr_high": 20000, "sens_mv_pa": 14.1, "usd": 99},
+]
+for r in REFERENCES:
+    r["quality_points"] = quality_points(r)
+    r["quality_grade"] = quality_grade(r["quality_points"])
+
+for m in out:
+    m["quality_points"] = quality_points(m) if gradable(m) else None
+    m["quality_grade"] = quality_grade(m["quality_points"]) if gradable(m) else None
+    m["price_usd"] = usd_price(m)
+    m["price_grade"] = price_grade(m["price_usd"])
+    m["parity"] = [] if m["quality_points"] is None else [r["model"].split(" (")[0] for r in REFERENCES if m["quality_points"] >= r["quality_points"]]
+
+# Pareto frontier over in-category, priced models: no other model is at least as good for no more money.
+priced = [m for m in out if m["in_category"] and m["price_usd"] is not None and m["quality_points"] is not None]
+for m in out:
+    m["pareto"] = m in priced and not any(
+        o is not m and o["quality_points"] >= m["quality_points"] and o["price_usd"] <= m["price_usd"]
+        and (o["quality_points"] > m["quality_points"] or o["price_usd"] < m["price_usd"]) for o in priced)
+
 meta = json.loads((root / "data/meta.json").read_text())
-(root / "data/all.json").write_text(json.dumps({"generated_from": "data/headsets/*.json", "checked": meta["checked"],
+(root / "data/all.json").write_text(json.dumps({"generated_from": "data/headsets/*.json", "checked": meta["checked"], "references": REFERENCES,
                                                  "models": out}, indent=1, ensure_ascii=False))
 print(f"{len(out)} models -> data/all.json")
