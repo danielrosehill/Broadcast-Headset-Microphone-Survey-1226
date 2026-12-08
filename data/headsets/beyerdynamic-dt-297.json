@@ -117,5 +117,28 @@
       "what": "Thomann EUR"
     }
   ],
-  "confidence": "confirmed (spec sheet)"
+  "confidence": "confirmed (spec sheet)",
+  "introduced": {
+    "year": null,
+    "month": null,
+    "date_basis": null,
+    "source": "https://www.bonedo.de/artikel/beyerdynamic-dt-297-pv-mk-ii-test",
+    "confidence": "inferred",
+    "note": "Exact MK II launch year not found. Bonedo reviewed the DT 297 PV MK II on 2020-09-16 and the beyerdynamic broadcast overview PDF '20-07' (https://europe.beyerdynamic.com/media/downloads/redaktion/docs/broadcast/PLA_Broadcast-Headphones-Headsets_20-07_EN_Overview_View.pdf) lists it, so on sale by 2020 at the latest (upper bound only)."
+  },
+  "discontinued": null,
+  "discontinued_note": "Manufacturer EU page https://europe.beyerdynamic.com/p/dt-297-pv shows sold out per search snippet; no discontinuation statement; NA page contradictory.",
+  "rrp": {
+    "amount": 529.99,
+    "currency": "USD",
+    "basis": "manufacturer list/MAP price (north-america.beyerdynamic.com product page)",
+    "source": "https://north-america.beyerdynamic.com/p/dt-297-pv",
+    "accessed": "2026-12-08"
+  },
+  "ears": "stereo",
+  "mono_variant": "DT 287 PV MK II",
+  "ears_source": "https://north-america.beyerdynamic.com/p/dt-297-pv",
+  "fit": "over-ear (circumaural)",
+  "back": "closed",
+  "fit_source": "https://north-america.beyerdynamic.com/p/dt-297-pv"
 }

@@ -12,7 +12,10 @@
   "mic": {
     "element": "condenser (electret; datasheet says 'permanently polarized' with JFET impedance converter; B&H says electret-condenser)",
     "polar_pattern": "omnidirectional",
-    "frequency_response_hz": [20, 20000],
+    "frequency_response_hz": [
+      20,
+      20000
+    ],
     "sensitivity": null,
     "max_spl_db": 106,
     "impedance_ohm": null,
@@ -28,7 +31,10 @@
       "mic attaches to earcup via 3.5 mm bayonet-locking jack"
     ],
     "native_usb": false,
-    "usb_adc": {"bit_depth": null, "sample_rate_khz": null},
+    "usb_adc": {
+      "bit_depth": null,
+      "sample_rate_khz": null
+    },
     "split_mic_headphone_cables": true,
     "detachable_cable": true,
     "dual_usb_and_xlr": false
@@ -39,21 +45,81 @@
     "detachable": true,
     "side_swappable": null
   },
-  "headphones": {"type": "closed stereo, circumaural, dynamic, 32 ohm, 5 Hz-35 kHz", "driver_mm": 40},
+  "headphones": {
+    "type": "closed stereo, circumaural, dynamic, 32 ohm, 5 Hz-35 kHz",
+    "driver_mm": 40
+  },
   "price": [
-    {"amount": 175.12, "currency": "USD", "seller": "B&H Photo", "date": "2026-12-08"},
-    {"amount": 175.12, "currency": "USD", "seller": "Amazon.com (page snapshot dated 2026-11-29)", "date": "2026-12-08"},
-    {"amount": 150.12, "currency": "EUR", "seller": "Amazon.de (page snapshot dated 2026-12-04)", "date": "2026-12-08"},
-    {"amount": 69.00, "currency": "USD", "seller": "Rode US store (NTH-Mic alone)", "date": "2026-12-08"}
+    {
+      "amount": 175.12,
+      "currency": "USD",
+      "seller": "B&H Photo",
+      "date": "2026-12-08"
+    },
+    {
+      "amount": 175.12,
+      "currency": "USD",
+      "seller": "Amazon.com (page snapshot dated 2026-11-29)",
+      "date": "2026-12-08"
+    },
+    {
+      "amount": 150.12,
+      "currency": "EUR",
+      "seller": "Amazon.de (page snapshot dated 2026-12-04)",
+      "date": "2026-12-08"
+    },
+    {
+      "amount": 69.0,
+      "currency": "USD",
+      "seller": "Rode US store (NTH-Mic alone)",
+      "date": "2026-12-08"
+    }
   ],
   "notes": "Mic length 123 mm is the whole NTH-Mic (datasheet); B&H calls it a 4.8 in boom. 'extendable: false' is inferred: no source describes an extension mechanism. Datasheet also gives mic SNR 67 dB and dynamic range 92 dB at max input. Mic sensitivity and impedance are not published. Rode's own NTH-Mic web page has an empty spec table; the numbers come from the PDF datasheet. One review (PC Gamer) and the search summary disagreed on cardioid vs omni; the datasheet says Omnidirectional and is used here. Launch price was reported as US$189 (Sound On Sound era, not re-verified).",
   "sources": [
-    {"url": "https://edge.rode.com/pdf/products/1072/NTH-100M_DS_02.pdf", "accessed": "2026-12-08", "what": "manufacturer datasheet: NTH-Mic polar pattern, 20 Hz-20 kHz, SNR, max SPL, headphone specs, in-the-box"},
-    {"url": "https://rode.com/en-us/products/nth-mic", "accessed": "2026-12-08", "what": "manufacturer page: NTH-Mic US$69, condenser capsule, detachable locking connector (spec table empty)"},
-    {"url": "https://www.bhphotovideo.com/c/product/1736508-REG/rode_nth_100m_professional_closed_back_over_ear.html", "accessed": "2026-12-08", "what": "retailer: price US$175.12, omni electret-condenser"},
-    {"url": "https://www.bhphotovideo.com/c/product/1736509-REG/rode_nth_mic_detachable_boom_microphone.html", "accessed": "2026-12-08", "what": "retailer: 4.8 in boom, omni, TRRS jack, splitter + 8 ft cable"},
-    {"url": "https://www.amazon.com/Rode-NTH-100M-Professional-Over-Ear-Microphone/dp/B0BLGQFGJR", "accessed": "2026-12-08", "what": "Amazon.com price US$175.12"},
-    {"url": "https://www.amazon.de/R%C3%98DE-NTH-100M-Professional-Broadcasting-Podcasting-black/dp/B0BLGQFGJR", "accessed": "2026-12-08", "what": "Amazon.de price EUR 150.12"}
+    {
+      "url": "https://edge.rode.com/pdf/products/1072/NTH-100M_DS_02.pdf",
+      "accessed": "2026-12-08",
+      "what": "manufacturer datasheet: NTH-Mic polar pattern, 20 Hz-20 kHz, SNR, max SPL, headphone specs, in-the-box"
+    },
+    {
+      "url": "https://rode.com/en-us/products/nth-mic",
+      "accessed": "2026-12-08",
+      "what": "manufacturer page: NTH-Mic US$69, condenser capsule, detachable locking connector (spec table empty)"
+    },
+    {
+      "url": "https://www.bhphotovideo.com/c/product/1736508-REG/rode_nth_100m_professional_closed_back_over_ear.html",
+      "accessed": "2026-12-08",
+      "what": "retailer: price US$175.12, omni electret-condenser"
+    },
+    {
+      "url": "https://www.bhphotovideo.com/c/product/1736509-REG/rode_nth_mic_detachable_boom_microphone.html",
+      "accessed": "2026-12-08",
+      "what": "retailer: 4.8 in boom, omni, TRRS jack, splitter + 8 ft cable"
+    },
+    {
+      "url": "https://www.amazon.com/Rode-NTH-100M-Professional-Over-Ear-Microphone/dp/B0BLGQFGJR",
+      "accessed": "2026-12-08",
+      "what": "Amazon.com price US$175.12"
+    },
+    {
+      "url": "https://www.amazon.de/R%C3%98DE-NTH-100M-Professional-Broadcasting-Podcasting-black/dp/B0BLGQFGJR",
+      "accessed": "2026-12-08",
+      "what": "Amazon.de price EUR 150.12"
+    }
   ],
-  "confidence": "confirmed (manufacturer datasheet) for mic pattern/response/SPL; partial overall (sensitivity, impedance, bias voltage unpublished)"
+  "confidence": "confirmed (manufacturer datasheet) for mic pattern/response/SPL; partial overall (sensitivity, impedance, bias voltage unpublished)",
+  "introduced": {
+    "year": 2023,
+    "month": 1,
+    "date_basis": "review date (Engadget 2023-01-31)",
+    "source": "https://www.engadget.com/rode-nth-100m-headset-230057829.html",
+    "confidence": "inferred"
+  },
+  "discontinued": null,
+  "rrp": null,
+  "rrp_note": "Rode pages publish no price; Engadget quoted $189 (not manufacturer, not recorded)",
+  "ears": "stereo",
+  "fit": "over-ear (circumaural), closed back",
+  "fit_source": "existing file headphones.type"
 }

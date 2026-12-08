@@ -91,5 +91,28 @@
       "what": "Full Compass price"
     }
   ],
-  "confidence": "confirmed (spec sheet)"
+  "confidence": "confirmed (spec sheet)",
+  "introduced": {
+    "year": null,
+    "month": null,
+    "date_basis": null,
+    "source": "https://europe.beyerdynamic.com/media/downloads/redaktion/docs/broadcast/PLA_Broadcast-Headphones-Headsets_20-07_EN_Overview_View.pdf",
+    "confidence": "inferred",
+    "note": "Exact MK II launch year not found. DT 290 MK II appears in beyerdynamic's broadcast overview PDF filed as '20-07' (inferred July 2020), so it was on sale by 2020 at the latest (upper bound only). Retailer catalogue dates (Galaxus 2023-05-17, Digitec 2024-07-22) are listing dates, not launch."
+  },
+  "discontinued": null,
+  "discontinued_note": "Manufacturer EU page https://europe.beyerdynamic.com/p/dt-290-mk-ii shows SOLD OUT with no discontinuation statement; NA page shows contradictory availability.",
+  "rrp": {
+    "amount": 549.99,
+    "currency": "USD",
+    "basis": "manufacturer list/MAP price (north-america.beyerdynamic.com product page; variant not specified, page covers family)",
+    "source": "https://north-america.beyerdynamic.com/p/dt-290-mk-ii",
+    "accessed": "2026-12-08"
+  },
+  "ears": "stereo",
+  "mono_variant": "DT 280 MK II",
+  "ears_source": "https://europe.beyerdynamic.com/p/dt-290-mk-ii",
+  "fit": "over-ear (circumaural)",
+  "back": "closed",
+  "fit_source": "https://europe.beyerdynamic.com/p/dt-290-mk-ii"
 }

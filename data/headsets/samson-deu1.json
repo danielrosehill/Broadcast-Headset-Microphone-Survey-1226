@@ -106,5 +106,16 @@
       "what": "Amazon.com US$25.99"
     }
   ],
-  "confidence": "partial (UP1 from manufacturer; DE5 capsule spec from retailers quoting Samson)"
+  "confidence": "partial (UP1 from manufacturer; DE5 capsule spec from retailers quoting Samson)",
+  "introduced": {
+    "year": 2021,
+    "month": 1,
+    "date_basis": "manufacturer press release",
+    "source": "https://samsontech.com/about/news/announcing-two-samson-microphone-bundles-for-working-from-home-and-content-creation",
+    "confidence": "confirmed"
+  },
+  "discontinued": null,
+  "rrp": null,
+  "ears": "none",
+  "fit": "none"
 }

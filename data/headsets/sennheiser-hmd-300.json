@@ -114,5 +114,24 @@
       "what": "Thomann EUR (secondary)"
     }
   ],
-  "confidence": "confirmed (spec sheet)"
+  "confidence": "confirmed (spec sheet)",
+  "introduced": {
+    "year": 2018,
+    "month": 4,
+    "date_basis": "manufacturer press release",
+    "source": "https://newsroom.sennheiser.com/new-300-pro-headphones-and-headsets-deliver-the-ultimate-in-comfort-214940",
+    "confidence": "inferred",
+    "note": "Date is the HMD 300 PRO (506900) announcement, 2018-04-09, available from Aug 2018. The file's current articles (700315/6/7, 2024 range per Canford path) are assumed to be the same design relaunched; relaunch date not found."
+  },
+  "original_model_year": 2018,
+  "discontinued": false,
+  "discontinued_source": "https://www.sennheiser.com/en-us/catalog/products/headphones/hmd-300/hmd-300-700315",
+  "discontinued_note": "700315 page shows no EOL notice (quick guide 02/2026). The older HMD 300 PRO (506900) is EOL.",
+  "rrp": null,
+  "rrp_note": "Only a 2020 promo for HMD 300 PRO (EUR 299 standard) was found; different article, not used.",
+  "ears": "stereo",
+  "mono_variant": "HMD 300 S",
+  "fit": "over-ear (circumaural)",
+  "back": "closed",
+  "fit_source": "https://www.sennheiser.com/en-us/catalog/products/headphones/hmd-300/hmd-300-700315"
 }

@@ -67,5 +67,24 @@
       "what": "Shure product page: dynamic cardioid, closed-back circumaural, flip-up mute"
     }
   ],
-  "confidence": "confirmed (spec sheet)"
+  "confidence": "confirmed (spec sheet)",
+  "introduced": {
+    "year": 2012,
+    "month": 5,
+    "date_basis": "manufacturer press release (via TV Technology rewrite)",
+    "source": "https://www.tvtechnology.com/news/shure-brh31m-brh440m-and-brh441m-broadcast-headsets",
+    "confidence": "inferred"
+  },
+  "discontinued": false,
+  "discontinued_source": "https://www.shure.com/en-MEA/products/microphones/brh440mlc",
+  "rrp": {
+    "amount": 299,
+    "currency": "USD",
+    "basis": "MSRP from press release",
+    "source": "https://www.tvtechnology.com/news/shure-brh31m-brh440m-and-brh441m-broadcast-headsets",
+    "accessed": "2026-12-08",
+    "note": "2012 launch price, not current; Shure US page redirects so US status unconfirmed"
+  },
+  "ears": "stereo",
+  "fit": "over-ear (circumaural), closed back"
 }

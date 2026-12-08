@@ -78,5 +78,27 @@
       "what": "launch press release 2024-07-02"
     }
   ],
-  "confidence": "confirmed (spec sheet)"
+  "confidence": "confirmed (spec sheet)",
+  "introduced": {
+    "year": 2024,
+    "month": 7,
+    "date_basis": "manufacturer press release",
+    "source": "https://gamingtrend.com/news/beyerdynamic-announces-their-latest-professional-gaming-headset-the-mmx-300-pro",
+    "confidence": "confirmed",
+    "note": "Press release dated 2024-07-02 (as reported by Gaming Trend); also https://techpowerup.com/324186/beyerdynamic-releases-mmx-300-pro-gaming-headset-with-studio-sound (2024-07-05). Third generation of MMX 300."
+  },
+  "discontinued": false,
+  "discontinued_source": "https://europe.beyerdynamic.com/p/mmx-300 (in stock, checked 2026-12-08)",
+  "rrp": {
+    "amount": 299.0,
+    "currency": "EUR",
+    "basis": "manufacturer list/MAP price (regular price on europe.beyerdynamic.com; sale 249 EUR)",
+    "source": "https://europe.beyerdynamic.com/p/mmx-300",
+    "accessed": "2026-12-08"
+  },
+  "ears": "stereo",
+  "ears_source": "https://europe.beyerdynamic.com/p/mmx-300",
+  "fit": "over-ear (circumaural)",
+  "back": "closed",
+  "fit_source": "https://europe.beyerdynamic.com/p/mmx-300"
 }

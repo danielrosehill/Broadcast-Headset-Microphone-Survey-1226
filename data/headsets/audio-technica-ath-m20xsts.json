@@ -85,5 +85,24 @@
       "what": "B&H listing, price"
     }
   ],
-  "confidence": "confirmed (spec sheet) for mic numbers and ADC; boom length, DSP, phantom null"
+  "confidence": "confirmed (spec sheet) for mic numbers and ADC; boom length, DSP, phantom null",
+  "introduced": {
+    "year": 2026,
+    "month": 8,
+    "date_basis": "manufacturer press release (TechPowerUp repost, 2026-08-26; checked 2026-12-08)",
+    "source": "https://www.techpowerup.com/351988/audio-technica-introduces-ath-m20xsts-streamset-headset",
+    "confidence": "confirmed"
+  },
+  "discontinued": null,
+  "rrp": {
+    "amount": 99,
+    "currency": "USD",
+    "basis": "manufacturer US list/MAP price",
+    "source": "https://www.audio-technica.com/en-us/ath-m20xsts",
+    "accessed": "2026-12-08",
+    "note": "one search summary mentioned $119 MAP, unverified"
+  },
+  "ears": "stereo",
+  "fit": "over-ear (circumaural), closed back",
+  "fit_source": "https://www.audio-technica.com/en-us/ath-m20xsts"
 }

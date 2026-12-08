@@ -80,5 +80,24 @@
       "what": "price/stock via page schema"
     }
   ],
-  "confidence": "confirmed (spec sheet)"
+  "confidence": "confirmed (spec sheet)",
+  "introduced": {
+    "year": 2012,
+    "month": 5,
+    "date_basis": "manufacturer press release (via TV Technology rewrite)",
+    "source": "https://www.tvtechnology.com/news/shure-brh31m-brh440m-and-brh441m-broadcast-headsets",
+    "confidence": "inferred"
+  },
+  "discontinued": false,
+  "discontinued_source": "https://www.shure.com/en-gb/products/microphones/brh441m-lc",
+  "rrp": {
+    "amount": 249,
+    "currency": "USD",
+    "basis": "MSRP from press release",
+    "source": "https://www.tvtechnology.com/news/shure-brh31m-brh440m-and-brh441m-broadcast-headsets",
+    "accessed": "2026-12-08",
+    "note": "2012 launch price, not current"
+  },
+  "ears": "mono",
+  "fit": "over-ear (circumaural), closed back (single ear cup, other ear open)"
 }

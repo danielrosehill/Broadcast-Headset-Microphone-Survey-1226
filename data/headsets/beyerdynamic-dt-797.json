@@ -76,5 +76,27 @@
       "what": "B&H price"
     }
   ],
-  "confidence": "confirmed (spec sheet)"
+  "confidence": "confirmed (spec sheet)",
+  "introduced": {
+    "year": 2008,
+    "month": 9,
+    "date_basis": "review date",
+    "source": "https://www.radioworld.com/news-and-business/new-headsets-roll-out-from-beyerdynamic",
+    "confidence": "confirmed",
+    "note": "Radio World 2008-09-22 reported DT 790 and DT 797 as new from beyerdynamic; this is a trade-press new-product report, not a manufacturer release. Article does not name the PV suffix."
+  },
+  "discontinued": false,
+  "discontinued_source": "https://europe.beyerdynamic.com/p/dt-797 (listed at 411 EUR, shipping available, checked 2026-12-08)",
+  "rrp": {
+    "amount": 569.99,
+    "currency": "USD",
+    "basis": "manufacturer list/MAP price (north-america.beyerdynamic.com product page)",
+    "source": "https://north-america.beyerdynamic.com/p/dt-797",
+    "accessed": "2026-12-08"
+  },
+  "ears": "stereo",
+  "ears_source": "https://europe.beyerdynamic.com/p/dt-797",
+  "fit": "over-ear (circumaural)",
+  "back": "closed",
+  "fit_source": "https://europe.beyerdynamic.com/p/dt-797"
 }

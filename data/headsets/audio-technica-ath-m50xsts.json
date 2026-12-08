@@ -80,5 +80,25 @@
       "what": "launch press release"
     }
   ],
-  "confidence": "confirmed (spec sheet); boom length, DSP null"
+  "confidence": "confirmed (spec sheet); boom length, DSP null",
+  "introduced": {
+    "year": 2023,
+    "month": 1,
+    "date_basis": "manufacturer press release",
+    "source": "https://www.audio-technica.com/en-us/press/audio-technica-introduces-ath-m50xsts-streamset-models-worlds-first-streaming-headsets",
+    "confidence": "confirmed"
+  },
+  "discontinued": false,
+  "discontinued_source": "https://www.audio-technica.com/en-us/ath-m50xsts",
+  "rrp": {
+    "amount": 219,
+    "currency": "USD",
+    "basis": "manufacturer US list/MAP price",
+    "source": "https://www.audio-technica.com/en-us/ath-m50xsts",
+    "accessed": "2026-12-08",
+    "note": "AT US 'From' price for the wired line; launch MSRP in 2023 press release was $199"
+  },
+  "ears": "stereo",
+  "fit": "over-ear (circumaural), closed back",
+  "fit_source": "https://www.audio-technica.com/en-us/ath-m50xsts"
 }

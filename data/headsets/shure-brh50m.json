@@ -50,5 +50,25 @@
       "what": "Shure product page: dynamic supercardioid, 270-degree boom, detachable XLR/1/4in cable"
     }
   ],
-  "confidence": "partial"
+  "confidence": "partial",
+  "introduced": {
+    "year": 2015,
+    "month": 4,
+    "date_basis": "NAMM/IBC announcement (trade-show coverage, SVG 2015-04-14)",
+    "source": "https://www.sportsvideo.org/2015/04/14/new-headset-mic-wireless-workbench-version-lead-shure-offerings/",
+    "confidence": "confirmed"
+  },
+  "discontinued": false,
+  "discontinued_source": "https://www.shure.com/en-US/products/microphones/brh50m-lc",
+  "rrp": {
+    "amount": 461,
+    "currency": "USD",
+    "basis": "manufacturer US store price (not labelled MAP)",
+    "source": "https://www.shure.com/en-US/products/microphones/brh50m-lc?variant=BRH50M",
+    "accessed": "2026-12-08",
+    "note": "B&H lists it as no longer available"
+  },
+  "ears": "stereo",
+  "fit": "on-ear (supra-aural), closed back",
+  "fit_source": "existing file headphones.type"
 }

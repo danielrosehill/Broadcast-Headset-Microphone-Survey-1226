@@ -11,7 +11,7 @@
 #set page(paper: "a4", flipped: true, margin: (x: 1.4cm, y: 1.5cm),
   footer: context [
     #set text(7pt, fill: luma(110))
-    Broadcast Headset Microphone Survey · data checked #checked · point-in-time snapshot, prices and availability date quickly
+    Broadcast Headset Microphone Survey · data checked #checked · point-in-time snapshot
     #h(1fr) #counter(page).display("1 / 1", both: true)
   ])
 #set text(font: "Libertinus Serif", size: 9.5pt)
@@ -84,10 +84,10 @@ These products are two things in one: a headphone and a head-worn microphone. Th
 Sorted within each group by upper frequency limit. Sensitivity and max SPL are as published.
 
 #let mic-table(ms) = table(
-  columns: (auto, auto, auto, auto, auto, auto, auto, auto, auto),
+  columns: (auto, auto, auto, auto, bar-w + 8pt, auto, auto, auto, auto),
   stroke: none, fill: zebra, inset: (x: 4pt, y: 3pt), align: (left, left, left, left, left, right, right, left, left),
   table.hline(stroke: 0.6pt),
-  hdr[Model][Element][Pattern][Response (Hz)][20 Hz #h(1fr) 20 kHz][Sens. mV/Pa][Max SPL dB][Power][Connector],
+  hdr[Model][Element][Pattern][Response (Hz)][#box(width: bar-w)[20 Hz #h(1fr) 20 kHz]][Sens. mV/Pa][Max SPL dB][Power][Connector],
   table.hline(stroke: 0.4pt),
   ..ms.map(m => (
     [*#short(m)*], m.element, m.pattern, fr-text(m), fr-bar(m),

@@ -68,5 +68,26 @@
       "what": "manufacturer spec table"
     }
   ],
-  "confidence": "confirmed (spec sheet); boom length null"
+  "confidence": "confirmed (spec sheet); boom length null",
+  "introduced": {
+    "year": 2023,
+    "month": null,
+    "date_basis": "manufacturer documentation (quick-start guide file dated 2023-05-17); no press release found",
+    "source": "https://docs.audio-technica.com/us/BPHS2a_QSG_382316970_V1_11L_web_230517.pdf",
+    "confidence": "inferred",
+    "original_model_year": 2018,
+    "original_model_year_source": "https://www.audio-technica.com/en-us/press/audio-technica-releases-new-rugged-bphs2-broadcast-headsets-for-news-and-sports-broadcasting"
+  },
+  "discontinued": false,
+  "discontinued_source": "https://www.audio-technica.com/en-us/bphs2",
+  "rrp": {
+    "amount": 359,
+    "currency": "USD",
+    "basis": "manufacturer US store price (not labelled MAP)",
+    "source": "https://www.audio-technica.com/en-us/bphs2",
+    "accessed": "2026-12-08",
+    "note": "359 UT / 369 XF4 / 379 base termination"
+  },
+  "ears": "stereo",
+  "fit": "on-ear (supra-aural), closed back"
 }

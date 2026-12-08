@@ -65,5 +65,21 @@
       "what": "cable compatibility overview (Sep 2021)"
     }
   ],
-  "confidence": "confirmed (spec sheet); EOL, no price"
+  "confidence": "confirmed (spec sheet); EOL, no price",
+  "introduced": {
+    "year": 2018,
+    "month": 4,
+    "date_basis": "manufacturer press release",
+    "source": "https://newsroom.sennheiser.com/new-300-pro-headphones-and-headsets-deliver-the-ultimate-in-comfort-214940",
+    "confidence": "confirmed",
+    "note": "Press release dated 2018-04-09 (NAB 2018); availability from August 2018"
+  },
+  "discontinued": true,
+  "discontinued_source": "https://www.sennheiser.com/en-us/catalog/products/microphones/hmd-300/hmd-300-pro-eol-506900",
+  "rrp": null,
+  "ears": "stereo",
+  "mono_variant": "HMD 301 PRO",
+  "fit": "over-ear (circumaural)",
+  "back": "closed",
+  "fit_source": "https://newsroom.sennheiser.com/new-300-pro-headphones-and-headsets-deliver-the-ultimate-in-comfort-214940"
 }

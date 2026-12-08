@@ -102,5 +102,36 @@
       "what": "Dale price/stock"
     }
   ],
-  "confidence": "confirmed (spec sheet) for mic/connectivity; boom length unpublished"
+  "confidence": "confirmed (spec sheet) for mic/connectivity; boom length unpublished",
+  "introduced": {
+    "year": 2005,
+    "month": 11,
+    "date_basis": "trade press announcement (TV Technology article dated 2005-11-01; no manufacturer press release found)",
+    "source": "https://www.tvtechnology.com/opinions/new-akg-headset-mics",
+    "confidence": "inferred"
+  },
+  "relaunch": {
+    "year": 2011,
+    "month": 4,
+    "note": "Trade press called it a 'Relaunch' (Musikmesse 2011) of HSC/HSD 171/271 with suggested retail prices; what changed is not stated. Further 'new/latest additions' coverage Sep 2012 (IBC/Prolight+Sound). Specs in this file come from the 2005 brochure.",
+    "sources": [
+      "https://www.svconline.com/?p=70144",
+      "https://www.svconline.com/?p=62017",
+      "https://www.radioworld.com/?p=49827"
+    ]
+  },
+  "discontinued": null,
+  "discontinued_note": "akg.com/Harman pages returned HTTP 403, so manufacturer status not verified. Retailers mixed: Bax Music UK, Adorama US and Sonic Electronix list HSC 271 as discontinued/unavailable (search results 2026-12-08); Thomann, Connection, SHI still list items.",
+  "rrp": null,
+  "rrp_historical": {
+    "amount": 249,
+    "currency": "USD",
+    "basis": "suggested retail price quoted in trade press at 2011 relaunch (not a current manufacturer list/MAP)",
+    "source": "https://www.svconline.com/?p=70144",
+    "year": 2011
+  },
+  "ears": "stereo",
+  "mono_variant": "HSD 271 Single",
+  "fit": "over-ear (circumaural)",
+  "back": "closed"
 }

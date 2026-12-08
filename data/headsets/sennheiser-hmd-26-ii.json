@@ -97,5 +97,24 @@
       "what": "Thomann EUR price via aggregator (secondary)"
     }
   ],
-  "confidence": "confirmed (spec sheet)"
+  "confidence": "inferred",
+  "year": 2014,
+  "month": null,
+  "date_basis": "manufacturer datasheet dated 2014-09-09 (not a press release)",
+  "source": "https://www.sennheiser.com/globalassets/digizuite/40990-en-hmd26-ii_505771_505776_09092014_pdb_de.pdf",
+  "note": "Earliest dated Sennheiser document found for the -II revision is a datasheet dated 2014-09-09 (filename 09092014); no press release or announcement found, so year is an upper bound, not confirmed",
+  "original_model_year": {
+    "year": 2010,
+    "month": null,
+    "basis": "NAB 2010 trade coverage of original series",
+    "source": "https://www.tvtechnology.com/equipment/sennheiser-introduces-hmd-26"
+  },
+  "discontinued": true,
+  "discontinued_source": "https://www.sennheiser.com/en-us/catalog/products/headphones/hmd-26-s-a4e1cd2a/hmd-26-ii-600s-eol-505775",
+  "rrp": null,
+  "ears": "stereo",
+  "fit": "on-ear (supra-aural)",
+  "back": "closed",
+  "fit_source": "https://www.sennheiser.com/en-us/catalog/products/headphones/hmd-26-s-a4e1cd2a/hmd-26-ii-600s-eol-505775",
+  "mono_variant": "HMD 26-II-600S"
 }

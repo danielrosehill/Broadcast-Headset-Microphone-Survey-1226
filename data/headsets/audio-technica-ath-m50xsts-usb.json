@@ -92,5 +92,25 @@
       "what": "sidetone, ADC"
     }
   ],
-  "confidence": "confirmed (spec sheet); mic sensitivity for USB null; boom length null"
+  "confidence": "confirmed (spec sheet); mic sensitivity for USB null; boom length null",
+  "introduced": {
+    "year": 2023,
+    "month": 1,
+    "date_basis": "manufacturer press release",
+    "source": "https://www.audio-technica.com/en-us/press/audio-technica-introduces-ath-m50xsts-streamset-models-worlds-first-streaming-headsets",
+    "confidence": "confirmed"
+  },
+  "discontinued": false,
+  "discontinued_source": "https://www.audio-technica.com/en-us/ath-m50xsts",
+  "rrp": {
+    "amount": 229,
+    "currency": "USD",
+    "basis": "MSRP from press release",
+    "source": "https://www.audio-technica.com/en-us/press/audio-technica-introduces-ath-m50xsts-streamset-models-worlds-first-streaming-headsets",
+    "accessed": "2026-12-08",
+    "note": "2023 launch MSRP; current AT US page shows a From price of $219 not separated for USB"
+  },
+  "ears": "stereo",
+  "fit": "over-ear (circumaural), closed back",
+  "fit_source": "https://www.audio-technica.com/en-us/ath-m50xsts"
 }

@@ -64,5 +64,24 @@
       "what": "manufacturer spec table"
     }
   ],
-  "confidence": "confirmed (spec sheet); sensitivity, boom length null"
+  "confidence": "confirmed (spec sheet); sensitivity, boom length null",
+  "introduced": {
+    "year": 2026,
+    "month": 10,
+    "date_basis": "MSRP from press release",
+    "source": "https://www.techpowerup.com/354267/audio-technica-introduces-ath-m50xsts-wl-streamset-wireless-headset",
+    "confidence": "inferred"
+  },
+  "discontinued": null,
+  "rrp": {
+    "amount": 299,
+    "currency": "USD",
+    "basis": "manufacturer US list/MAP price",
+    "source": "https://www.audio-technica.com/en-us/ath-m50xsts-wl",
+    "accessed": "2026-12-08",
+    "note": "AT US page also showed it as unavailable"
+  },
+  "ears": "stereo",
+  "fit": "over-ear (circumaural), closed back",
+  "fit_source": "https://www.audio-technica.com/en-us/ath-m50xsts-wl"
 }

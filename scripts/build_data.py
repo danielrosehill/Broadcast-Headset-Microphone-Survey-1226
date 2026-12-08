@@ -95,6 +95,17 @@ def price(p):
             "date": p.get("accessed") or p.get("date")}
 
 
+def ears(d):
+    e = txt(d.get("ears")).lower()
+    label = {"stereo": "Stereo", "mono": "Mono", "none": "Mic only"}.get(e, "n/p")
+    return label + (" (mono: " + d["mono_variant"] + ")" if d.get("mono_variant") else "")
+
+
+def fit(s):
+    s = txt(s).lower()
+    return "Over-ear" if s.startswith("over") else "On-ear" if s.startswith("on") else "—" if s == "none" else "n/p"
+
+
 out = []
 for f in sorted((root / "data/headsets").glob("*.json")):
     d = json.loads(f.read_text())
@@ -118,8 +129,8 @@ for f in sorted((root / "data/headsets").glob("*.json")):
         "power": phantom(mic.get("phantom_power")),
         "connector": connector(con),
         "usb_adc": " / ".join(x for x in (txt(usb.get("bit_depth")), txt(usb.get("sample_rate_khz"))) if x) if con.get("native_usb") else "",
-        "ears": d.get("ears") or "n/p",
-        "fit": d.get("fit") or "n/p",
+        "ears": ears(d),
+        "fit": fit(d.get("fit")),
         "boom_mm": (d.get("boom") or {}).get("length_mm"),
         "boom_extends": (d.get("boom") or {}).get("extendable"),
         "intro_year": intro.get("year"),

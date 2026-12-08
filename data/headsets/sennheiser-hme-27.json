@@ -89,5 +89,23 @@
       "what": "Thomann EUR (secondary)"
     }
   ],
-  "confidence": "confirmed (spec sheet)"
+  "confidence": "confirmed (spec sheet)",
+  "introduced": {
+    "year": 2016,
+    "month": 9,
+    "date_basis": "manufacturer press release",
+    "source": "https://www.prweb.com/releases/2016/09/prweb13689985.htm",
+    "confidence": "confirmed",
+    "note": "Original 27 series launch at IBC 2016 (press release dated 2016-09-15; replaced the 26 series per tvtechnology.com). The 2024 relaunch (article numbers 7003xx) is mentioned in this file's notes via retailer listings; no manufacturer relaunch date was found."
+  },
+  "original_model_year": 2016,
+  "relaunch_year": null,
+  "discontinued": null,
+  "discontinued_note": "Old article numbers are EOL on sennheiser.com but the 2024 relaunch articles (700322/700323/700324) were not confirmed as current or EOL; null by design.",
+  "rrp": null,
+  "rrp_note": "No manufacturer-published list price found (retailer MSRPs such as BGS 699 are not manufacturer-published).",
+  "ears": "stereo",
+  "fit": "over-ear (circumaural)",
+  "back": "closed",
+  "fit_source": "https://www.prweb.com/releases/2016/09/prweb13689985.htm"
 }

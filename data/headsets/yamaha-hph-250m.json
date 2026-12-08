@@ -76,5 +76,12 @@
       "what": "retailer page: 40 mm driver, 3.5 mm TRRS, price $179.99"
     }
   ],
-  "confidence": "partial"
+  "confidence": "partial",
+  "introduced": null,
+  "discontinued": null,
+  "rrp": null,
+  "rrp_note": "Yamaha US page unreachable; retailer MSRP $219 seen only via snippet, not recorded",
+  "ears": "stereo",
+  "fit": null,
+  "fit_note": "closed back per retailer descriptions; circumaural vs supra-aural not found"
 }

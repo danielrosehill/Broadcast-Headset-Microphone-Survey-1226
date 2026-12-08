@@ -103,5 +103,23 @@
       "what": "original ModMic USB spec incl. omni 50 Hz-20 kHz and uni 100 Hz-10 kHz"
     }
   ],
-  "confidence": "partial (manufacturer page; frequency response, DSP, boom length unpublished)"
+  "confidence": "partial (manufacturer page; frequency response, DSP, boom length unpublished)",
+  "introduced": {
+    "year": 2024,
+    "month": 7,
+    "date_basis": "first retailer listing (Antlion store listing, 2024-07-30)",
+    "source": "https://antlionaudio.com/products/modmic-usb-2.json",
+    "confidence": "inferred"
+  },
+  "discontinued": false,
+  "discontinued_source": "https://antlionaudio.com/products/modmic-usb-2",
+  "rrp": {
+    "amount": 99.95,
+    "currency": "USD",
+    "basis": "manufacturer US list/MAP price",
+    "source": "https://antlionaudio.com/products/modmic-usb-2.json",
+    "accessed": "2026-12-08"
+  },
+  "ears": "none",
+  "fit": "none"
 }
