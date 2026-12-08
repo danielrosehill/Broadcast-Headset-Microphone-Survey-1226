@@ -8,6 +8,8 @@ A point-in-time survey of **broadcast headsets**: head-worn headphone + boom-mic
 
 | Path | Contents |
 |---|---|
+| [`report/Broadcast-Headset-Microphone-Survey-1226.pdf`](report/Broadcast-Headset-Microphone-Survey-1226.pdf) | **The report**: mic comparison by element (response bars, sensitivity, SPL, power), form factor and price, dates by manufacturer. Built from `report/survey.typ` by GitHub Actions (`.github/workflows/build-pdf.yml`) on every data change |
+| `scripts/build_data.py` | Normalises `data/headsets/*.json` into `data/all.json`, the input for the Typst report |
 | `docs/brief.md` | The research brief: why, scope, comparison criteria, open questions, first browsing notes |
 | `data/schema.json` | Fields recorded for each headset |
 | `data/headsets/*.json` | One file per model, with a source for each spec |
