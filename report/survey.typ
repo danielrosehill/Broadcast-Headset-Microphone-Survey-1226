@@ -59,7 +59,7 @@
   block(width: 100%, height: 100%, fill: wash, stroke: (top: 3pt + accent), inset: 10pt, breakable: false)[
     #mono(upper(label), size: 8pt, fill: accent, weight: "bold") \
     #v(1pt)
-    #text(size: 14pt, weight: "bold", fill: main, short(w))#if w.at("same_mic_as", default: ()).len() > 0 [#text(size: 10pt, fill: main)[ / #w.same_mic_as.map(x => x.split(" ").slice(1).join(" ")).join(" / ")]] \
+    #text(size: 14pt, weight: "bold", fill: main, short(w))#if w.at("same_mic_as", default: ()).len() > 0 { text(size: 10pt, fill: main, " / " + w.same_mic_as.map(x => x.split(" ").slice(1).join(" ")).join(" / ")) } \
     #text(size: 9pt, fill: mute)[#usd(w.price_usd) · #w.element · #lower(w.pattern) · #fr-text(w) Hz · #w.connector] \
     #v(2pt)
     #text(size: 9.5pt, why) \
