@@ -82,7 +82,7 @@
   tag("5 · Connect"), [USB, XLR or 3.5 mm; phantom power; avoiding processing],
   tag("6 · Technology"), [What fits on a boom, and whether it can match a desk mic],
   tag("7 · Market"), [Growth, naming, who is still launching],
-  tag("Appendix", fill: accent), [Spec tables, dates, raw data for every model, rejected candidates, sources],
+  tag("Appendix", fill: accent), [Spec tables, dates, rejected candidates, sources. Raw data for every model: separate data-appendix PDF],
 )
 #v(1fr)
 #text(size: 8pt, fill: mute)[*Point-in-time caveat.* Prices, availability and lineups are a snapshot from #checked and date quickly. Prices are the manufacturer's US list price or one dated US street listing. `n/p` = not published: nothing is guessed. Grades rank *published specifications*, which manufacturers measure differently; they are not listening tests.]
@@ -235,25 +235,9 @@ Sorted by price. RRP is the manufacturer's list price; "street" is one dated lis
   )
 ]
 
-= Raw data: every field collected
+= Raw data
 
-Every field of every model file, exactly as the research recorded it (`data/headsets/*.json`), before any normalising. Sources follow each record.
-
-#set text(size: 7.2pt)
-#columns(3, gutter: 10pt)[
-  #for r in raw {
-    block(breakable: true, above: 9pt, below: 3pt, width: 100%)[
-      #block(sticky: true, below: 3pt, width: 100%, fill: if r.in_category { main } else { mute }, inset: (x: 4pt, y: 3pt),
-        text(fill: white, weight: "semibold", size: 8pt, r.model))
-      #table(columns: (auto, 1fr), inset: (x: 2pt, y: 1.6pt), fill: zebra,
-        ..r.fields.filter(f => f.at(0) != "model").map(f => (text(font: monos, size: 6.3pt, fill: mute, f.at(0)), f.at(1))).flatten())
-      #for s in r.sources [
-        #text(size: 6.3pt, fill: mute)[↳ #s.at(0) #if s.at(1) != "" { link(s.at(1), s.at(1).replace("/", "/\u{200b}")) } #s.at(2)] \
-      ]
-    ]
-  }
-]
-#set text(size: 9.8pt)
+Every field collected for every model, exactly as the research recorded it before normalising, with all sources, is in a separate data appendix: #link(repo + "/blob/main/report/Broadcast-Headset-Microphone-Survey-1226-Raw-Data.pdf")[`Broadcast-Headset-Microphone-Survey-1226-Raw-Data.pdf`]. The machine-readable versions are `data/all.json` (normalised, one record per model) and `data/headsets/*.json` (raw).
 
 = Excluded and rejected candidates
 

@@ -20,10 +20,11 @@ jobs:
       - run: uv run scripts/build_data.py
       - run: typst fonts | grep -i plex | head -5
       - run: typst compile --root . report/survey.typ report/Broadcast-Headset-Microphone-Survey-1226.pdf
+      - run: typst compile --root . report/raw-data.typ report/Broadcast-Headset-Microphone-Survey-1226-Raw-Data.pdf
       - uses: actions/upload-artifact@v4
         with:
           name: survey-pdf
-          path: report/Broadcast-Headset-Microphone-Survey-1226.pdf
+          path: report/*.pdf
       - name: Commit PDF and normalised data
         run: |
           git config user.name "github-actions[bot]"

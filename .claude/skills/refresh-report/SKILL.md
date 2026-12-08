@@ -23,11 +23,18 @@ Run `find-candidates`.
 
 Set `data/meta.json` → `checked` to today (YYYY-MM-DD). The PDF title box, footer and price headers read it from there. Also update the date in `README.md` and in the "Findings so far" heading if the findings changed.
 
-## 4. Rebuild and verify
+## 4. Update the narrative
+
+Grades, bands, the frontier and all tables are generated, but the prose is hand-written and goes stale. Re-read the new `data/all.json` (`best_in_band`, `pareto`, `parity`) and update:
+- `report/survey.typ`: the page-1 **Bottom line** bullets and `band-notes` (one paragraph per price band).
+- `data/manufacturers.json`: each group's `summary`, `status`, and the `written` date. Add a group when a new brand has more than one in-category model.
+- `report/section-*.typ`: only where the findings changed (USB, technology, market).
+
+## 5. Rebuild and verify
 
 ```
 uv run scripts/build_data.py && uv run scripts/build_table.py
 ```
-Commit and push; `.github/workflows/build-pdf.yml` builds the PDF (never compile locally). `gh run watch` the run, pull, render pages with `pdftoppm -r 80 -png report/*.pdf /tmp/bhs/p`, and look at them: new rows present, nothing overflowing, the date updated.
+Commit and push; `.github/workflows/build-pdf.yml` builds the PDF (never compile locally). `gh run watch` the run, pull, render pages with `pdftoppm -r 60 -png report/Broadcast-Headset-Microphone-Survey-1226.pdf /tmp/bhs/p`, and look at them: new rows present, nothing overflowing, the date updated.
 
 Report what changed: price moves, discontinued, added, rejected.

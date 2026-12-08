@@ -132,18 +132,18 @@
   let incat = models.filter(m => m.in_category)
   let rows = incat.sorted(key: m => (if m.quality_points == none { 99 } else { -m.quality_points }, if m.price_usd == none { 99999 } else { m.price_usd }))
   table(
-    columns: (auto, auto, auto, auto, auto, auto, auto, auto),
+    columns: (2.2fr, auto, auto, auto, auto, auto, 1.6fr, auto),
     stroke: none, inset: (x: 4pt, y: 2.6pt),
     fill: zebra,
     align: (left, left, left, left, right, left, left, center),
     table.hline(stroke: 0.6pt),
-    th[Model][Conn.][Quality][Desk parity][Price][Price grade][Element / response][Frontier],
+    th[Model][Conn.][Quality][Parity][Price][Price grade][Element / response][Best value],
     table.hline(stroke: 0.4pt),
     ..rows.map(m => (
       text(8.5pt, weight: "bold", short(m)),
       box(mark(conn-group(m), size: 6pt)),
       dots(m.quality_grade),
-      text(8pt, if m.parity.len() == 0 { [—] } else { m.parity.join(", ") }),
+      text(8pt, if m.parity.len() == 0 { [—] } else { m.parity.map(x => x.split(" ").last()).join(" + ") }),
       text(8.5pt, if m.price_usd == none { np } else { "$" + str(calc.round(m.price_usd)) }),
       if m.price_grade == none { np } else { dots(m.price_grade) },
       text(8pt)[#m.element, #if m.fr_low == none { "n/p" } else { str(m.fr_low) + "–" + str(m.fr_high) + " Hz" }],
