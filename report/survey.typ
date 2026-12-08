@@ -103,7 +103,7 @@
   #bullet[*New launches come from the creator side.* Audio-Technica is the only maker with 2026 models. The classic XLR commentary lines (Sennheiser, Shure, AKG) date from 2005–2018.]
 ]
 
-#v(2pt)
+#pagebreak()
 #mono("IN THIS REPORT", size: 8pt, fill: accent, weight: "bold")
 #v(-4pt)
 #table(columns: (34mm, 1fr), align: horizon, inset: (x: 0pt, y: 5pt),
@@ -117,8 +117,8 @@
   tag("7 · Market"), [Growth, naming, who is still launching],
   tag("Appendix", fill: accent), [Spec tables, dates, rejected candidates, sources. Raw data for every model: separate data-appendix PDF],
 )
-#v(1fr)
-#text(size: 8pt, fill: mute)[*Point-in-time caveat.* Prices, availability and lineups are a snapshot from #checked and date quickly. Prices are the manufacturer's US list price or one dated US street listing. `n/p` = not published: nothing is guessed. Grades rank *published specifications*, which manufacturers measure differently; they are not listening tests.]
+#v(10pt)
+#text(size: 9pt, fill: mute)[*Point-in-time caveat.* Prices, availability and lineups are a snapshot from #checked and date quickly. Prices are the manufacturer's US list price or one dated US street listing. `n/p` = not published: nothing is guessed. Grades rank *published specifications*, which manufacturers measure differently; they are not listening tests.]
 
 // ======================= 1. OVERVIEW =======================
 = Overview: quality, price and value
