@@ -222,6 +222,29 @@ for m in out:
         o is not m and o["quality_points"] >= m["quality_points"] and o["price_usd"] <= m["price_usd"]
         and (o["quality_points"] > m["quality_points"] or o["price_usd"] < m["price_usd"]) for o in priced)
 
+# Awards. Best sound quality: most quality points; ties go to the more extended low end, then higher output, then lower price.
+# Best value: quality points per US$100, among headsets that at least match the Samson Q2U on paper.
+ranked = [m for m in out if m["in_category"] and m["quality_points"] is not None]
+for m in out:
+    m["value_index"] = round(m["quality_points"] / m["price_usd"] * 100, 2) if m in ranked and m["price_usd"] else None
+    m["rank_quality"] = m["rank_value"] = None
+by_q = sorted(ranked, key=lambda m: (-m["quality_points"], m["fr_low"], -(m["sens_mv_pa"] or 0), m["price_usd"] or 1e9))
+seen_mics, rank = set(), 0
+for m in by_q:  # same published mic (e.g. AKG HSC 171 vs 271) counts once; the cheaper sibling is listed
+    key = (m["manufacturer"], m["element"], m["fr_low"], m["fr_high"], m["sens_mv_pa"])
+    if key in seen_mics:
+        continue
+    seen_mics.add(key)
+    rank += 1
+    m["rank_quality"] = rank
+    m["same_mic_as"] = [o["model"].split(" (")[0] for o in by_q if o is not m and (o["manufacturer"], o["element"], o["fr_low"], o["fr_high"], o["sens_mv_pa"]) == key]
+    if rank == 3:
+        break
+q2u_pts = REFERENCES[0]["quality_points"]
+by_v = sorted([m for m in ranked if m["value_index"] is not None and m["quality_points"] >= q2u_pts], key=lambda m: -m["value_index"])
+for i, m in enumerate(by_v[:3]):
+    m["rank_value"] = i + 1
+
 meta = json.loads((root / "data/meta.json").read_text())
 (root / "data/all.json").write_text(json.dumps({"generated_from": "data/headsets/*.json", "checked": meta["checked"], "references": REFERENCES, "bands": BANDS,
                                                  "models": out}, indent=1, ensure_ascii=False))

@@ -28,6 +28,9 @@ Mic element and polar pattern; frequency response (wideband vs narrowband); on-b
 
 ## Findings so far (2026-12-08)
 
+- **Best overall sound quality (on paper): AKG HSC 271** (the HSC 171 has the same mic), about US$272. Runners-up: Sennheiser HME 27, DPA d:fine in-ear broadcast.
+- **Best value for money: Audio-Technica ATH-M20xSTS**, US$99. Runners-up: Senal SMH-1020CH2, Rode NTH-100M.
+
 The full table is `docs/comparison.md`. Per-brand notes are in `docs/findings-*.md`.
 
 - **The ATH-M20xSTS and ATH-M50xSTS have the same published mic specs.** Both: back-electret condenser, "unidirectional" (marketed as cardioid), −44.5 dB, 50–20,000 Hz at 3 cm. Checked on audio-technica.com. A-T doesn't say they share a capsule, so that part is inferred. The M20xSTS doesn't connect over USB natively: its 3.5 mm adapters do the conversion, at 16/24-bit and 48/96 kHz. The M50xSTS-USB has a built-in converter at up to 24-bit/96 kHz.

@@ -72,7 +72,10 @@
    ],
    "price_band": "$200–299",
    "best_in_band": false,
-   "pareto": false
+   "pareto": false,
+   "value_index": 1.43,
+   "rank_quality": null,
+   "rank_value": null
   },
   {
    "file": "akg-hsc-271.json",
@@ -117,7 +120,13 @@
    ],
    "price_band": "$200–299",
    "best_in_band": true,
-   "pareto": true
+   "pareto": true,
+   "value_index": 1.47,
+   "rank_quality": 1,
+   "rank_value": null,
+   "same_mic_as": [
+    "AKG HSC 171"
+   ]
   },
   {
    "file": "akg-hsd-171.json",
@@ -159,7 +168,10 @@
    "parity": [],
    "price_band": "$400–499",
    "best_in_band": false,
-   "pareto": false
+   "pareto": false,
+   "value_index": 0.53,
+   "rank_quality": null,
+   "rank_value": null
   },
   {
    "file": "akg-hsd-271.json",
@@ -201,7 +213,10 @@
    "parity": [],
    "price_band": "$200–299",
    "best_in_band": false,
-   "pareto": false
+   "pareto": false,
+   "value_index": 0.92,
+   "rank_quality": null,
+   "rank_value": null
   },
   {
    "file": "antlion-audio-modmic-usb-2.json",
@@ -249,7 +264,10 @@
    "parity": [],
    "price_band": null,
    "best_in_band": false,
-   "pareto": false
+   "pareto": false,
+   "value_index": null,
+   "rank_quality": null,
+   "rank_value": null
   },
   {
    "file": "audio-technica-ath-m20xsts.json",
@@ -299,7 +317,10 @@
    ],
    "price_band": "Under $200",
    "best_in_band": true,
-   "pareto": true
+   "pareto": true,
+   "value_index": 3.79,
+   "rank_quality": null,
+   "rank_value": 1
   },
   {
    "file": "audio-technica-ath-m50xsts-usb.json",
@@ -349,7 +370,10 @@
    ],
    "price_band": "$200–299",
    "best_in_band": false,
-   "pareto": false
+   "pareto": false,
+   "value_index": 1.42,
+   "rank_quality": null,
+   "rank_value": null
   },
   {
    "file": "audio-technica-ath-m50xsts-wl.json",
@@ -399,7 +423,10 @@
    ],
    "price_band": "$200–299",
    "best_in_band": false,
-   "pareto": false
+   "pareto": false,
+   "value_index": 1.09,
+   "rank_quality": null,
+   "rank_value": null
   },
   {
    "file": "audio-technica-ath-m50xsts.json",
@@ -449,7 +476,10 @@
    ],
    "price_band": "$200–299",
    "best_in_band": false,
-   "pareto": false
+   "pareto": false,
+   "value_index": 1.71,
+   "rank_quality": null,
+   "rank_value": null
   },
   {
    "file": "audio-technica-bphs1.json",
@@ -499,7 +529,10 @@
    ],
    "price_band": "$200–299",
    "best_in_band": false,
-   "pareto": false
+   "pareto": false,
+   "value_index": 1.46,
+   "rank_quality": null,
+   "rank_value": null
   },
   {
    "file": "audio-technica-bphs2.json",
@@ -547,7 +580,10 @@
    "parity": [],
    "price_band": "$300–399",
    "best_in_band": false,
-   "pareto": false
+   "pareto": false,
+   "value_index": 0.7,
+   "rank_quality": null,
+   "rank_value": null
   },
   {
    "file": "audio-technica-bphs2c.json",
@@ -595,7 +631,10 @@
    "parity": [],
    "price_band": "$400–499",
    "best_in_band": false,
-   "pareto": false
+   "pareto": false,
+   "value_index": 0.66,
+   "rank_quality": null,
+   "rank_value": null
   },
   {
    "file": "audio-technica-bphs2s.json",
@@ -643,7 +682,10 @@
    "parity": [],
    "price_band": "$300–399",
    "best_in_band": false,
-   "pareto": false
+   "pareto": false,
+   "value_index": 0.74,
+   "rank_quality": null,
+   "rank_value": null
   },
   {
    "file": "beyerdynamic-dt-109.json",
@@ -679,7 +721,10 @@
    "parity": [],
    "price_band": null,
    "best_in_band": false,
-   "pareto": false
+   "pareto": false,
+   "value_index": null,
+   "rank_quality": null,
+   "rank_value": null
   },
   {
    "file": "beyerdynamic-dt-290.json",
@@ -727,7 +772,10 @@
    "parity": [],
    "price_band": "$500 and up",
    "best_in_band": false,
-   "pareto": false
+   "pareto": false,
+   "value_index": 0.45,
+   "rank_quality": null,
+   "rank_value": null
   },
   {
    "file": "beyerdynamic-dt-297.json",
@@ -777,7 +825,10 @@
    ],
    "price_band": "$500 and up",
    "best_in_band": false,
-   "pareto": false
+   "pareto": false,
+   "value_index": 0.71,
+   "rank_quality": null,
+   "rank_value": null
   },
   {
    "file": "beyerdynamic-dt-797.json",
@@ -827,7 +878,10 @@
    ],
    "price_band": "$500 and up",
    "best_in_band": false,
-   "pareto": false
+   "pareto": false,
+   "value_index": 0.66,
+   "rank_quality": null,
+   "rank_value": null
   },
   {
    "file": "beyerdynamic-mmx-300-pro.json",
@@ -878,7 +932,10 @@
    ],
    "price_band": null,
    "best_in_band": false,
-   "pareto": false
+   "pareto": false,
+   "value_index": null,
+   "rank_quality": null,
+   "rank_value": null
   },
   {
    "file": "clear-com-cc-220.json",
@@ -914,7 +971,10 @@
    "parity": [],
    "price_band": null,
    "best_in_band": false,
-   "pareto": false
+   "pareto": false,
+   "value_index": null,
+   "rank_quality": null,
+   "rank_value": null
   },
   {
    "file": "clear-com-cc-300.json",
@@ -950,7 +1010,10 @@
    "parity": [],
    "price_band": null,
    "best_in_band": false,
-   "pareto": false
+   "pareto": false,
+   "value_index": null,
+   "rank_quality": null,
+   "rank_value": null
   },
   {
    "file": "clear-com-cc-400.json",
@@ -986,7 +1049,10 @@
    "parity": [],
    "price_band": null,
    "best_in_band": false,
-   "pareto": false
+   "pareto": false,
+   "value_index": null,
+   "rank_quality": null,
+   "rank_value": null
   },
   {
    "file": "dpa-dfine-in-ear-broadcast.json",
@@ -1024,7 +1090,11 @@
    ],
    "price_band": null,
    "best_in_band": false,
-   "pareto": false
+   "pareto": false,
+   "value_index": null,
+   "rank_quality": 3,
+   "rank_value": null,
+   "same_mic_as": []
   },
   {
    "file": "heil-pro-set-6.json",
@@ -1060,7 +1130,10 @@
    "parity": [],
    "price_band": null,
    "best_in_band": false,
-   "pareto": false
+   "pareto": false,
+   "value_index": null,
+   "rank_quality": null,
+   "rank_value": null
   },
   {
    "file": "heil-pro-set-elite.json",
@@ -1102,7 +1175,10 @@
    "parity": [],
    "price_band": "$200–299",
    "best_in_band": false,
-   "pareto": false
+   "pareto": false,
+   "value_index": 0.76,
+   "rank_quality": null,
+   "rank_value": null
   },
   {
    "file": "pliant-phs-sb210.json",
@@ -1146,7 +1222,10 @@
    ],
    "price_band": "$400–499",
    "best_in_band": false,
-   "pareto": false
+   "pareto": false,
+   "value_index": 0.74,
+   "rank_quality": null,
+   "rank_value": null
   },
   {
    "file": "pliant-phs-sb210e.json",
@@ -1182,7 +1261,10 @@
    "parity": [],
    "price_band": null,
    "best_in_band": false,
-   "pareto": false
+   "pareto": false,
+   "value_index": null,
+   "rank_quality": null,
+   "rank_value": null
   },
   {
    "file": "riedel-air.json",
@@ -1218,7 +1300,10 @@
    "parity": [],
    "price_band": null,
    "best_in_band": false,
-   "pareto": false
+   "pareto": false,
+   "value_index": null,
+   "rank_quality": null,
+   "rank_value": null
   },
   {
    "file": "riedel-max.json",
@@ -1254,7 +1339,10 @@
    "parity": [],
    "price_band": null,
    "best_in_band": false,
-   "pareto": false
+   "pareto": false,
+   "value_index": null,
+   "rank_quality": null,
+   "rank_value": null
   },
   {
    "file": "riedel-pro.json",
@@ -1290,7 +1378,10 @@
    "parity": [],
    "price_band": null,
    "best_in_band": false,
-   "pareto": false
+   "pareto": false,
+   "value_index": null,
+   "rank_quality": null,
+   "rank_value": null
   },
   {
    "file": "rode-nth-100m.json",
@@ -1334,7 +1425,10 @@
    ],
    "price_band": "Under $200",
    "best_in_band": false,
-   "pareto": false
+   "pareto": false,
+   "value_index": 1.86,
+   "rank_quality": null,
+   "rank_value": 3
   },
   {
    "file": "rts-ph-44.json",
@@ -1376,7 +1470,10 @@
    "parity": [],
    "price_band": null,
    "best_in_band": false,
-   "pareto": false
+   "pareto": false,
+   "value_index": null,
+   "rank_quality": null,
+   "rank_value": null
   },
   {
    "file": "samson-deu1.json",
@@ -1420,7 +1517,10 @@
    ],
    "price_band": null,
    "best_in_band": false,
-   "pareto": false
+   "pareto": false,
+   "value_index": null,
+   "rank_quality": null,
+   "rank_value": null
   },
   {
    "file": "senal-smh-1010ch.json",
@@ -1464,7 +1564,10 @@
    ],
    "price_band": "Under $200",
    "best_in_band": false,
-   "pareto": false
+   "pareto": false,
+   "value_index": 1.82,
+   "rank_quality": null,
+   "rank_value": null
   },
   {
    "file": "senal-smh-1020ch2.json",
@@ -1508,7 +1611,10 @@
    ],
    "price_band": "Under $200",
    "best_in_band": false,
-   "pareto": false
+   "pareto": false,
+   "value_index": 1.91,
+   "rank_quality": null,
+   "rank_value": 2
   },
   {
    "file": "sennheiser-hmd-26-ii.json",
@@ -1550,7 +1656,10 @@
    "parity": [],
    "price_band": "$500 and up",
    "best_in_band": false,
-   "pareto": false
+   "pareto": false,
+   "value_index": 0.5,
+   "rank_quality": null,
+   "rank_value": null
   },
   {
    "file": "sennheiser-hmd-27.json",
@@ -1594,7 +1703,10 @@
    ],
    "price_band": "$500 and up",
    "best_in_band": false,
-   "pareto": false
+   "pareto": false,
+   "value_index": 0.54,
+   "rank_quality": null,
+   "rank_value": null
   },
   {
    "file": "sennheiser-hmd-280-pro.json",
@@ -1630,7 +1742,10 @@
    "parity": [],
    "price_band": null,
    "best_in_band": false,
-   "pareto": false
+   "pareto": false,
+   "value_index": null,
+   "rank_quality": null,
+   "rank_value": null
   },
   {
    "file": "sennheiser-hmd-300-pro.json",
@@ -1666,7 +1781,10 @@
    "parity": [],
    "price_band": null,
    "best_in_band": false,
-   "pareto": false
+   "pareto": false,
+   "value_index": null,
+   "rank_quality": null,
+   "rank_value": null
   },
   {
    "file": "sennheiser-hmd-300.json",
@@ -1710,7 +1828,10 @@
    ],
    "price_band": "$300–399",
    "best_in_band": true,
-   "pareto": false
+   "pareto": false,
+   "value_index": 0.93,
+   "rank_quality": null,
+   "rank_value": null
   },
   {
    "file": "sennheiser-hmdc-26-ii.json",
@@ -1746,7 +1867,10 @@
    "parity": [],
    "price_band": null,
    "best_in_band": false,
-   "pareto": false
+   "pareto": false,
+   "value_index": null,
+   "rank_quality": null,
+   "rank_value": null
   },
   {
    "file": "sennheiser-hmdc-27.json",
@@ -1790,7 +1914,10 @@
    ],
    "price_band": "$500 and up",
    "best_in_band": false,
-   "pareto": false
+   "pareto": false,
+   "value_index": 0.5,
+   "rank_quality": null,
+   "rank_value": null
   },
   {
    "file": "sennheiser-hme-26-ii.json",
@@ -1834,7 +1961,10 @@
    ],
    "price_band": "$400–499",
    "best_in_band": true,
-   "pareto": false
+   "pareto": false,
+   "value_index": 0.79,
+   "rank_quality": null,
+   "rank_value": null
   },
   {
    "file": "sennheiser-hme-27.json",
@@ -1879,7 +2009,11 @@
    ],
    "price_band": "$500 and up",
    "best_in_band": true,
-   "pareto": false
+   "pareto": false,
+   "value_index": 0.67,
+   "rank_quality": 2,
+   "rank_value": null,
+   "same_mic_as": []
   },
   {
    "file": "sennheiser-hme-46.json",
@@ -1923,7 +2057,10 @@
    ],
    "price_band": null,
    "best_in_band": false,
-   "pareto": false
+   "pareto": false,
+   "value_index": null,
+   "rank_quality": null,
+   "rank_value": null
   },
   {
    "file": "shure-brh31m.json",
@@ -1971,7 +2108,10 @@
    "parity": [],
    "price_band": "Under $200",
    "best_in_band": false,
-   "pareto": false
+   "pareto": false,
+   "value_index": 1.38,
+   "rank_quality": null,
+   "rank_value": null
   },
   {
    "file": "shure-brh440m.json",
@@ -2013,7 +2153,10 @@
    "parity": [],
    "price_band": "$200–299",
    "best_in_band": false,
-   "pareto": false
+   "pareto": false,
+   "value_index": 0.92,
+   "rank_quality": null,
+   "rank_value": null
   },
   {
    "file": "shure-brh441m.json",
@@ -2061,7 +2204,10 @@
    "parity": [],
    "price_band": "$200–299",
    "best_in_band": false,
-   "pareto": false
+   "pareto": false,
+   "value_index": 1.1,
+   "rank_quality": null,
+   "rank_value": null
   },
   {
    "file": "shure-brh50m.json",
@@ -2103,7 +2249,10 @@
    "parity": [],
    "price_band": "$400–499",
    "best_in_band": false,
-   "pareto": false
+   "pareto": false,
+   "value_index": null,
+   "rank_quality": null,
+   "rank_value": null
   },
   {
    "file": "superlux-hmc660x.json",
@@ -2141,7 +2290,10 @@
    ],
    "price_band": null,
    "best_in_band": false,
-   "pareto": false
+   "pareto": false,
+   "value_index": null,
+   "rank_quality": null,
+   "rank_value": null
   },
   {
    "file": "superlux-hmd660x.json",
@@ -2177,7 +2329,10 @@
    "parity": [],
    "price_band": null,
    "best_in_band": false,
-   "pareto": false
+   "pareto": false,
+   "value_index": null,
+   "rank_quality": null,
+   "rank_value": null
   },
   {
    "file": "yamaha-hph-250m.json",
@@ -2219,7 +2374,10 @@
    "parity": [],
    "price_band": null,
    "best_in_band": false,
-   "pareto": false
+   "pareto": false,
+   "value_index": null,
+   "rank_quality": null,
+   "rank_value": null
   }
  ]
 }

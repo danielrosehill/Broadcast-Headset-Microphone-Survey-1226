@@ -23,3 +23,5 @@
 - Self-noise isn't scored because most headsets don't publish it.
 - Two models with the same points can sound very different.
 - The grade ranks what is published, not how the mic sounds.
+
+**Awards.** *Best overall sound quality* ranks headsets by quality points, then lower low-end limit, then higher output, then lower price. Headsets from the same maker with an identical published mic are counted once. *Best value* ranks by quality points per US$100, among headsets at Samson Q2U level or better. Both are computed in `build_data.py` (`rank_quality`, `rank_value`).

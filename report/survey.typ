@@ -52,6 +52,30 @@
   ]
 }
 
+// ---------- awards (computed in scripts/build_data.py: rank_quality, rank_value) ----------
+#let award-card(label, ranking, why, extra) = {
+  let ms = models.filter(m => m.at(ranking) != none).sorted(key: m => m.at(ranking))
+  let w = ms.first()
+  block(width: 100%, height: 100%, fill: wash, stroke: (top: 3pt + accent), inset: 10pt, breakable: false)[
+    #mono(upper(label), size: 8pt, fill: accent, weight: "bold") \
+    #v(1pt)
+    #text(size: 14pt, weight: "bold", fill: main, short(w))#if w.at("same_mic_as", default: ()).len() > 0 [#text(size: 10pt, fill: main)[ / #w.same_mic_as.map(x => x.split(" ").slice(1).join(" ")).join(" / ")]] \
+    #text(size: 9pt, fill: mute)[#usd(w.price_usd) · #w.element · #lower(w.pattern) · #fr-text(w) Hz · #w.connector] \
+    #v(2pt)
+    #text(size: 9.5pt, why) \
+    #v(2pt)
+    #text(size: 8.5pt, fill: mute)[Runners-up: #ms.slice(1).map(m => short(m) + " (" + usd(m.price_usd) + ")").join(", "). #extra]
+  ]
+}
+#let awards() = grid(columns: (1fr, 1fr), column-gutter: 10pt, rows: (auto),
+  award-card("Best overall sound quality", "rank_quality",
+    [The widest published response (20 Hz–20 kHz) at the highest output (25 mV/Pa), and the only headset that publishes its self-noise (22 dB(A)). It matches an AT2020 on paper. XLR only, needs 48 V phantom.],
+    [Ranked on quality points, then low-end extension, then output.]),
+  award-card("Best value for money", "rank_value",
+    [Q2U-level spec (condenser, 50 Hz–20 kHz) for US\$99, with USB-A and USB-C adapters in the box, so it records straight into a phone or laptop. About 2× the quality points per dollar of the next best.],
+    [Ranked on quality points per US\$100, among headsets at Q2U level or better.]),
+)
+
 // ======================= PAGE 1: BRIEF =======================
 #text(font: monos, size: 21pt, weight: "bold", fill: main)[Broadcast Headset \ Microphone Survey]
 #v(-6pt)
@@ -61,10 +85,12 @@
 #v(2pt)
 #text(size: 9pt, fill: mute)[#models.len() headsets surveyed, #incat.len() in category · data checked #checked · every spec cited in #link(repo)[the repository]]
 
+#v(2pt)
+#awards()
+
 #callout(label: "Bottom line", hot: false)[
   #set text(size: 10.5pt)
-  #bullet[*Best value overall: the Audio-Technica ATH-M20xSTS (US\$99).* It matches a Samson Q2U on paper (condenser, 50 Hz–20 kHz) and plugs into a phone or laptop via its bundled USB adapters.]
-  #bullet[*Cheapest at AT2020 level: AKG HSC 271 / 171 (about US\$270–280).* 20 Hz–20 kHz, 25 mV/Pa, 22 dB(A) self-noise. XLR only, needs 48 V phantom power, and the cable is often sold separately.]
+  #bullet[*The best-sounding headset on paper is also cheap.* The AKG HSC 271 (about US\$272) beats US\$600 Sennheiser and Beyerdynamic models on published specs. Its catches: an XLR interface with phantom power, a cable often sold separately, and uncertain current availability.]
   #bullet[*Above about US\$300 you pay for build, isolation and broadcast connectors, not a better mic spec.* Only the Sennheiser HME 27 (US\$599) adds a third AT2020-level option.]
   #bullet[*Flat, unprocessed audio over USB is possible*, but the operating system usually decides it. On Android record with `UNPROCESSED`; on Windows turn enhancements off. Native USB exists only in Audio-Technica's StreamSets.]
   #bullet[*New launches come from the creator side.* Audio-Technica is the only maker with 2026 models. The classic XLR commentary lines (Sennheiser, Shure, AKG) date from 2005–2018.]
