@@ -1,14 +1,19 @@
 {
-  "$comment": "One file per model in data/headsets/<manufacturer>-<model-slug>.json. Use null for unknown, never guess. Every non-null spec needs a source in sources[].",
+  "$comment": "One file per model in data/headsets/<manufacturer>-<model-slug>.json. Use null for unknown, never guess. Every non-null spec needs a source in sources[]. data/all.json is generated from these files by scripts/build_data.py; never edit all.json by hand.",
   "model": "Audio-Technica BPHS1",
   "manufacturer": "Audio-Technica",
-  "variants": ["e.g. stereo/mono, USB/analogue, cable options"],
+  "variants": [
+    "e.g. stereo/mono, USB/analogue, cable options"
+  ],
   "in_category": true,
   "category_note": "why it does or does not qualify as a broadcast-grade head-worn mic",
   "mic": {
     "element": "dynamic | condenser | back-electret condenser",
     "polar_pattern": "cardioid | hypercardioid | supercardioid | omni",
-    "frequency_response_hz": [40, 20000],
+    "frequency_response_hz": [
+      40,
+      20000
+    ],
     "sensitivity": "as published, with units",
     "max_spl_db": null,
     "impedance_ohm": null,
@@ -17,9 +22,15 @@
     "wideband": true
   },
   "connectivity": {
-    "termination": ["XLR3M (mic)", "1/4in TRS (headphones)"],
+    "termination": [
+      "XLR3M (mic)",
+      "1/4in TRS (headphones)"
+    ],
     "native_usb": false,
-    "usb_adc": {"bit_depth": null, "sample_rate_khz": null},
+    "usb_adc": {
+      "bit_depth": null,
+      "sample_rate_khz": null
+    },
     "split_mic_headphone_cables": true,
     "detachable_cable": true,
     "dual_usb_and_xlr": false
@@ -30,9 +41,43 @@
     "detachable": false,
     "side_swappable": true
   },
-  "headphones": {"type": "closed stereo", "driver_mm": null},
-  "price": [{"amount": 240, "currency": "USD", "seller": "Amazon.com", "date": "2026-12-08"}],
+  "headphones": {
+    "type": "closed stereo",
+    "driver_mm": null
+  },
+  "price": [
+    {
+      "amount": 240,
+      "currency": "USD",
+      "seller": "Amazon.com",
+      "date": "2026-12-08"
+    }
+  ],
   "notes": "",
-  "sources": [{"url": "", "accessed": "2026-12-08", "what": "manufacturer spec sheet"}],
-  "confidence": "confirmed (spec sheet) | partial | inferred"
+  "sources": [
+    {
+      "url": "",
+      "accessed": "2026-12-08",
+      "what": "manufacturer spec sheet"
+    }
+  ],
+  "confidence": "confirmed (spec sheet) | partial | inferred",
+  "ears": "stereo | mono | none (mic only). Add mono_variant: \"<model>\" when a single-ear version exists",
+  "fit": "over-ear (circumaural) | on-ear (supra-aural) | none, plus closed/open back where published. Add fit_source if not from a spec sheet",
+  "introduced": {
+    "year": 2019,
+    "month": null,
+    "date_basis": "manufacturer press release | first retailer listing | review date | trade-show announcement",
+    "source": "<url>",
+    "confidence": "confirmed | inferred",
+    "original_model_year": null
+  },
+  "discontinued": null,
+  "rrp": {
+    "amount": 0,
+    "currency": "USD",
+    "basis": "manufacturer US list/MAP price | MSRP from press release (say \"launch\" if it is a launch-year price)",
+    "source": "<url>",
+    "accessed": "YYYY-MM-DD"
+  }
 }

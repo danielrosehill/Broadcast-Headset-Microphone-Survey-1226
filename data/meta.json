@@ -1,0 +1,7 @@
+{
+  "checked": "2026-12-08",
+  "checked_note": "Date of the last full refresh (skill refresh-report). Per-value access dates live in each data/headsets/*.json source entry.",
+  "search_terms_used": ["broadcast headset", "podcast headset", "podcasting headset", "commentary headset", "streaming headset", "broadcast headset USB", "USB-C broadcast headset"],
+  "retailers_checked": ["Amazon.com", "B&H", "Adorama", "Thomann", "broadcastdesign.co.il", "a European broadcast distributor"],
+  "last_candidate_sweep": "2026-12-08"
+}

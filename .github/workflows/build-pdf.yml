@@ -4,7 +4,7 @@ name: Build PDF
 on:
   push:
     branches: [main]
-    paths: ["data/headsets/**", "report/*.typ", "scripts/build_data.py", ".github/workflows/build-pdf.yml"]
+    paths: ["data/headsets/**", "data/meta.json", "report/*.typ", "scripts/build_data.py", ".github/workflows/build-pdf.yml"]
   workflow_dispatch:
 permissions:
   contents: write

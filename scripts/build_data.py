@@ -146,6 +146,7 @@ for f in sorted((root / "data/headsets").glob("*.json")):
         "source": ((d.get("sources") or [{}])[0] or {}).get("url", ""),
     })
 
-(root / "data/all.json").write_text(json.dumps({"generated_from": "data/headsets/*.json", "checked": "2026-12-08",
+meta = json.loads((root / "data/meta.json").read_text())
+(root / "data/all.json").write_text(json.dumps({"generated_from": "data/headsets/*.json", "checked": meta["checked"],
                                                  "models": out}, indent=1, ensure_ascii=False))
 print(f"{len(out)} models -> data/all.json")

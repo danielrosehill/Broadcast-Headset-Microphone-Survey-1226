@@ -1,0 +1,18 @@
+{
+  "_comment": "Candidates looked at and left out, so later sweeps (skill find-candidates) don't redo them. One entry per product family. Re-open an entry only if a new revision or spec sheet changes the reason.",
+  "rejected": [
+    {"name": "Sony INZONE H5 / H9 / H7 / H3", "reason": "Gaming; H5 has no published mic response; H9/H7 mic 100-8000 Hz", "checked": "2026-12-08"},
+    {"name": "Hollyland Solidcom C1 / SE family", "reason": "Wireless intercom; noise-cancelling mic, no mic spec; USB-C is charging only", "checked": "2026-12-08"},
+    {"name": "BEACN Headset", "reason": "Native USB-C 24/96 but always-on-by-default DSP and no published mic response; DSP bypass unverified. Re-check if BEACN publishes a mic spec", "checked": "2026-12-08"},
+    {"name": "Antlion ModMic USB (original), ModMic Wireless, Uni 2+", "reason": "Superseded / wireless / analogue only; ModMic USB 2 kept as borderline", "checked": "2026-12-08"},
+    {"name": "SteelSeries Arctis family", "reason": "Gaming, narrowband (to 6.5-10 kHz), noise-cancelling bidirectional", "checked": "2026-12-08"},
+    {"name": "ECS WordCommander USB", "reason": "Speech-recognition headset, mic 50 Hz-5 kHz, DSP sound card", "checked": "2026-12-08"},
+    {"name": "Budget USB headsets (Daichi O2, Jedel SH-712, A4Tech FH320U, Aluratek)", "reason": "Narrowband mics", "checked": "2026-12-08"},
+    {"name": "Business headsets (Jabra Evolve, Yealink, Poly, EPOS business, Sennheiser PC 7/8 USB, Logitech H-series)", "reason": "Call-centre DSP, no published mic spec", "checked": "2026-12-08"},
+    {"name": "GaiRen USB-C referee headsets", "reason": "Referee intercom earpieces", "checked": "2026-12-08"},
+    {"name": "Desk/handheld USB+XLR mics (Samson Q2U/Q9U, Shure MV7+, Rode PodMic USB, AT ATR2100x-USB, HyperX)", "reason": "Not head-worn", "checked": "2026-12-08"},
+    {"name": "Bodypack head-worn mics (DPA 4488/6066, Samson DE50x/DE10x/SE10x/SE60x, Point Source CO-8WD, Behringer BD440, PULSE MIC-3000X4)", "reason": "Wireless-bodypack mics, no headphones; relevant only to the extendable-boom question", "checked": "2026-12-08"},
+    {"name": "Yamaha YH-G01", "reason": "Gaming headset", "checked": "2026-12-08"},
+    {"name": "Philips (model not recorded)", "reason": "Borderline per the author's browse; not assessed", "checked": "2026-12-08"}
+  ]
+}

@@ -10,6 +10,10 @@ A point-in-time survey of **broadcast headsets**: head-worn headphone + boom-mic
 |---|---|
 | [`report/Broadcast-Headset-Microphone-Survey-1226.pdf`](report/Broadcast-Headset-Microphone-Survey-1226.pdf) | **The report**: mic comparison by element (response bars, sensitivity, SPL, power), form factor and price, dates by manufacturer. Built from `report/survey.typ` by GitHub Actions (`.github/workflows/build-pdf.yml`) on every data change |
 | `scripts/build_data.py` | Normalises `data/headsets/*.json` into `data/all.json`, the input for the Typst report |
+| `data/all.json` | **All models in one JSON file**, normalised (generated: edit `data/headsets/*.json`, never this) |
+| `data/meta.json` | Snapshot date shown in the PDF, search terms and retailers covered |
+| `data/rejected.json` | Candidates looked at and left out, with reasons |
+| `.claude/skills/` | Agent skills: `add-headset`, `find-candidates`, `refresh-report` |
 | `docs/brief.md` | The research brief: why, scope, comparison criteria, open questions, first browsing notes |
 | `data/schema.json` | Fields recorded for each headset |
 | `data/headsets/*.json` | One file per model, with a source for each spec |
