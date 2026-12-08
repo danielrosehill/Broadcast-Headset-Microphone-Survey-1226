@@ -29,6 +29,7 @@
     "amount": 279.99,
     "currency": "USD",
     "source": "123dj.com (listed regular $559.99)",
+    "launch_price": false,
     "date": "2026-12-08"
    },
    "confidence": "confirmed (spec sheet)",
@@ -62,6 +63,7 @@
     "amount": 272,
     "currency": "USD",
     "source": "Thomann (thomannmusic.com, USD page)",
+    "launch_price": false,
     "date": "2026-12-08"
    },
    "confidence": "confirmed (spec sheet)",
@@ -95,6 +97,7 @@
     "amount": 470,
     "currency": "USD",
     "source": "SHI (MSRP only, from search-result snippet; page returned HTTP 403)",
+    "launch_price": false,
     "date": "2026-12-08"
    },
    "confidence": "confirmed (spec sheet)",
@@ -128,6 +131,7 @@
     "amount": 273,
     "currency": "USD",
     "source": "Thomann (thomannmusic.com, USD page)",
+    "launch_price": false,
     "date": "2026-12-08"
    },
    "confidence": "confirmed (spec sheet)",
@@ -160,12 +164,14 @@
     "amount": 99.95,
     "currency": "USD",
     "source": "https://antlionaudio.com/products/modmic-usb-2.json",
+    "launch_price": false,
     "date": "2026-12-08"
    },
    "street": {
     "amount": 99.95,
     "currency": "USD",
     "source": "Amazon.com (page snapshot 2026-12-03)",
+    "launch_price": false,
     "date": "2026-12-08"
    },
    "confidence": "partial (manufacturer page",
@@ -198,12 +204,14 @@
     "amount": 99,
     "currency": "USD",
     "source": "https://www.audio-technica.com/en-us/ath-m20xsts",
+    "launch_price": false,
     "date": "2026-12-08"
    },
    "street": {
     "amount": 99,
     "currency": "USD",
     "source": "audio-technica.com US",
+    "launch_price": false,
     "date": "2026-12-08"
    },
    "confidence": "confirmed (spec sheet)",
@@ -236,12 +244,14 @@
     "amount": 229,
     "currency": "USD",
     "source": "https://www.audio-technica.com/en-us/press/audio-technica-introduces-ath-m50xsts-streamset-models-worlds-first-streaming-headsets",
+    "launch_price": true,
     "date": "2026-12-08"
    },
    "street": {
     "amount": 219,
     "currency": "USD",
     "source": "audio-technica.com US ('From' price, USB variant price not separated)",
+    "launch_price": false,
     "date": "2026-12-08"
    },
    "confidence": "confirmed (spec sheet)",
@@ -274,12 +284,14 @@
     "amount": 299,
     "currency": "USD",
     "source": "https://www.audio-technica.com/en-us/ath-m50xsts-wl",
+    "launch_price": false,
     "date": "2026-12-08"
    },
    "street": {
     "amount": 299,
     "currency": "USD",
     "source": "audio-technica.com US",
+    "launch_price": false,
     "date": "2026-12-08"
    },
    "confidence": "confirmed (spec sheet)",
@@ -312,12 +324,14 @@
     "amount": 219,
     "currency": "USD",
     "source": "https://www.audio-technica.com/en-us/ath-m50xsts",
+    "launch_price": false,
     "date": "2026-12-08"
    },
    "street": {
     "amount": 219,
     "currency": "USD",
     "source": "audio-technica.com US ('From' price)",
+    "launch_price": false,
     "date": "2026-12-08"
    },
    "confidence": "confirmed (spec sheet)",
@@ -350,12 +364,14 @@
     "amount": 239,
     "currency": "USD",
     "source": "https://www.audio-technica.com/en-us/bphs1",
+    "launch_price": false,
     "date": "2026-12-08"
    },
    "street": {
     "amount": 239,
     "currency": "USD",
     "source": "audio-technica.com US ('From')",
+    "launch_price": false,
     "date": "2026-12-08"
    },
    "confidence": "confirmed (spec sheet)",
@@ -388,12 +404,14 @@
     "amount": 359,
     "currency": "USD",
     "source": "https://www.audio-technica.com/en-us/bphs2",
+    "launch_price": false,
     "date": "2026-12-08"
    },
    "street": {
     "amount": 359,
     "currency": "USD",
     "source": "audio-technica.com US ('From')",
+    "launch_price": false,
     "date": "2026-12-08"
    },
    "confidence": "confirmed (spec sheet)",
@@ -426,12 +444,14 @@
     "amount": 419,
     "currency": "USD",
     "source": "https://www.audio-technica.com/en-us/bphs2c",
+    "launch_price": false,
     "date": "2026-12-08"
    },
    "street": {
     "amount": 419,
     "currency": "USD",
     "source": "audio-technica.com US ('From')",
+    "launch_price": false,
     "date": "2026-12-08"
    },
    "confidence": "confirmed (spec sheet)",
@@ -464,12 +484,14 @@
     "amount": 339,
     "currency": "USD",
     "source": "https://www.audio-technica.com/en-us/bphs2s",
+    "launch_price": false,
     "date": "2026-12-08"
    },
    "street": {
     "amount": 339,
     "currency": "USD",
     "source": "audio-technica.com US ('From')",
+    "launch_price": false,
     "date": "2026-12-08"
    },
    "confidence": "confirmed (spec sheet)",
@@ -502,12 +524,14 @@
     "amount": 549.99,
     "currency": "USD",
     "source": "https://north-america.beyerdynamic.com/p/dt-290-mk-ii",
+    "launch_price": false,
     "date": "2026-12-08"
    },
    "street": {
     "amount": 499.99,
     "currency": "USD",
     "source": "Full Compass (DT 290 MK II 200/80), list 599.99, ships 14-17 business days",
+    "launch_price": false,
     "date": "2026-12-08"
    },
    "confidence": "confirmed (spec sheet)",
@@ -540,12 +564,14 @@
     "amount": 529.99,
     "currency": "USD",
     "source": "https://north-america.beyerdynamic.com/p/dt-297-pv",
+    "launch_price": false,
     "date": "2026-12-08"
    },
    "street": {
     "amount": 529.99,
     "currency": "USD",
     "source": "B&H Photo (80 ohm 701467, in stock)",
+    "launch_price": false,
     "date": "2026-12-08"
    },
    "confidence": "confirmed (spec sheet)",
@@ -578,12 +604,14 @@
     "amount": 569.99,
     "currency": "USD",
     "source": "https://north-america.beyerdynamic.com/p/dt-797",
+    "launch_price": false,
     "date": "2026-12-08"
    },
    "street": {
     "amount": 569.99,
     "currency": "USD",
     "source": "B&H Photo (497894, in stock)",
+    "launch_price": false,
     "date": "2026-12-08"
    },
    "confidence": "confirmed (spec sheet)",
@@ -616,12 +644,14 @@
     "amount": 299.0,
     "currency": "EUR",
     "source": "https://europe.beyerdynamic.com/p/mmx-300",
+    "launch_price": false,
     "date": "2026-12-08"
    },
    "street": {
     "amount": 329.99,
     "currency": "USD",
     "source": "beyerdynamic North America (list 379.99)",
+    "launch_price": false,
     "date": "2026-12-08"
    },
    "confidence": "confirmed (spec sheet)",
@@ -655,6 +685,7 @@
     "amount": 175.12,
     "currency": "USD",
     "source": "B&H Photo",
+    "launch_price": false,
     "date": "2026-12-08"
    },
    "confidence": "confirmed (manufacturer datasheet)",
@@ -688,6 +719,7 @@
     "amount": 34.99,
     "currency": "USD",
     "source": "B&H Photo (temporarily out of stock)",
+    "launch_price": false,
     "date": "2026-12-08"
    },
    "confidence": "partial (UP1 from manufacturer",
@@ -721,6 +753,7 @@
     "amount": 549,
     "currency": "USD",
     "source": "B&H Photo (listed as 'HMD 26' 700318, dual-ear, no cable, in stock)",
+    "launch_price": false,
     "date": "2026-12-08"
    },
    "confidence": "inferred",
@@ -754,6 +787,7 @@
     "amount": 599,
     "currency": "USD",
     "source": "BGS (bgs.cc), MSRP 699",
+    "launch_price": false,
     "date": "2026-12-08"
    },
    "confidence": "confirmed (spec sheet)",
@@ -815,6 +849,7 @@
     "amount": 349,
     "currency": "USD",
     "source": "B&H Photo (HMD 300 700315, in stock)",
+    "launch_price": false,
     "date": "2026-12-08"
    },
    "confidence": "confirmed (spec sheet)",
@@ -876,6 +911,7 @@
     "amount": 649,
     "currency": "USD",
     "source": "B&H Photo (700324, in stock)",
+    "launch_price": false,
     "date": "2026-12-08"
    },
    "confidence": "confirmed (spec sheet)",
@@ -909,6 +945,7 @@
     "amount": 474.95,
     "currency": "USD",
     "source": "B&H Photo (HME26-II-600-8 omni, special order, 2-4 weeks)",
+    "launch_price": false,
     "date": "2026-12-08"
    },
    "confidence": "inferred",
@@ -942,6 +979,7 @@
     "amount": 599,
     "currency": "USD",
     "source": "B&H Photo (700323, in stock)",
+    "launch_price": false,
     "date": "2026-12-08"
    },
    "confidence": "confirmed (spec sheet)",
@@ -974,6 +1012,7 @@
     "amount": 299,
     "currency": "USD",
     "source": "https://www.tvtechnology.com/news/shure-brh31m-brh440m-and-brh441m-broadcast-headsets",
+    "launch_price": true,
     "date": "2026-12-08"
    },
    "street": null,
@@ -1007,12 +1046,14 @@
     "amount": 249,
     "currency": "USD",
     "source": "https://www.tvtechnology.com/news/shure-brh31m-brh440m-and-brh441m-broadcast-headsets",
+    "launch_price": true,
     "date": "2026-12-08"
    },
    "street": {
     "amount": 241,
     "currency": "USD",
     "source": "Dale Pro Audio (BRH441M-LC, less cable)",
+    "launch_price": false,
     "date": "2026-12-08"
    },
    "confidence": "confirmed (spec sheet)",
@@ -1045,6 +1086,7 @@
     "amount": 461,
     "currency": "USD",
     "source": "https://www.shure.com/en-US/products/microphones/brh50m-lc?variant=BRH50M",
+    "launch_price": false,
     "date": "2026-12-08"
    },
    "street": null,
@@ -1079,6 +1121,7 @@
     "amount": 179.99,
     "currency": "USD",
     "source": "AVLGEAR (avlgear.com; a second listing at $149.99 also seen)",
+    "launch_price": false,
     "date": "2026-12-08"
    },
    "confidence": "partial",

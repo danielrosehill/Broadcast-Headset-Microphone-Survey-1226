@@ -91,7 +91,9 @@ def connector(con):
 def price(p):
     if not isinstance(p, dict) or p.get("amount") in (None, 0):
         return None
+    basis = (txt(p.get("basis")) + " " + txt(p.get("note"))).lower()
     return {"amount": p["amount"], "currency": p.get("currency", ""), "source": p.get("source") or p.get("seller"),
+            "launch_price": "launch" in basis and "list/map" not in basis,
             "date": p.get("accessed") or p.get("date")}
 
 

@@ -26,7 +26,7 @@
   let r = calc.round(x, digits: digits)
   if r == calc.round(r) { str(int(r)) } else { str(r) }
 }
-#let money(p) = if p == none { np } else { [#str(p.amount) #p.currency] }
+#let money(p) = if p == none { np } else { [#str(p.amount) #p.currency#if p.at("launch_price", default: false) [†]] }
 #let khz(hz) = if hz >= 1000 { str(calc.round(hz / 1000, digits: 1)) + "k" } else { str(hz) }
 #let fr-text(m) = if m.fr_low == none { np } else { [#khz(m.fr_low)–#khz(m.fr_high)] }
 
@@ -125,7 +125,7 @@ Sorted by list price. RRP is the manufacturer's list price. "Street" is one date
   )).flatten(),
   table.hline(stroke: 0.6pt),
 )
-#text(8pt)[\* Introduction year inferred (e.g. first retailer listing), not taken from a manufacturer announcement.]
+#text(8pt)[\* Introduction year inferred (e.g. first retailer listing), not taken from a manufacturer announcement. † Launch-year list price; the manufacturer publishes no current list price.]
 
 = By manufacturer, with dates
 
