@@ -1,0 +1,24 @@
+{
+  "model": "Senal SMH-1010CH",
+  "manufacturer": "Senal",
+  "variants": ["SMH-1010CH (single-sided; this file)", "SMH-1010CH2 (revision, spec not read)"],
+  "in_category": true,
+  "category_note": "Sold for TV and radio broadcast, sports and theatre comms; B&H publishes dynamic cardioid mic with 50 Hz-18 kHz. Spec is from the B&H listing, not a Senal page (Senal/Anubis-style bot walls blocked the manufacturer pages).",
+  "mic": {"element": "dynamic", "polar_pattern": "cardioid", "frequency_response_hz": [50, 18000], "sensitivity": "-79 dB (reference not stated by B&H)", "max_spl_db": null, "impedance_ohm": 200, "phantom_power": "none (dynamic)", "onboard_dsp": "none published (B&H: noise cancelling: No)", "wideband": true},
+  "connectivity": {"termination": ["twist-locking jack at headset; cables sold separately (Telex/PortaCom/3.5 mm/XLR kits)"], "native_usb": false, "usb_adc": {"bit_depth": null, "sample_rate_khz": null}, "split_mic_headphone_cables": null, "detachable_cable": true, "dual_usb_and_xlr": false},
+  "boom": {"length_mm": null, "extendable": false, "detachable": false, "side_swappable": true},
+  "headphones": {"type": "closed-back dynamic, single-sided", "driver_mm": 40, "note": "20-20,000 Hz, 400 ohm, THD 5%, 209.8 g (7.4 oz)"},
+  "price": [{"amount": 179, "currency": "USD", "seller": "B&H (kit-only listing)", "date": "2026-12-08"}],
+  "notes": "Gooseneck rotates 180 degrees for left or right; mute switch when the gooseneck is vertical. No output cable included. Boom length not published.",
+  "sources": [
+    {"url": "https://www.bhphotovideo.com/c/product/1098505-REG/senal_smh_1010ch_dual_sided_broadcast_communication_headset.html", "accessed": "2026-12-08", "what": "B&H spec table and overview: mic type, pattern, response, sensitivity, impedance, driver, weight, price"}
+  ],
+  "confidence": "partial (retailer listing)",
+  "ears": "mono",
+  "fit": "over-ear (circumaural), closed-back",
+  "fit_source": "https://www.bhphotovideo.com/c/product/1098505-REG/senal_smh_1010ch_dual_sided_broadcast_communication_headset.html",
+  "introduced": {"year": null, "month": null, "date_basis": null, "source": null, "confidence": "inferred", "original_model_year": null, "note": "No launch date found."},
+  "discontinued": null,
+  "rrp": null,
+  "rrp_note": "Only B&H retail price found; no Senal list price read."
+}

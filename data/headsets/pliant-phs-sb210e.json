@@ -1,0 +1,25 @@
+{
+  "model": "Pliant Technologies PHS-SB210E SmartBoom PRO (electret)",
+  "manufacturer": "Pliant Technologies",
+  "variants": ["PHS-SB210E-U", "PHS-SB210E-DMG (dual 3.5 mm)", "PHS-SB110E (single-ear)"],
+  "in_category": true,
+  "category_note": "Electret sibling of the SB210; published 20-16,000 Hz unidirectional condenser. Electret needs bias power from the intercom beltpack.",
+  "mic": {"element": "electret condenser", "polar_pattern": "unidirectional", "frequency_response_hz": [20, 16000], "sensitivity": "-45 ± 2 dBV/Pa at 1 kHz", "max_spl_db": null, "impedance_ohm": null, "phantom_power": "bias voltage (value not read); output impedance 1-1.9 kOhm", "onboard_dsp": "none published", "wideband": true},
+  "connectivity": {"termination": ["5 ft (1.52 m) cable, removable crossbolt; unterminated or XLR/3.5 mm per SKU"], "native_usb": false, "usb_adc": {"bit_depth": null, "sample_rate_khz": null}, "split_mic_headphone_cables": false, "detachable_cable": true, "dual_usb_and_xlr": false},
+  "boom": {"length_mm": 215.9, "extendable": false, "detachable": false, "side_swappable": true},
+  "headphones": {"type": "closed-back circumaural dynamic, dual", "driver_mm": null, "note": "20-20,000 Hz, 100 ohm, 121 dB SPL/mW (retailer listing)"},
+  "price": [],
+  "notes": "Electret figures come from Full Compass pages that mislabel them under dynamic SKUs, corroborated only by a search-result summary of the Pliant data sheet. Output impedance is published as a 1-1.9 kOhm range, so impedance_ohm is null.",
+  "sources": [
+    {"url": "https://www.fullcompass.com/prod/587903-pliant-technologies-phs-sb210-u-smartboom-dual-ear-headset-unterminated", "accessed": "2026-12-08", "what": "Full Compass listing carrying the electret spec block (20-16,000 Hz, -45 dBV/Pa, unidirectional, 1-1.9 kOhm)"}
+  ],
+  "confidence": "partial (retailer page; data sheet not opened)",
+  "ears": "stereo",
+  "mono_variant": "Pliant PHS-SB110E",
+  "fit": "over-ear (circumaural), closed back",
+  "fit_source": "https://www.fullcompass.com/prod/587903-pliant-technologies-phs-sb210-u-smartboom-dual-ear-headset-unterminated",
+  "introduced": {"year": null, "month": null, "date_basis": null, "source": null, "confidence": "inferred", "original_model_year": null, "note": "No launch date found."},
+  "discontinued": null,
+  "rrp": null,
+  "rrp_note": "No price captured for the E version."
+}

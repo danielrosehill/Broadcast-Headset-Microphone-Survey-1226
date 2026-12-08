@@ -1,0 +1,32 @@
+{
+  "rejected": [
+    {"name": "Beyerdynamic MMX 330 PRO", "reason": "Gaming-marketed; beyerdynamic page gives back-electret cardioid condenser but no mic frequency response, sensitivity or boom length; dual 3.5 mm. Sibling MMX 300 PRO already recorded as out of category", "checked": "2026-12-08"},
+    {"name": "Riedel OnAir 200 / 400 / 500 series (launched 2026-09-08)", "reason": "New intercom headset platform (200 single-ear analogue XLR4F or fixed USB-C; 400 single/dual; 500 high-noise) but no mic element/response published in launch coverage or Riedel brochure 202604, which predates OnAir. Re-check once OnAir datasheets appear. The older Riedel AIR/PRO/MAX/RUN/TAC lines publish mic specs (e.g. MAX 40 Hz-12 kHz hypercardioid) and are a separate brand sweep, not assessed here", "checked": "2026-12-08"},
+    {"name": "Sennheiser HMDC 46 / HMEC 46", "reason": "Searched twice; no Sennheiser page or retailer listing found under these names. Only HMD 46 and HME 46 (and -3 / -31 variants) exist", "checked": "2026-12-08"},
+    {"name": "Sennheiser HMD 46 / HMD 46-3", "reason": "Dynamic counterpart of the HME 46; only the pattern (supercardioid) was seen, no mic response or sensitivity found; EOL articles (500849). Re-check if a datasheet is located", "checked": "2026-12-08"},
+    {"name": "Beyerdynamic DT 280 / DT 280 MK II", "reason": "Search returned only headphone-driver specs (10-30,000 Hz); no mic spec found. Mono variants and DT 290/297 already recorded", "checked": "2026-12-08"},
+    {"name": "Audio-Technica BPHS1-XF4", "reason": "Intercom-cable (4-pin XLRF) version of the already-covered BPHS1 with the same dynamic mic; belongs in BPHS1 variants (existing file not edited per instructions)", "checked": "2026-12-08"},
+    {"name": "Audio-Technica Japan-only broadcast models", "reason": "Nothing found in the searches run (no Japan-only headset model surfaced); needs a Japanese-language search of audio-technica.com/ja", "checked": "2026-12-08"},
+    {"name": "DPA d:fine In-Ear Broadcast headset mic (2026)", "reason": "Head-worn mic for hosts/guests wearing IEMs, no headphones; same class as the DPA 4488/6066 bodypack mics already rejected. Only seen in a search summary, not opened", "checked": "2026-12-08"},
+    {"name": "BEACN Headset (Spring 2026 launch, $349)", "reason": "Already in data/rejected.json; 2026 launch coverage found, no new mic spec seen", "checked": "2026-12-08"},
+    {"name": "SteelSeries Arctis Nova Pro Omni (2026)", "reason": "Gaming headset; same reasoning as the Arctis family already rejected", "checked": "2026-12-08"},
+    {"name": "Sennheiser 2026 launches (HD 480 PRO, Spectera SKM, MD 9235)", "reason": "Headphones / handheld mics, not headsets; no new HMD/HME headset in IBC 2026 or PLASA Leeds previews", "checked": "2026-12-08"},
+    {"name": "Rode PodMic USB, Shure SM7dB (late 2025 launches)", "reason": "Desk mics, not head-worn", "checked": "2026-12-08"}
+  ],
+  "retailer_counts": {
+    "B&H": {"category": "Intercom Communications Headsets (ci/1794); no 'Broadcast Headsets' category exists", "count": 324, "basis": "Wayback snapshot 2025-05-21, live page returned 403 to curl and WebFetch; count is stale and includes wireless/industrial intercom"},
+    "Adorama": {"category": "Intercom & Broadcast Headsets", "count": null, "basis": "live page 403; Wayback snapshot 2024-01-15 loaded but total count not extracted; the brief records 22 results seen on 2026-12-08 for the browse query"},
+    "Thomann": {"category": "Intercom Headsets (headphones_intercom_headsets) and Intercom Headphone/Microphone Combinations", "count": null, "basis": "no dedicated 'commentary/broadcast headsets' category found; guessed category URLs returned 404; page counts not read. Brief records 43 products at a European distributor"},
+    "Sweetwater": {"category": "Audio-Technica Broadcast Headphones (c412)", "count": null, "basis": "403 to curl and WebFetch; BPHS1 shown as backordered (est. Nov 2026) per search snippet"},
+    "Full Compass": {"category": "not reached", "count": null, "basis": "403 to curl; one guessed category URL only"}
+  },
+  "thin_searches": [
+    "B&H, Adorama, Sweetwater, Full Compass category pages blocked (403); counts stale or missing; browser route (agent-browser / claude-in-chrome) not tried",
+    "Thomann has no commentary/broadcast headset category; counts not extracted",
+    "HMEC 46 / HMDC 46 names returned nothing",
+    "NAMM 2026, CES 2026, IBC 2025 headset announcements: one broad search found no headset launches; IBC 2026 only checked via Sennheiser and Shure/Riedel previews",
+    "Audio-Technica Japan-only broadcast models: not found",
+    "Sennheiser HME 46 manufacturer spec sheet and HMD 280 PRO original datasheet not retrieved directly (404 / copies only)",
+    "Shure IBC 2026 newsroom page (shure-innovations-are-defining-the-future-of-broadcast-audio-at-ibc-2026) seen in results, not opened"
+  ]
+}

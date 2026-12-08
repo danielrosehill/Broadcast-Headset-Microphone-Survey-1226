@@ -1,0 +1,26 @@
+{
+  "model": "RTS PH-44",
+  "manufacturer": "RTS (Bosch/Telex)",
+  "variants": ["PH-44 dual-sided (A4F, A5F, A4M, A5M, A6M, dual 3.5 mm, stripped wire)", "PH-88 (single-sided, 70.9 g; mono_variant)"],
+  "in_category": false,
+  "category_note": "Borderline: pro intercom headset with a dynamic noise-cancelling boom mic, but RTS publishes no mic frequency response or pattern on the product page (a 300 Hz-15 kHz figure appeared only in a search snippet of a retailer page, unverified). Fails the 'manufacturer publishes mic response' rule until the PH-44 data sheet is read.",
+  "mic": {"element": "dynamic, noise-cancelling", "polar_pattern": null, "frequency_response_hz": null, "sensitivity": "-65 (unit not stated on RTS page; Full Compass PH-88 listing says dBV/Pa)", "max_spl_db": null, "impedance_ohm": 200, "phantom_power": "none (dynamic)", "onboard_dsp": "none published", "wideband": null},
+  "connectivity": {"termination": ["A4F", "A5F", "A4M", "A5M", "A6M", "dual 3.5 mm", "stripped wire"], "native_usb": false, "usb_adc": {"bit_depth": null, "sample_rate_khz": null}, "split_mic_headphone_cables": null, "detachable_cable": null, "dual_usb_and_xlr": false},
+  "boom": {"length_mm": null, "extendable": false, "detachable": false, "side_swappable": null},
+  "headphones": {"type": "dual-sided, wide-band dynamic earphones, moleskin covered", "driver_mm": null, "note": "109 dB speaker sensitivity, 300 ohm; cord 1.83 m (6 ft)"},
+  "price": [{"amount": 334, "currency": "USD", "seller": "Full Compass (PH-88, single-sided)", "date": "2026-12-08"}],
+  "notes": "RTS PH-44 Technical Data Sheet and download links were not retrievable (SSL error on products.rtsintercoms.com/download, 403 on Adorama/Canford). Re-check by opening that data sheet. Also looked at and rejected in the sweep file: RTS LH-302 (dynamic mic 200-6,500 Hz).",
+  "sources": [
+    {"url": "https://products.rtsintercoms.com/na/en/ph-44", "accessed": "2026-12-08", "what": "RTS PH-44 page: mic type, sensitivity, impedance, connectors, speaker"},
+    {"url": "https://www.fullcompass.com/prod/042564-rts-ph-88-single-sided-lightweight-headset-with-a4f-connector", "accessed": "2026-12-08", "what": "PH-88 listing: price, weight, units"}
+  ],
+  "confidence": "partial",
+  "ears": "stereo",
+  "mono_variant": "RTS PH-88",
+  "fit": "not stated (lightweight dual-sided, moleskin ear covers)",
+  "fit_source": null,
+  "introduced": {"year": null, "month": null, "date_basis": null, "source": null, "confidence": "inferred", "original_model_year": null, "note": "A PH-88 review dated 2018-08-20 exists at Full Compass, so PH-88 predates 2018; not a launch date."},
+  "discontinued": null,
+  "rrp": null,
+  "rrp_note": "No manufacturer list price found."
+}

@@ -1,0 +1,24 @@
+{
+  "model": "Clear-Com CC-400",
+  "manufacturer": "Clear-Com",
+  "variants": ["CC-400-X4 (4-pin female XLR)", "X5 (5-pin male XLR)", "X6 (6-pin male XLR, balanced mic)", "X7 (7-pin female XLR)", "Y5 (5-pin female XLR)", "B6 (no connector)"],
+  "in_category": true,
+  "category_note": "Professional broadcast intercom headset, dynamic hypercardioid mic with published response. Mic low limit is 300 Hz, so voice fundamentals are thinner than on 40-50 Hz broadcast mics.",
+  "mic": {"element": "dynamic", "polar_pattern": "hypercardioid (product page spec table); page text elsewhere says 'cardioid'", "frequency_response_hz": [300, 20000], "sensitivity": "-61 dB ±3.5 dB open circuit (0 dB = 1 V/1 Pa, 1 kHz, typical)", "max_spl_db": null, "impedance_ohm": 200, "phantom_power": "none (dynamic)", "onboard_dsp": "none published", "wideband": true},
+  "connectivity": {"termination": ["5 ft (1.55 m) cable, 8-pin connector at headset end; XLR options per variants"], "native_usb": false, "usb_adc": {"bit_depth": null, "sample_rate_khz": null}, "split_mic_headphone_cables": false, "detachable_cable": true, "dual_usb_and_xlr": false},
+  "boom": {"length_mm": null, "extendable": false, "detachable": null, "side_swappable": null},
+  "headphones": {"type": "closed, dual-ear stereo", "driver_mm": null, "note": "40-20,000 Hz; 98 dB ±3 dB SPL/1 mW at 1 kHz, 200 ohm ±30%; weight 315 g (11.1 oz) without cable"},
+  "price": [],
+  "notes": "Boom rotates 300 degrees, used as the mic mute switch. Extendable recorded false only because the page describes a rotating boom, not a telescoping one; length unpublished. Item codes and cable options from the product page. Also listed on the Clear-Com page: datasheet dated 2021-12 (document date, not launch date).",
+  "sources": [
+    {"url": "https://clearcom.com/Product/cc-400", "accessed": "2026-12-08", "what": "Clear-Com CC-400 product page: mic element, pattern, response, sensitivity, impedances, weight, cable, item codes"}
+  ],
+  "confidence": "confirmed (manufacturer product page); typical values, not measured",
+  "ears": "stereo",
+  "fit": "over-ear (closed headset; ear coupling not stated on page)",
+  "fit_source": "https://clearcom.com/Product/cc-400",
+  "introduced": {"year": null, "month": null, "date_basis": null, "source": null, "confidence": "inferred", "original_model_year": null, "note": "Only the datasheet date 2021-12 found; not a launch date."},
+  "discontinued": null,
+  "rrp": null,
+  "rrp_note": "Clear-Com lists no price on the product page."
+}

@@ -1,0 +1,97 @@
+{
+  "model": "Shure BRH31M",
+  "manufacturer": "Shure",
+  "variants": [
+    "BRH31M (unterminated, 1.8 m cable)",
+    "BRH31M-NXLR4F (Neutrik 4-pin female XLR)",
+    "BRH31M-NXLR4M (Neutrik 4-pin male XLR)",
+    "BRH31M-NXLR5M (Neutrik 5-pin male XLR)"
+  ],
+  "in_category": true,
+  "category_note": "Lightweight single-sided (mono) broadcast headset; full dynamic cardioid mic spec published (50-15,000 Hz, sensitivity, impedance). Passive analogue, no DSP. Supra-aural, so lighter and less isolating than the BRH440M/441M.",
+  "mic": {
+    "element": "dynamic (neodymium magnet, 12.5 mm)",
+    "polar_pattern": "cardioid",
+    "frequency_response_hz": [50, 15000],
+    "sensitivity": "-66.5 dBV/Pa (0.47 mV) at 1 kHz, open circuit voltage",
+    "max_spl_db": null,
+    "impedance_ohm": 150,
+    "phantom_power": "none (passive dynamic)",
+    "onboard_dsp": "none (passive analogue)",
+    "wideband": true
+  },
+  "connectivity": {
+    "termination": [
+      "unterminated (BRH31M)",
+      "Neutrik XLR 4-pin female (-NXLR4F)",
+      "Neutrik XLR 4-pin male (-NXLR4M)",
+      "Neutrik XLR 5-pin male (-NXLR5M)"
+    ],
+    "native_usb": false,
+    "usb_adc": { "bit_depth": null, "sample_rate_khz": null },
+    "split_mic_headphone_cables": false,
+    "detachable_cable": false,
+    "dual_usb_and_xlr": false
+  },
+  "boom": {
+    "length_mm": null,
+    "extendable": null,
+    "detachable": false,
+    "side_swappable": true
+  },
+  "headphones": {
+    "type": "closed single-sided supra-aural, dynamic",
+    "driver_mm": 30,
+    "note": "150-12,000 Hz, 101 dB SPL/mW, 220 ohm at 1 kHz; weight 81 g without cable, 125 g with connector"
+  },
+  "price": [
+    {
+      "amount": 224,
+      "currency": "USD",
+      "seller": "SHI (shi.com), listed as MSRP; retailer figure seen in search result snippet, not opened",
+      "date": "2026-12-08"
+    }
+  ],
+  "notes": "Fixed Kevlar-reinforced single-side cable (not detachable per spec sheet description 'Single-side, Kevlar-reinforced cable'; detachability not stated explicitly, recorded false from the fixed cable wording on the launch article 'fixed, single-side cable'). Boom pivots 270 degrees for left or right wear; boom length and extendability not published (null). Position boom within 13 mm of the corner of the mouth per manual. Ear pad and windscreen user-replaceable.",
+  "sources": [
+    {
+      "url": "https://www.markertek.com/Attachments/Manuals/Shure/BRH31M-NXLR5M-Manual.pdf",
+      "accessed": "2026-12-08",
+      "what": "Shure BRH31M user guide dated 2017/02/15: mic element, pattern, response, sensitivity, impedance, headphone specs, weight, connector variants, boom pivot"
+    },
+    {
+      "url": "https://www.shure.com/en-us/products/microphones/brh31m",
+      "accessed": "2026-12-08",
+      "what": "Shure product page: dynamic cardioid, closed-back supra-aural single-sided, 270 degree boom pivot, 4/5-pin XLR options"
+    },
+    {
+      "url": "https://www.tvtechnology.com/news/shure-brh31m-brh440m-and-brh441m-broadcast-headsets",
+      "accessed": "2026-12-08",
+      "what": "Launch article dated 2012-05-03: $199 price, mid-2012 availability, fixed single-side Kevlar cable"
+    },
+    {
+      "url": "https://www.shi.com/product/33894189/Shure-BRH31M-Headset",
+      "accessed": "2026-12-08",
+      "what": "Retailer MSRP $224 (from search snippet)"
+    }
+  ],
+  "confidence": "confirmed (spec sheet / user guide)",
+  "ears": "mono",
+  "fit": "on-ear (supra-aural), closed back",
+  "introduced": {
+    "year": 2012,
+    "month": 5,
+    "date_basis": "trade press article on launch (tvtechnology.com, 2012-05-03; availability mid-2012)",
+    "source": "https://www.tvtechnology.com/news/shure-brh31m-brh440m-and-brh441m-broadcast-headsets",
+    "confidence": "confirmed",
+    "original_model_year": null
+  },
+  "discontinued": null,
+  "rrp": {
+    "amount": 199,
+    "currency": "USD",
+    "basis": "launch price from 2012 trade-press article (not a current manufacturer list price; Shure's current page shows no price)",
+    "source": "https://www.tvtechnology.com/news/shure-brh31m-brh440m-and-brh441m-broadcast-headsets",
+    "accessed": "2026-12-08"
+  }
+}

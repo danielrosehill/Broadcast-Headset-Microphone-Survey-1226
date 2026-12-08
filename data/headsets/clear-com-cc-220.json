@@ -1,0 +1,26 @@
+{
+  "model": "Clear-Com CC-220",
+  "manufacturer": "Clear-Com",
+  "variants": ["CC-220 (double-ear premium lightweight)", "CC-110 (single-ear sibling; same mic figures seen in search results, page not read)", "X4/X5/X6/X7/Y5/B6 connector options"],
+  "in_category": true,
+  "category_note": "Pro intercom headset with published dynamic cardioid mic; 250 Hz low limit.",
+  "mic": {"element": "dynamic", "polar_pattern": "cardioid", "frequency_response_hz": [250, 20000], "sensitivity": "-64 dB ±3.5 dB open circuit (0 dB = 1 V/Pa, 1 kHz, typical)", "max_spl_db": null, "impedance_ohm": 200, "phantom_power": "none (dynamic)", "onboard_dsp": "none published", "wideband": true},
+  "connectivity": {"termination": ["5 ft (1.55 m) cable, 8-pin connector at headset end; 4-pin female XLR (X4) and other options"], "native_usb": false, "usb_adc": {"bit_depth": null, "sample_rate_khz": null}, "split_mic_headphone_cables": false, "detachable_cable": true, "dual_usb_and_xlr": false},
+  "boom": {"length_mm": null, "extendable": null, "detachable": null, "side_swappable": null},
+  "headphones": {"type": "dual-ear, lightweight (closed/open not read)", "driver_mm": 36, "note": "20-20,000 Hz and 36 mm driver from a Markertek spec sheet seen in search results for CC-110/CC-220; 195 g (6.8 oz) without cable from product page"},
+  "price": [],
+  "notes": "A search-result snippet from a Clear-Com archive page suggests CC-110 and CC-220 may be discontinued; the live CC-220 page does not say so, so discontinued is null. Product page headphone/mic frequency fields were ambiguous in snippets (20 Hz-20 kHz appears to be the headphone figure); mic 250 Hz-20 kHz is from the product page and support entry.",
+  "sources": [
+    {"url": "https://clearcom.com/Product/cc-220", "accessed": "2026-12-08", "what": "Clear-Com CC-220 product page: mic type, pattern, response, sensitivity, impedance, weight, cable"},
+    {"url": "https://www.markertek.com/Attachments/Specifications/ClearCom/CC-110-X5-Specifications.pdf", "accessed": "2026-12-08", "what": "36 mm driver and 20-20k headphone figure (seen via search snippet only, not opened)"}
+  ],
+  "confidence": "partial (product page confirmed; driver size from snippet)",
+  "ears": "stereo",
+  "mono_variant": "Clear-Com CC-110",
+  "fit": "over-ear/on-ear not stated",
+  "fit_source": null,
+  "introduced": {"year": null, "month": null, "date_basis": null, "source": null, "confidence": "inferred", "original_model_year": null, "note": "Datasheet dated 2021-12 only."},
+  "discontinued": null,
+  "rrp": null,
+  "rrp_note": "No price published on the Clear-Com page."
+}

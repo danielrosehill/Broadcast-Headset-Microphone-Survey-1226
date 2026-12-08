@@ -1,0 +1,24 @@
+{
+  "model": "Heil Sound Pro Set 6 / Pro Set iC",
+  "manufacturer": "Heil Sound",
+  "variants": ["Pro Set 6 (HC 6 dynamic)", "Pro Set iC (iC electret, 35 Hz-12 kHz, paired with AD-1 iC adapter)"],
+  "in_category": false,
+  "category_note": "Sold as an amateur-radio contest boomset; the sheet only notes the HC-6 element 'was designed for commercial broadcast applications'. Same mic as the Elite 6, but 200 ohm speakers rolled off at 8 kHz make it a ham receive headset. Borderline, not marketed as broadcast, commentary or podcast.",
+  "mic": {"element": "dynamic (HC 6); iC variant electret condenser", "polar_pattern": "cardioid", "frequency_response_hz": [100, 12000], "sensitivity": "-57 dB at 1 kHz (6); -48 dB at 1 kHz (iC)", "max_spl_db": null, "impedance_ohm": 600, "phantom_power": "none for 6; iC powered via AD-1 iC adapter", "onboard_dsp": "none published", "wideband": true},
+  "connectivity": {"termination": ["mic: grey 1/8 in mono plug", "headphones: 1/8 in stereo plug with 1/4 in adapter"], "native_usb": false, "usb_adc": {"bit_depth": null, "sample_rate_khz": null}, "split_mic_headphone_cables": true, "detachable_cable": null, "dual_usb_and_xlr": false},
+  "boom": {"length_mm": null, "extendable": false, "detachable": false, "side_swappable": null},
+  "headphones": {"type": "dual full ear muff, closed", "driver_mm": null, "note": "200 ohm speakers, -3 dB at 8 kHz; 10.6 oz; 40 dB outside rejection claimed"},
+  "price": [],
+  "notes": "Fiber-reinforced side pieces; two washable ear covers and foam windscreen included.",
+  "sources": [
+    {"url": "https://woo.gpscentral.ca/wp-content/uploads/HeilSound-ProSet-headset-SpecSheet.pdf", "accessed": "2026-12-08", "what": "Heil Pro Set 6 / Pro Set iC spec sheet"}
+  ],
+  "confidence": "confirmed (manufacturer spec sheet)",
+  "ears": "stereo",
+  "fit": "over-ear (full ear muff), closed",
+  "fit_source": "https://woo.gpscentral.ca/wp-content/uploads/HeilSound-ProSet-headset-SpecSheet.pdf",
+  "introduced": {"year": null, "month": null, "date_basis": null, "source": null, "confidence": "inferred", "original_model_year": null, "note": "No launch date found."},
+  "discontinued": null,
+  "rrp": null,
+  "rrp_note": "No price captured."
+}

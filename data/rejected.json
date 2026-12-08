@@ -1,18 +1,180 @@
 {
-  "_comment": "Candidates looked at and left out, so later sweeps (skill find-candidates) don't redo them. One entry per product family. Re-open an entry only if a new revision or spec sheet changes the reason.",
-  "rejected": [
-    {"name": "Sony INZONE H5 / H9 / H7 / H3", "reason": "Gaming; H5 has no published mic response; H9/H7 mic 100-8000 Hz", "checked": "2026-12-08"},
-    {"name": "Hollyland Solidcom C1 / SE family", "reason": "Wireless intercom; noise-cancelling mic, no mic spec; USB-C is charging only", "checked": "2026-12-08"},
-    {"name": "BEACN Headset", "reason": "Native USB-C 24/96 but always-on-by-default DSP and no published mic response; DSP bypass unverified. Re-check if BEACN publishes a mic spec", "checked": "2026-12-08"},
-    {"name": "Antlion ModMic USB (original), ModMic Wireless, Uni 2+", "reason": "Superseded / wireless / analogue only; ModMic USB 2 kept as borderline", "checked": "2026-12-08"},
-    {"name": "SteelSeries Arctis family", "reason": "Gaming, narrowband (to 6.5-10 kHz), noise-cancelling bidirectional", "checked": "2026-12-08"},
-    {"name": "ECS WordCommander USB", "reason": "Speech-recognition headset, mic 50 Hz-5 kHz, DSP sound card", "checked": "2026-12-08"},
-    {"name": "Budget USB headsets (Daichi O2, Jedel SH-712, A4Tech FH320U, Aluratek)", "reason": "Narrowband mics", "checked": "2026-12-08"},
-    {"name": "Business headsets (Jabra Evolve, Yealink, Poly, EPOS business, Sennheiser PC 7/8 USB, Logitech H-series)", "reason": "Call-centre DSP, no published mic spec", "checked": "2026-12-08"},
-    {"name": "GaiRen USB-C referee headsets", "reason": "Referee intercom earpieces", "checked": "2026-12-08"},
-    {"name": "Desk/handheld USB+XLR mics (Samson Q2U/Q9U, Shure MV7+, Rode PodMic USB, AT ATR2100x-USB, HyperX)", "reason": "Not head-worn", "checked": "2026-12-08"},
-    {"name": "Bodypack head-worn mics (DPA 4488/6066, Samson DE50x/DE10x/SE10x/SE60x, Point Source CO-8WD, Behringer BD440, PULSE MIC-3000X4)", "reason": "Wireless-bodypack mics, no headphones; relevant only to the extendable-boom question", "checked": "2026-12-08"},
-    {"name": "Yamaha YH-G01", "reason": "Gaming headset", "checked": "2026-12-08"},
-    {"name": "Philips (model not recorded)", "reason": "Borderline per the author's browse; not assessed", "checked": "2026-12-08"}
-  ]
+ "_comment": "Candidates looked at and left out, so later sweeps (skill find-candidates) don't redo them. One entry per product family. Re-open an entry only if a new revision or spec sheet changes the reason.",
+ "rejected": [
+  {
+   "name": "Sony INZONE H5 / H9 / H7 / H3",
+   "reason": "Gaming; H5 has no published mic response; H9/H7 mic 100-8000 Hz",
+   "checked": "2026-12-08"
+  },
+  {
+   "name": "Hollyland Solidcom C1 / SE family",
+   "reason": "Wireless intercom; noise-cancelling mic, no mic spec; USB-C is charging only",
+   "checked": "2026-12-08"
+  },
+  {
+   "name": "BEACN Headset",
+   "reason": "Native USB-C 24/96 but always-on-by-default DSP and no published mic response; DSP bypass unverified. Re-check if BEACN publishes a mic spec",
+   "checked": "2026-12-08"
+  },
+  {
+   "name": "Antlion ModMic USB (original), ModMic Wireless, Uni 2+",
+   "reason": "Superseded / wireless / analogue only; ModMic USB 2 kept as borderline",
+   "checked": "2026-12-08"
+  },
+  {
+   "name": "SteelSeries Arctis family",
+   "reason": "Gaming, narrowband (to 6.5-10 kHz), noise-cancelling bidirectional",
+   "checked": "2026-12-08"
+  },
+  {
+   "name": "ECS WordCommander USB",
+   "reason": "Speech-recognition headset, mic 50 Hz-5 kHz, DSP sound card",
+   "checked": "2026-12-08"
+  },
+  {
+   "name": "Budget USB headsets (Daichi O2, Jedel SH-712, A4Tech FH320U, Aluratek)",
+   "reason": "Narrowband mics",
+   "checked": "2026-12-08"
+  },
+  {
+   "name": "Business headsets (Jabra Evolve, Yealink, Poly, EPOS business, Sennheiser PC 7/8 USB, Logitech H-series)",
+   "reason": "Call-centre DSP, no published mic spec",
+   "checked": "2026-12-08"
+  },
+  {
+   "name": "GaiRen USB-C referee headsets",
+   "reason": "Referee intercom earpieces",
+   "checked": "2026-12-08"
+  },
+  {
+   "name": "Desk/handheld USB+XLR mics (Samson Q2U/Q9U, Shure MV7+, Rode PodMic USB, AT ATR2100x-USB, HyperX)",
+   "reason": "Not head-worn",
+   "checked": "2026-12-08"
+  },
+  {
+   "name": "Bodypack head-worn mics (DPA 4488/6066, Samson DE50x/DE10x/SE10x/SE60x, Point Source CO-8WD, Behringer BD440, PULSE MIC-3000X4)",
+   "reason": "Wireless-bodypack mics, no headphones; relevant only to the extendable-boom question",
+   "checked": "2026-12-08"
+  },
+  {
+   "name": "Yamaha YH-G01",
+   "reason": "Gaming headset",
+   "checked": "2026-12-08"
+  },
+  {
+   "name": "Philips (model not recorded)",
+   "reason": "Borderline per the author's browse; not assessed",
+   "checked": "2026-12-08"
+  },
+  {
+   "name": "Heil Sound Pro Set 3",
+   "reason": "Headphones only, no microphone (Heil spec sheet: 40 mm, 10-22,000 Hz, 32 ohm). Heil Pro Set Elite added; Pro Set 6/iC kept as in_category false",
+   "checked": "2026-12-08"
+  },
+  {
+   "name": "Heil Sound Pro 7",
+   "reason": "Ham-market boomset (HC-7 dynamic cardioid, 2015 Radio World); no mic frequency response found, so not assessed further",
+   "checked": "2026-12-08"
+  },
+  {
+   "name": "RTS LH-302 (and A4F/A5F-terminated variants)",
+   "reason": "Dynamic mic 200-6,500 Hz (narrowband); electret variant to ~10 kHz not assessed",
+   "checked": "2026-12-08"
+  },
+  {
+   "name": "Neumann NDH 20 / NDH 20 Black Edition",
+   "reason": "Closed studio headphones, no microphone",
+   "checked": "2026-12-08"
+  },
+  {
+   "name": "Senal SMH-1000 / SMH-1000 MK2 / SMH-500",
+   "reason": "Studio/field monitor headphones, no microphone",
+   "checked": "2026-12-08"
+  },
+  {
+   "name": "Riedel TAC and RUN in-ear headsets",
+   "reason": "Single in-ear earpiece, 200 Hz-5 kHz speaker; RUN mic is bidirectional electret 100 Hz-10 kHz, TAC clip-on omni 20 Hz-20 kHz without proper headphones; Bolero beltpack accessories",
+   "checked": "2026-12-08"
+  },
+  {
+   "name": "Logitech G PRO / PRO X / PRO X 2 LIGHTSPEED",
+   "reason": "Gaming; detachable electret mic published at 100 Hz-10 kHz with Blue VO!CE / AI noise-reduction DSP",
+   "checked": "2026-12-08"
+  },
+  {
+   "name": "HyperX Cloud Alpha / Cloud III family",
+   "reason": "Gaming; boom mic 100 Hz-10 kHz on Cloud III S Wireless listing, no published response for Cloud Alpha",
+   "checked": "2026-12-08"
+  },
+  {
+   "name": "Audeze Maxwell / Maxwell 2",
+   "reason": "Gaming; no published boom-mic frequency response, AI noise-cancelling mic",
+   "checked": "2026-12-08"
+  },
+  {
+   "name": "Fifine and Maono podcast kits (K688, AM8, PD200XS, HD300T)",
+   "reason": "Desk or boom-arm dynamic USB/XLR mics, not head-worn",
+   "checked": "2026-12-08"
+  },
+  {
+   "name": "Beyerdynamic MMX 330 PRO",
+   "reason": "Gaming-marketed; beyerdynamic page gives back-electret cardioid condenser but no mic frequency response, sensitivity or boom length; dual 3.5 mm. Sibling MMX 300 PRO already recorded as out of category",
+   "checked": "2026-12-08"
+  },
+  {
+   "name": "Riedel OnAir 200 / 400 / 500 series (launched 2026-09-08)",
+   "reason": "New intercom headset platform (200 single-ear analogue XLR4F or fixed USB-C; 400 single/dual; 500 high-noise) but no mic element/response published in launch coverage or Riedel brochure 202604, which predates OnAir. Re-check once OnAir datasheets appear. The older Riedel AIR/PRO/MAX/RUN/TAC lines publish mic specs (e.g. MAX 40 Hz-12 kHz hypercardioid) and are a separate brand sweep, not assessed here",
+   "checked": "2026-12-08"
+  },
+  {
+   "name": "Sennheiser HMDC 46 / HMEC 46",
+   "reason": "Searched twice; no Sennheiser page or retailer listing found under these names. Only HMD 46 and HME 46 (and -3 / -31 variants) exist",
+   "checked": "2026-12-08"
+  },
+  {
+   "name": "Sennheiser HMD 46 / HMD 46-3",
+   "reason": "Dynamic counterpart of the HME 46; only the pattern (supercardioid) was seen, no mic response or sensitivity found; EOL articles (500849). Re-check if a datasheet is located",
+   "checked": "2026-12-08"
+  },
+  {
+   "name": "Beyerdynamic DT 280 / DT 280 MK II",
+   "reason": "Search returned only headphone-driver specs (10-30,000 Hz); no mic spec found. Mono variants and DT 290/297 already recorded",
+   "checked": "2026-12-08"
+  },
+  {
+   "name": "Audio-Technica BPHS1-XF4",
+   "reason": "Intercom-cable (4-pin XLRF) version of the already-covered BPHS1 with the same dynamic mic; belongs in BPHS1 variants (existing file not edited per instructions)",
+   "checked": "2026-12-08"
+  },
+  {
+   "name": "Audio-Technica Japan-only broadcast models",
+   "reason": "Nothing found in the searches run (no Japan-only headset model surfaced); needs a Japanese-language search of audio-technica.com/ja",
+   "checked": "2026-12-08"
+  },
+  {
+   "name": "DPA d:fine In-Ear Broadcast headset mic (2026)",
+   "reason": "Head-worn mic for hosts/guests wearing IEMs, no headphones; same class as the DPA 4488/6066 bodypack mics already rejected. Only seen in a search summary, not opened",
+   "checked": "2026-12-08"
+  },
+  {
+   "name": "BEACN Headset (Spring 2026 launch, $349)",
+   "reason": "Already in data/rejected.json; 2026 launch coverage found, no new mic spec seen",
+   "checked": "2026-12-08"
+  },
+  {
+   "name": "SteelSeries Arctis Nova Pro Omni (2026)",
+   "reason": "Gaming headset; same reasoning as the Arctis family already rejected",
+   "checked": "2026-12-08"
+  },
+  {
+   "name": "Sennheiser 2026 launches (HD 480 PRO, Spectera SKM, MD 9235)",
+   "reason": "Headphones / handheld mics, not headsets; no new HMD/HME headset in IBC 2026 or PLASA Leeds previews",
+   "checked": "2026-12-08"
+  },
+  {
+   "name": "Rode PodMic USB, Shure SM7dB (late 2025 launches)",
+   "reason": "Desk mics, not head-worn",
+   "checked": "2026-12-08"
+  }
+ ]
 }

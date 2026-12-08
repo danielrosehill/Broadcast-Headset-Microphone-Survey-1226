@@ -14,6 +14,8 @@ A point-in-time survey of **broadcast headsets**: head-worn headphone + boom-mic
 | `data/meta.json` | Snapshot date shown in the PDF, search terms and retailers covered |
 | `data/rejected.json` | Candidates looked at and left out, with reasons |
 | `.claude/skills/` | Agent skills: `add-headset`, `find-candidates`, `refresh-report` |
+| `docs/analysis-*.md` | USB vs XLR vs 3.5 mm, capsule technology and the desk-mic comparison, market growth and naming. The PDF sections are condensed from these |
+| `docs/sweep-*.json` | Raw results of each candidate sweep |
 | `docs/brief.md` | The research brief: why, scope, comparison criteria, open questions, first browsing notes |
 | `data/schema.json` | Fields recorded for each headset |
 | `data/headsets/*.json` | One file per model, with a source for each spec |

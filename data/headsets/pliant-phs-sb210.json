@@ -1,0 +1,26 @@
+{
+  "model": "Pliant Technologies PHS-SB210 SmartBoom PRO (dynamic)",
+  "manufacturer": "Pliant Technologies",
+  "variants": ["PHS-SB210-U (unterminated)", "PHS-SB210-4F (4-pin XLR female)", "PHS-SB210-5M (5-pin XLR male)", "PHS-SB110 (single-ear)"],
+  "in_category": true,
+  "category_note": "Pro intercom headset with published dynamic mic response 50-20,000 Hz (Markertek page).",
+  "mic": {"element": "dynamic, noise-cancelling", "polar_pattern": "hypercardioid (Markertek spec line); descriptions say cardioid", "frequency_response_hz": [50, 20000], "sensitivity": "-66 dB ± 3 dB at 1 kHz (reference not stated)", "max_spl_db": null, "impedance_ohm": 200, "phantom_power": "none (dynamic)", "onboard_dsp": "none published", "wideband": true},
+  "connectivity": {"termination": ["5 ft (1.52 m) cable, removable crossbolt at ear; unterminated, 4-pin XLR F or 5-pin XLR M per SKU"], "native_usb": false, "usb_adc": {"bit_depth": null, "sample_rate_khz": null}, "split_mic_headphone_cables": false, "detachable_cable": true, "dual_usb_and_xlr": false},
+  "boom": {"length_mm": 215.9, "extendable": false, "detachable": false, "side_swappable": true},
+  "headphones": {"type": "closed-back circumaural dynamic, dual", "driver_mm": null, "note": "Full Compass lists 20-20,000 Hz, 100 ohm, 121 dB SPL/mW; those pages also show electret mic figures under dynamic SKUs, so treat headphone numbers as retailer-listed. 323 g without cable, cable 108 g"},
+  "price": [{"amount": 440, "currency": "USD", "seller": "Full Compass (SB210-U and SB210-5M)", "date": "2026-12-08"}],
+  "notes": "CONFLICT: Full Compass SB210-U/-5M pages list electret condenser figures (20-16,000 Hz, -45 dBV/Pa) under dynamic SKUs, while Markertek lists dynamic 50-20,000 Hz. A search summary of the Pliant data sheet agrees with Markertek for dynamic SB110/SB210 and with Full Compass figures for the E (electret) models, so Full Compass appears to have pasted the E spec. Older SB100/SB200 manual gave 50-10,000 Hz (search snippet). Flip-up boom mutes the mic.",
+  "sources": [
+    {"url": "https://www.markertek.com/product/pli-phs-sb210-u/pliant-technologies-phs-sb210-u-smartboom-reg-pro-dual-ear-pliant-reg-headset-with-unterminated-cable", "accessed": "2026-12-08", "what": "Markertek PHS-SB210-U: dynamic mic 50-20,000 Hz, -66 dB, 200 ohm, hypercardioid, boom length, weight"},
+    {"url": "https://www.fullcompass.com/prod/587903-pliant-technologies-phs-sb210-u-smartboom-dual-ear-headset-unterminated", "accessed": "2026-12-08", "what": "Full Compass PHS-SB210-U: price 440 USD, headphone specs, connector (conflicting mic figures)"}
+  ],
+  "confidence": "partial (retailer pages; manufacturer data sheet not opened)",
+  "ears": "stereo",
+  "mono_variant": "Pliant PHS-SB110",
+  "fit": "over-ear (circumaural), closed back",
+  "fit_source": "https://www.fullcompass.com/prod/587903-pliant-technologies-phs-sb210-u-smartboom-dual-ear-headset-unterminated",
+  "introduced": {"year": null, "month": null, "date_basis": null, "source": null, "confidence": "inferred", "original_model_year": null, "note": "No launch date found."},
+  "discontinued": null,
+  "rrp": null,
+  "rrp_note": "Only Full Compass retail price (440 USD); no Pliant list price read."
+}

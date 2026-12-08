@@ -1,0 +1,74 @@
+{
+  "model": "Beyerdynamic DT 109 (stereo) / DT 108 (single-ear)",
+  "manufacturer": "Beyerdynamic",
+  "variants": [
+    "DT 109 stereo, 200/50 ohm, black (order 402.974 / 402.982 per datasheet)",
+    "DT 108 single-ear (mono), 200/50 ohm (402.958) and 200/400 ohm (402.966); same mic spec as DT 109"
+  ],
+  "in_category": true,
+  "category_note": "Long-standing broadcast/ENG headset with dynamic hypercardioid mic; response (40-12,000 Hz) and output voltage published. Upper limit 12 kHz is above the ~10 kHz cut-off but narrower than the DT 297 / DT 797 class. DT 108 mono variant has an identical mic spec, so it is recorded here, not as a separate file.",
+  "mic": {
+    "element": "dynamic (pressure gradient)",
+    "polar_pattern": "hypercardioid",
+    "frequency_response_hz": [40, 12000],
+    "sensitivity": "output voltage approx. 2.5 mV at a distance of 5 cm (no mV/Pa figure published)",
+    "max_spl_db": null,
+    "impedance_ohm": 200,
+    "phantom_power": "none (passive dynamic)",
+    "onboard_dsp": "none (passive analogue)",
+    "wideband": true
+  },
+  "connectivity": {
+    "termination": [
+      "bare-ended cable K 109.00 (1.5 m / 3 m)",
+      "K 109.28 4-pin XLR socket, 3 m",
+      "K 109.38 5-pin XLR plug, 1.5 m",
+      "K 109.40 3-pin XLR plug + 1/4in jack, 1.5 m",
+      "K 109.42 4-pin XLR plug, 1.5 m",
+      "WK 109.00 coiled bare-ended, 3 m"
+    ],
+    "native_usb": false,
+    "usb_adc": { "bit_depth": null, "sample_rate_khz": null },
+    "split_mic_headphone_cables": null,
+    "detachable_cable": true,
+    "dual_usb_and_xlr": false
+  },
+  "boom": {
+    "length_mm": null,
+    "extendable": null,
+    "detachable": null,
+    "side_swappable": null
+  },
+  "headphones": {
+    "type": "closed circumaural, dynamic",
+    "driver_mm": null,
+    "note": "30-20,000 Hz, 400 ohm per cartridge (more impedances available), approx. 20 dBA ambient attenuation; DT 109 390 g, DT 108 283 g without cable"
+  },
+  "price": [],
+  "notes": "Datasheets are E4/DT 109 (09.20) and E4/DT 108 (09.20), copied from HHB; the DT 108 is described as single-muff with one side open to monitor ambient sound. Boom details, cable splitting and boom side-swap are not stated in the datasheets (null). No current price found: beyerdynamic listing pages (global.beyerdynamic.com/p/dt-109-series) showed no list price in the search snippets; not opened. Product pages exist on global.beyerdynamic.com so the DT 108/109 appear to be current, not confirmed.",
+  "sources": [
+    {
+      "url": "https://www.hhb.co.uk/wp-content/uploads/DAT_DT109_EN_A4.pdf",
+      "accessed": "2026-12-08",
+      "what": "beyerdynamic DT 109 datasheet 09.20: mic type, pattern, response, output voltage, impedance, cables, headphone specs, weight"
+    },
+    {
+      "url": "https://www.hhb.co.uk/wp-content/uploads/DAT_DT108_EN_A4.pdf",
+      "accessed": "2026-12-08",
+      "what": "beyerdynamic DT 108 datasheet 09.20: identical mic spec, single-ear versions, weight"
+    },
+    {
+      "url": "https://global.beyerdynamic.com/p/dt-109-series",
+      "accessed": "2026-12-08",
+      "what": "manufacturer series page (seen in search results only, not opened)"
+    }
+  ],
+  "confidence": "confirmed (datasheet)",
+  "ears": "stereo",
+  "mono_variant": "Beyerdynamic DT 108",
+  "fit": "over-ear (circumaural), closed back",
+  "introduced": null,
+  "discontinued": null,
+  "rrp": null,
+  "rrp_note": "No manufacturer list price found."
+}

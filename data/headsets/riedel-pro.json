@@ -1,0 +1,25 @@
+{
+  "model": "Riedel PRO",
+  "manufacturer": "Riedel",
+  "variants": ["PRO D1 (single, dynamic)", "PRO D2 (dual, dynamic)", "PRO with omnidirectional condenser mic for commentary (brochure symbol; its mic spec is not published)"],
+  "in_category": true,
+  "category_note": "Closed professional intercom headset designed with beyerdynamic; brochure publishes dynamic hypercardioid mic with 40 Hz-12 kHz and offers a commentary omni condenser option.",
+  "mic": {"element": "dynamic", "polar_pattern": "hypercardioid", "frequency_response_hz": [40, 12000], "sensitivity": null, "max_spl_db": null, "impedance_ohm": 200, "phantom_power": "none (dynamic)", "onboard_dsp": "none published", "wideband": true},
+  "connectivity": {"termination": ["XLR4F version (others not listed in brochure)"], "native_usb": false, "usb_adc": {"bit_depth": null, "sample_rate_khz": null}, "split_mic_headphone_cables": false, "detachable_cable": null, "dual_usb_and_xlr": false},
+  "boom": {"length_mm": null, "extendable": null, "detachable": null, "side_swappable": true},
+  "headphones": {"type": "closed, neodymium", "driver_mm": null, "note": "10-30,000 Hz, 250 ohm (XLR4F version), 100 dB at 1 mW/1 kHz"},
+  "price": [],
+  "notes": "Boom rotates 270 degrees for left or right side. Sensitivity and weight not in the brochure; a Thomann listing seen in search results gave 286 g for the PRO-D2 (not opened). Brochure mic figures apply to the dynamic version only.",
+  "sources": [
+    {"url": "https://www.riedel.net/fileadmin/user_upload/202604_Headset_Broschu__re_EN_02_2026_HK.pdf", "accessed": "2026-12-08", "what": "Riedel headset brochure #04/2026: PRO description and specification table"}
+  ],
+  "confidence": "confirmed (manufacturer brochure)",
+  "ears": "stereo",
+  "mono_variant": "Riedel PRO D1",
+  "fit": "over-ear (circumaural), closed",
+  "fit_source": "https://www.riedel.net/fileadmin/user_upload/202604_Headset_Broschu__re_EN_02_2026_HK.pdf",
+  "introduced": {"year": null, "month": null, "date_basis": null, "source": null, "confidence": "inferred", "original_model_year": null, "note": "Brochure dated 04/2026 only."},
+  "discontinued": null,
+  "rrp": null,
+  "rrp_note": "No price in brochure."
+}

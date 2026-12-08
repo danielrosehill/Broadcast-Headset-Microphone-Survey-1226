@@ -3,6 +3,10 @@
 // Built by .github/workflows/build-pdf.yml (typst compile --root . report/survey.typ).
 // Do not compile locally on the author's laptop (policy: no local builds).
 
+#import "section-usb.typ": usb-section
+#import "section-tech.typ": tech-section
+#import "section-market.typ": market-section
+
 #let data = json("../data/all.json")
 #let models = data.models
 #let checked = data.checked
@@ -77,6 +81,8 @@ These products are two things in one: a headphone and a head-worn microphone. Th
 - *Dynamic hypercardioids dominate the classic commentary market* (Sennheiser HMD, Beyerdynamic DT 290, AKG HSD, A-T BPHS2, Shure BRH). They reject crowd noise well, but most roll off between 12 and 18 kHz and have low output (0.4–1.4 mV/Pa), so they need a clean, high-gain preamp.
 - *Condenser variants extend the top end to 20 kHz* (Sennheiser HME 26-II/27, Beyerdynamic DT 297/797, AKG HSC, A-T StreamSets) and output 5–25 mV/Pa, but most need phantom power or bias. The A-T BPHS2C is the exception, stopping at 15 kHz.
 - *The A-T ATH-M20xSTS and ATH-M50xSTS publish identical mic specs* (back-electret, −44.5 dB ≈ 6 mV/Pa, 50 Hz–20 kHz at 3 cm). The M20xSTS reaches USB through its bundled 3.5 mm adapters (16/24-bit, 48/96 kHz). The M50xSTS-USB has a built-in converter (up to 24-bit/96 kHz).
+- *A headset can come close to a desk mic.* The best condenser broadcast headsets match an AT2020's bandwidth and come within a few dB of its self-noise, and the 2–3 cm distance cuts room sound by about 21 dB. Breath, plosives and boom noise are the costs (section 6).
+- *New models come from the creator side.* Audio-Technica is the only maker with 2026 launches. The Sennheiser, Shure and AKG XLR lines date from 2005–2018 (section 8).
 - *Native USB is the narrowest part of the market.* Outside A-T's StreamSets, no broadcast headset with a published mic spec has it. *No head-worn unit offers both USB and XLR*, and *no broadcast headset boom is extendable*.
 
 = Microphone comparison (the key axis)
@@ -151,6 +157,12 @@ Introduction year and the basis for it, whether the model is discontinued, and l
     table.hline(stroke: 0.6pt),
   )
 ]
+
+#usb-section(incat, short, np)
+
+#tech-section(incat, short, np)
+
+#market-section(models, short, np)
 
 = Excluded or borderline
 

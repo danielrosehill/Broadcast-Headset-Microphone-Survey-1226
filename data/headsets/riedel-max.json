@@ -1,0 +1,24 @@
+{
+  "model": "Riedel MAX",
+  "manufacturer": "Riedel",
+  "variants": ["MAX D1/D2 (dynamic mic)", "MAX E1/E2 (back-electret noise-cancelling mic, 150 Hz-5 kHz: narrowband, out of category)"],
+  "in_category": true,
+  "category_note": "High-noise intercom headset (motorsport pit wall, concerts). Only the dynamic D versions (40 Hz-12 kHz) qualify; the E electret version is narrowband.",
+  "mic": {"element": "dynamic", "polar_pattern": "hypercardioid", "frequency_response_hz": [40, 12000], "sensitivity": null, "max_spl_db": null, "impedance_ohm": 200, "phantom_power": "none (dynamic)", "onboard_dsp": "none published", "wideband": true},
+  "connectivity": {"termination": ["XLR4F version (others not listed)"], "native_usb": false, "usb_adc": {"bit_depth": null, "sample_rate_khz": null}, "split_mic_headphone_cables": false, "detachable_cable": null, "dual_usb_and_xlr": false},
+  "boom": {"length_mm": null, "extendable": null, "detachable": null, "side_swappable": true},
+  "headphones": {"type": "hearing-protection style, closed", "driver_mm": null, "note": "80 Hz-20 kHz, 300 ohm, 94 dB at 1 mW/1 kHz; EN 24869-1 attenuation 14 dB at 125 Hz to 34 dB at 4-8 kHz"},
+  "price": [],
+  "notes": "E version: back electret, bidirectional noise cancelling pressure gradient, 150 Hz-5 kHz, 2.2 kOhm, 4.5 V 170 uA supply. Boom rotates 270 degrees. Soft cushions detachable.",
+  "sources": [
+    {"url": "https://www.riedel.net/fileadmin/user_upload/202604_Headset_Broschu__re_EN_02_2026_HK.pdf", "accessed": "2026-12-08", "what": "Riedel headset brochure #04/2026: MAX description and specification table"}
+  ],
+  "confidence": "confirmed (manufacturer brochure)",
+  "ears": "stereo",
+  "fit": "over-ear (high attenuation); closed",
+  "fit_source": "https://www.riedel.net/fileadmin/user_upload/202604_Headset_Broschu__re_EN_02_2026_HK.pdf",
+  "introduced": {"year": null, "month": null, "date_basis": null, "source": null, "confidence": "inferred", "original_model_year": null, "note": "Brochure dated 04/2026 only."},
+  "discontinued": null,
+  "rrp": null,
+  "rrp_note": "No price in brochure."
+}

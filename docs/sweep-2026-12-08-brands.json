@@ -1,0 +1,28 @@
+{
+  "rejected": [
+    {"name": "Heil Sound Pro Set 3", "reason": "Headphones only, no microphone (Heil spec sheet: 40 mm, 10-22,000 Hz, 32 ohm). Heil Pro Set Elite added; Pro Set 6/iC kept as in_category false", "checked": "2026-12-08"},
+    {"name": "Heil Sound Pro 7", "reason": "Ham-market boomset (HC-7 dynamic cardioid, 2015 Radio World); no mic frequency response found, so not assessed further", "checked": "2026-12-08"},
+    {"name": "RTS LH-302 (and A4F/A5F-terminated variants)", "reason": "Dynamic mic 200-6,500 Hz (narrowband); electret variant to ~10 kHz not assessed", "checked": "2026-12-08"},
+    {"name": "Neumann NDH 20 / NDH 20 Black Edition", "reason": "Closed studio headphones, no microphone", "checked": "2026-12-08"},
+    {"name": "Senal SMH-1000 / SMH-1000 MK2 / SMH-500", "reason": "Studio/field monitor headphones, no microphone", "checked": "2026-12-08"},
+    {"name": "Riedel TAC and RUN in-ear headsets", "reason": "Single in-ear earpiece, 200 Hz-5 kHz speaker; RUN mic is bidirectional electret 100 Hz-10 kHz, TAC clip-on omni 20 Hz-20 kHz without proper headphones; Bolero beltpack accessories", "checked": "2026-12-08"},
+    {"name": "Logitech G PRO / PRO X / PRO X 2 LIGHTSPEED", "reason": "Gaming; detachable electret mic published at 100 Hz-10 kHz with Blue VO!CE / AI noise-reduction DSP", "checked": "2026-12-08"},
+    {"name": "HyperX Cloud Alpha / Cloud III family", "reason": "Gaming; boom mic 100 Hz-10 kHz on Cloud III S Wireless listing, no published response for Cloud Alpha", "checked": "2026-12-08"},
+    {"name": "Audeze Maxwell / Maxwell 2", "reason": "Gaming; no published boom-mic frequency response, AI noise-cancelling mic", "checked": "2026-12-08"},
+    {"name": "Fifine and Maono podcast kits (K688, AM8, PD200XS, HD300T)", "reason": "Desk or boom-arm dynamic USB/XLR mics, not head-worn", "checked": "2026-12-08"}
+  ],
+  "thin_searches": [
+    "Glensound: two searches found only commentary units (Spark, Solo, Vita) and no Glensound-branded headset or datasheet",
+    "Clear-Com CC-95, CC-26K, CC-15, CC-28, CC-70: no mic frequency response found; CC-110 only seen as a sibling of CC-220",
+    "RTS PH-44 / PH-88 / PHS series: manufacturer data sheet download blocked (SSL error), Adorama and Canford returned 403; RTS PH-44 filed as in_category false",
+    "Senal SMH-1010CH2 / SMH-1020CH2: B&H specs tab empty or 403, Senal SMH-series manual page blocked by a bot wall; 1020CH2 mic response inferred from the 1010CH listing",
+    "Pliant SmartBoom PRO: manufacturer data sheets not opened; Full Compass and Markertek pages disagree on mic figures; Pliant SmartBoom Lite (SB11L) not assessed",
+    "EPOS: one search for pro/broadcast line returned no EPOS pages; nothing assessed",
+    "Austrian Audio, Lewitt, Telefunken/Cascade, Avantone, Polsen, MXL: one combined search found no headset with boom mic, only microphones and headphones",
+    "Behringer, Mackie: no headset search results beyond bodypack mics already in data/rejected.json",
+    "Heil Pro Micro (PMS-6) and Pro 7 specs: not retrieved",
+    "DPA d:fine directional in-ear broadcast versions (e.g. FID88 family): spec not read; only the omni FIOF00 was read",
+    "Superlux: no Superlux-hosted pages read, datasheets via Thomann only; no price or launch date found",
+    "Riedel: brochure #04/2026 only; sensitivity, weight, price and launch dates unpublished there; PRO omni commentary condenser spec not found"
+  ]
+}

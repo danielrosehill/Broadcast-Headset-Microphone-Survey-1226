@@ -1,0 +1,24 @@
+{
+  "model": "Superlux HMC660X",
+  "manufacturer": "Superlux",
+  "variants": ["HMC660 (open-end cable)", "HMC660X (3.5 mm stereo headphone plug + 6.3 mm adapter + XLR mic plug)", "HMC660E (3.5 mm stereo headphone plug + 3.5 mm mic plug wired mono)"],
+  "in_category": true,
+  "category_note": "Condenser sibling of the HMD660X; datasheet markets it for live broadcasts and publishes full mic spec.",
+  "mic": {"element": "back electret condenser (PRA30)", "polar_pattern": "supercardioid", "frequency_response_hz": [50, 15000], "sensitivity": "-40 dBV/Pa (10 mV/Pa)", "max_spl_db": 136, "impedance_ohm": 200, "phantom_power": "1.5 to 9 V DC (3 mA); datasheet calls it phantom power", "onboard_dsp": "none published", "wideband": true},
+  "connectivity": {"termination": ["HMC660X: screw-on 3.5 mm stereo headphone plug (+ 3.5 to 6.3 mm adapter)", "XLR mic plug (gender not stated)"], "native_usb": false, "usb_adc": {"bit_depth": null, "sample_rate_khz": null}, "split_mic_headphone_cables": true, "detachable_cable": null, "dual_usb_and_xlr": false},
+  "boom": {"length_mm": null, "extendable": null, "detachable": null, "side_swappable": null},
+  "headphones": {"type": "closed-back dynamic, stereo", "driver_mm": null, "note": "10-30,000 Hz, 150 ohm, 96 dB SPL/mW, 233 g without cable"},
+  "price": [],
+  "notes": "Equivalent output noise 24 dB(A), dynamic range 112 dB. The 1.5-9 V supply is far below 48 V phantom; needs an adapter or bias source for the XLR version (inferred from the voltage figure, not stated by Superlux).",
+  "sources": [
+    {"url": "https://images.static-thomann.de/pics/atg/atgdata/document/specs/294465_datasheet_en_online.pdf", "accessed": "2026-12-08", "what": "Superlux HMC660 datasheet (Thomann-hosted): mic and headphone specs"}
+  ],
+  "confidence": "confirmed (datasheet); datasheet hosted by Thomann",
+  "ears": "stereo",
+  "fit": "closed-back (circumaural vs supra-aural not stated)",
+  "fit_source": "https://images.static-thomann.de/pics/atg/atgdata/document/specs/294465_datasheet_en_online.pdf",
+  "introduced": {"year": null, "month": null, "date_basis": null, "source": null, "confidence": "inferred", "original_model_year": null, "note": "No launch date found."},
+  "discontinued": null,
+  "rrp": null,
+  "rrp_note": "No list price published; none captured."
+}

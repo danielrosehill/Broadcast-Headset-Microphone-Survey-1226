@@ -1,0 +1,25 @@
+{
+  "model": "Heil Sound Pro Set Elite",
+  "manufacturer": "Heil Sound",
+  "variants": ["Pro Set Elite 6 (HC 6 dynamic, 100 Hz-12 kHz)", "Pro Set Elite iC (iC electret for ICOM rigs, 35 Hz-12 kHz, needs +5 V)"],
+  "in_category": true,
+  "category_note": "Heil's spec sheet says the Elite 'has been designed for commercial sportscasters, podcasters and amateur radio operators', with a dynamic broadcast element and published response. This reverses the earlier weak rejection of the Pro Set line; the Pro Set 3 itself is headphones-only (see sweep reject list).",
+  "mic": {"element": "dynamic (HC 6 'full range dynamic broadcast element'); iC variant electret condenser", "polar_pattern": "cardioid", "frequency_response_hz": [100, 12000], "sensitivity": "-57 dB at 1 kHz (6); -48 dB at 1 kHz (iC)", "max_spl_db": null, "impedance_ohm": 600, "phantom_power": "none for 6; iC needs +5 V DC", "onboard_dsp": "none published", "wideband": true},
+  "connectivity": {"termination": ["mic: grey 1/8 in (3.5 mm) mono plug", "headphones: black 1/8 in stereo plug with 1/4 in adapter"], "native_usb": false, "usb_adc": {"bit_depth": null, "sample_rate_khz": null}, "split_mic_headphone_cables": true, "detachable_cable": null, "dual_usb_and_xlr": false},
+  "boom": {"length_mm": null, "extendable": false, "detachable": false, "side_swappable": null},
+  "headphones": {"type": "dual-sided full ear muff, closed (acoustically tuned chambers), phase-reversal switch", "driver_mm": null, "note": "32 ohm drivers, -3 dB at 10 Hz and 22 kHz; 13.8 oz; coil cable flexes to 6 ft. iC mic impedance 1.5 kOhm."},
+  "price": [{"amount": 229.95, "currency": "USD", "seller": "HRO (hamradio.com), after coupons/promotions per search summary", "date": "2026-12-08"}],
+  "notes": "Mic must sit slightly below the lower lip, parallel to the floor (Heil guidance). Mic ends in a 3.5 mm mono plug, so XLR use needs the Heil AD-1 adapter family or similar. Phase reversal is on the speakers, not the mic.",
+  "sources": [
+    {"url": "https://woo.gpscentral.ca/wp-content/uploads/HeilSound-ProSetElite-SpecSheet.pdf", "accessed": "2026-12-08", "what": "Heil Pro Set Elite spec sheet: element, pattern, response, impedance, output level, weight, drivers, connectors, intended users"},
+    {"url": "https://www.sdarc.net/2011/09/30/rsgb-members-offer-heil-pro-set-elite-6/amp/", "accessed": "2026-12-08", "what": "Earliest dated evidence the Elite 6 was on sale (2011-09-30, seen in search results only)"}
+  ],
+  "confidence": "confirmed (manufacturer spec sheet); price from a search summary",
+  "ears": "stereo",
+  "fit": "over-ear (full ear muff), closed",
+  "fit_source": "https://woo.gpscentral.ca/wp-content/uploads/HeilSound-ProSetElite-SpecSheet.pdf",
+  "introduced": {"year": null, "month": null, "date_basis": null, "source": "https://www.sdarc.net/2011/09/30/rsgb-members-offer-heil-pro-set-elite-6/amp/", "confidence": "inferred", "original_model_year": null, "note": "On sale by 2011-09-30 at the latest; true launch date not found."},
+  "discontinued": null,
+  "rrp": null,
+  "rrp_note": "No Heil list price read; HRO price is a dealer price."
+}

@@ -1,0 +1,75 @@
+{
+  "model": "Superlux HMD660X",
+  "manufacturer": "Superlux",
+  "variants": [
+    "HMD660 (open-end cable)",
+    "HMD660X (3.5 mm stereo headphone plug + 6.3 mm adapter + XLR mic plug)",
+    "HMD660E (3.5 mm stereo headphone plug + 3.5 mm mic plug wired mono)"
+  ],
+  "in_category": false,
+  "category_note": "Datasheet markets it for live broadcasts and DJs and publishes element, pattern, response, sensitivity. Mic upper limit is exactly 10 kHz and low limit 150 Hz, so it only just passes the wideband rule. Set borderline by the 2026-12-08 sweep merge: published mic response tops out at 10 kHz, below the survey's wideband bar.",
+  "mic": {
+    "element": "dynamic (PRA20)",
+    "polar_pattern": "cardioid",
+    "frequency_response_hz": [
+      150,
+      10000
+    ],
+    "sensitivity": "-55 ± 2 dB (reference not stated in datasheet)",
+    "max_spl_db": 136,
+    "impedance_ohm": 250,
+    "phantom_power": "none (dynamic)",
+    "onboard_dsp": "none published (passive dynamic)",
+    "wideband": true
+  },
+  "connectivity": {
+    "termination": [
+      "HMD660X: screw-on 3.5 mm stereo headphone plug (+ 3.5 to 6.3 mm adapter)",
+      "XLR mic plug (gender not stated in datasheet)"
+    ],
+    "native_usb": false,
+    "usb_adc": {
+      "bit_depth": null,
+      "sample_rate_khz": null
+    },
+    "split_mic_headphone_cables": true,
+    "detachable_cable": null,
+    "dual_usb_and_xlr": false
+  },
+  "boom": {
+    "length_mm": null,
+    "extendable": null,
+    "detachable": null,
+    "side_swappable": null
+  },
+  "headphones": {
+    "type": "closed-back dynamic, stereo",
+    "driver_mm": null,
+    "note": "10-30,000 Hz, 150 ohm, 96 dB SPL/mW, 250 g without cable (datasheet). Derived from the HD660 studio headphone. One German review (Bonedo, seen in search results only) says the boom does not pivot; unconfirmed."
+  },
+  "price": [],
+  "notes": "Datasheet lists the dynamic mic at 250 ohm; one search-result summary of a review gave 150 ohm for the headphones, which matches the datasheet headphone figure. No price read from a seller page.",
+  "sources": [
+    {
+      "url": "https://im.static-thomann.de/pics/atg/atgdata/document/specs/275915_402211_datasheet_en_online.pdf",
+      "accessed": "2026-12-08",
+      "what": "Superlux HMD660 datasheet (mic and headphone specs, variants, cable options)"
+    }
+  ],
+  "confidence": "confirmed (datasheet hosted by Thomann; no Superlux-hosted page read)",
+  "ears": "stereo",
+  "fit": "closed-back (circumaural vs supra-aural not stated in datasheet)",
+  "fit_source": "https://im.static-thomann.de/pics/atg/atgdata/document/specs/275915_402211_datasheet_en_online.pdf",
+  "introduced": {
+    "year": null,
+    "month": null,
+    "date_basis": null,
+    "source": null,
+    "confidence": "inferred",
+    "original_model_year": null,
+    "note": "No launch date found."
+  },
+  "discontinued": null,
+  "rrp": null,
+  "rrp_note": "Superlux publishes no list price in the datasheet; no price captured."
+}

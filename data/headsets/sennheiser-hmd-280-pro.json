@@ -1,0 +1,77 @@
+{
+  "model": "Sennheiser HMD 280 PRO (HMD 281 PRO single-ear; HMD 280-13 / 281-13 high-impedance)",
+  "manufacturer": "Sennheiser",
+  "variants": [
+    "HMD 280 PRO (64 ohm stereo, 004976 / 004977 article numbers)",
+    "HMD 281 PRO (single-sided version, same design; per user manual listing)",
+    "HMD 280-13 / HMD 281-13 (300 ohm; same mic per datasheet)"
+  ],
+  "in_category": true,
+  "category_note": "Closed-back circumaural dynamic-mic headset built on the HD 280 PRO; mic response and sensitivity published in Sennheiser datasheet. Borderline on 'sold as broadcast': Sennheiser describes it as a communications headset for high-noise environments. Mic 50-13,500 Hz. Listed because it publishes the mic spec and is sold through broadcast channels (Canford, Adorama).",
+  "mic": {
+    "element": "dynamic (noise-compensated)",
+    "polar_pattern": "supercardioid",
+    "frequency_response_hz": [50, 13500],
+    "sensitivity": "1 mV/Pa at 1 kHz (200 ohm)",
+    "max_spl_db": null,
+    "impedance_ohm": 200,
+    "phantom_power": "none (passive dynamic)",
+    "onboard_dsp": "none (passive analogue)",
+    "wideband": true
+  },
+  "connectivity": {
+    "termination": [
+      "single-sided coiled cable, unterminated (min 1 mm / max 3 mm per HMD 280-13 datasheet; Canford lists 'no plug')",
+      "3.5 mm stereo mini jack with 1/4 in adapter per HMD 280-13 datasheet and productindetail listing (not verified for the 64 ohm model)"
+    ],
+    "native_usb": false,
+    "usb_adc": { "bit_depth": null, "sample_rate_khz": null },
+    "split_mic_headphone_cables": false,
+    "detachable_cable": null,
+    "dual_usb_and_xlr": false
+  },
+  "boom": {
+    "length_mm": null,
+    "extendable": null,
+    "detachable": null,
+    "side_swappable": true
+  },
+  "headphones": {
+    "type": "closed circumaural, stereo, dynamic",
+    "driver_mm": null,
+    "note": "8-25,000 Hz, 64 ohm, 102 dB at 1 kHz, 310 g with 3 m cable per third-party listing; HMD 280-13 datasheet gives 285 g without cable, 300 ohm, 106 dB"
+  },
+  "price": [],
+  "notes": "Mic figures from the Sennheiser HMD 280-13 datasheet (octopart copy) and a ck-group.lu copy of the HMD 280 PRO datasheet reported in search results; third-party productindetail.com agrees (50-13,500 Hz, supercardioid, 200 ohm). One gigstore.ae listing gives 0.7 mV/Pa under a different test standard; datasheet value 1 mV/Pa used. Sennheiser's China store page says the HMD 280 PRO is no longer available to be purchased; current status elsewhere not checked. HMD 281 PRO assumed single-sided mic-identical per the libble.de user manual summary (not checked against a datasheet).",
+  "sources": [
+    {
+      "url": "https://datasheet.octopart.com/502714-Sennheiser-datasheet-13154019.pdf",
+      "accessed": "2026-12-08",
+      "what": "Sennheiser HMD 280-13 datasheet: dynamic supercardioid mic, 50-13,500 Hz, 1 mV/Pa, 200 ohm, headphone data"
+    },
+    {
+      "url": "https://www.productindetail.com/ps/sennheiser-hmd-280-pro",
+      "accessed": "2026-12-08",
+      "what": "HMD 280 PRO aggregator spec: dynamic, super cardioid, 50-13,500 Hz, 200 ohm; headphones 64 ohm, 310 g, 3.5 mm"
+    },
+    {
+      "url": "https://www.canford.co.uk/Products/54-003_SENNHEISER-HMD-280-PRO-HEADSET-Stereo-64-ohms-200-ohm-dynamic-mic-3m-coiled-cable-no-plug",
+      "accessed": "2026-12-08",
+      "what": "Broadcast distributor listing (seen in search results only): 64 ohm stereo, 200 ohm dynamic mic, 3 m coiled cable, no plug"
+    },
+    {
+      "url": "https://www.sennheiser.com/en-cn/catalog/uncategorized/hmd-280-pro/hmd-280-pro-004976",
+      "accessed": "2026-12-08",
+      "what": "Sennheiser China page: product no longer available (per search summary)"
+    }
+  ],
+  "confidence": "partial (datasheet of the -13 variant; 64 ohm model figures via third parties)",
+  "ears": "stereo",
+  "mono_variant": "Sennheiser HMD 281 PRO",
+  "fit": "over-ear (circumaural), closed back",
+  "introduced": null,
+  "discontinued": null,
+  "discontinued_note": "Sennheiser China page reports no longer available to purchase; global status unconfirmed.",
+  "rrp": null,
+  "rrp_note": "No manufacturer list price found."
+}

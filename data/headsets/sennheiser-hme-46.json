@@ -1,0 +1,82 @@
+{
+  "model": "Sennheiser HME 46",
+  "manufacturer": "Sennheiser",
+  "variants": [
+    "HME 46 (700314, current article per sennheiser.com and B&H; no cable included)",
+    "HME 46-3 (500857) and HME 46-31 (502484): older articles, EOL; HME 46-31 has a wireless connection and different sensitivity (80 mV/Pa, 100-12,000 Hz per a retailer)",
+    "HMD 46 is the dynamic counterpart listed on the same Sennheiser family page; not assessed here"
+  ],
+  "in_category": false,
+  "category_note": "BORDERLINE. Condenser broadcast headset with published mic response (100-15,000 Hz) but the mic needs 48 V phantom per a retailer, the low end is only 100 Hz, and the manufacturer pages and the polar pattern could not be fully verified (Sennheiser pages for 700314 returned 404 to the fetch tool; B&H returned 403). Fit is on-ear, open-back dual ear, which leaks into a mic. Flagged for a human decision.",
+  "mic": {
+    "element": "condenser, pre-polarized, noise-compensated",
+    "polar_pattern": "supercardioid (from Sennheiser HME 46-3 / HMD 46 family pages; the 700314 page itself not read)",
+    "frequency_response_hz": [100, 15000],
+    "sensitivity": "30 mV/Pa at 1 kHz",
+    "max_spl_db": null,
+    "impedance_ohm": null,
+    "phantom_power": "48V (per cinegear.nl retailer listing; manufacturer source not retrieved)",
+    "onboard_dsp": "none published",
+    "wideband": true
+  },
+  "connectivity": {
+    "termination": [
+      "proprietary single-sided cable, sold separately (no cable included)"
+    ],
+    "native_usb": false,
+    "usb_adc": { "bit_depth": null, "sample_rate_khz": null },
+    "split_mic_headphone_cables": null,
+    "detachable_cable": true,
+    "dual_usb_and_xlr": false
+  },
+  "boom": {
+    "length_mm": null,
+    "extendable": null,
+    "detachable": null,
+    "side_swappable": true
+  },
+  "headphones": {
+    "type": "on-ear (supra-aural), open-back, stereo, dynamic",
+    "driver_mm": null,
+    "note": "16-20,000 Hz, 200 ohm, THD 0.1%, max SPL 123 dB, 150 g without cable (cinegear.nl)"
+  },
+  "price": [
+    {
+      "amount": 248,
+      "currency": "EUR",
+      "seller": "cinegear.nl (excl. VAT)",
+      "date": "2026-12-08"
+    }
+  ],
+  "notes": "Specs come from retailer listings (cinegear.nl) plus Sennheiser search-result summaries (100-15,000 Hz, 30 mV/Pa, 16-20,000 Hz headphones); one AVL Gear listing gives 40 Hz-18 kHz and 0.5 mV/Pa and was treated as an error. Re-fetch the Sennheiser spec sheet / manual to confirm the pattern, impedance and phantom requirement before promoting to in_category true. No HMEC 46 or HMDC 46 page was found, so those names are not recorded as existing.",
+  "sources": [
+    {
+      "url": "https://cinegear.nl/product/sennheiser-hme-46-broadcast-headset-with-condenser-microphone/",
+      "accessed": "2026-12-08",
+      "what": "Retailer spec: condenser, 100 Hz-15 kHz, 30 mV/Pa, 48 V phantom, on-ear open-back, 150 g, EUR 248 excl. VAT"
+    },
+    {
+      "url": "https://www.sennheiser.com/en-nl/catalog/products/microphones/hmd-46/hme-46-700314",
+      "accessed": "2026-12-08",
+      "what": "Sennheiser product page (seen in search results; fetch returned 404): noise-compensated condenser, mic 100-15,000 Hz"
+    },
+    {
+      "url": "https://www.sennheiser.com/en-se/catalog/products/accessories/boomsets-hme-46/hme-46-3-500857",
+      "accessed": "2026-12-08",
+      "what": "Sennheiser HME 46-3 page (search summary): supercardioid, condenser, discontinued"
+    },
+    {
+      "url": "https://www.bhphotovideo.com/c/product/1821467-REG/sennheiser_700314_hme_46_headset.html",
+      "accessed": "2026-12-08",
+      "what": "B&H listing: dual-ear on-ear open-back, no cable (title only; page returned 403)"
+    }
+  ],
+  "confidence": "partial",
+  "ears": "stereo",
+  "fit": "on-ear (supra-aural), open back",
+  "fit_source": "https://cinegear.nl/product/sennheiser-hme-46-broadcast-headset-with-condenser-microphone/",
+  "introduced": null,
+  "discontinued": null,
+  "rrp": null,
+  "rrp_note": "No manufacturer list price found."
+}

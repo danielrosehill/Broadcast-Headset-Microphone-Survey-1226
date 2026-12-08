@@ -60,6 +60,8 @@ def phantom(s):
         return "n/p"
     if "not the dynamic mic" in s or "not the mic" in s:
         return "No (P48 powers ANC)"
+    if "adapter-supplied" in s:
+        return "Phantom (via XLR adapter)"
     if "no phantom" in s:
         return "Bias"
     if re.match(r"[\d.\s-]+v dc bias", s) and "48" in s:

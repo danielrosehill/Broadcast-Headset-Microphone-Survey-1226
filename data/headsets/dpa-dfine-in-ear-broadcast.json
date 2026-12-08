@@ -1,0 +1,25 @@
+{
+  "model": "DPA d:fine In-Ear Broadcast Headset (omni, FIOF00)",
+  "manufacturer": "DPA Microphones",
+  "variants": ["Omni FIOF00-2-IE2 (dual ear mount, dual in-ear; this spec)", "single-ear mount / single in-ear", "dual-ear mount / single in-ear", "directional capsule versions (spec not read)"],
+  "in_category": true,
+  "category_note": "Broadcast headset mic with integrated in-ear monitors (host/guest IFB use); capsule spec is published. In-ear plugs rather than ear cups, so it is not a conventional circumaural headset; ordinary d:fine headset mics without IEMs are excluded.",
+  "mic": {"element": "pre-polarized condenser (pressure)", "polar_pattern": "omni", "frequency_response_hz": [20, 20000], "sensitivity": "6 mV/Pa (-44 dB re 1 V/Pa) nominal ±3 dB at 1 kHz", "max_spl_db": 144, "impedance_ohm": 35, "phantom_power": "adapter-supplied (MicroDot; DAD6001-BC XLR adapter, 1.5 mA mic / 3.5 mA with adapter); voltage not read", "onboard_dsp": "none", "wideband": true},
+  "connectivity": {"termination": ["mic: MicroDot (adapters to wireless beltpacks and XLR DAD6001-BC)", "in-ear: 3.5 mm mini-jack"], "native_usb": false, "usb_adc": {"bit_depth": null, "sample_rate_khz": null}, "split_mic_headphone_cables": true, "detachable_cable": true, "dual_usb_and_xlr": false},
+  "boom": {"length_mm": 110, "extendable": false, "detachable": null, "side_swappable": true},
+  "headphones": {"type": "in-ear monitor plugs (dual)", "driver_mm": null, "note": "Mic cable 1.3 m; two ear-pad sizes included"},
+  "price": [],
+  "notes": "Frequency range ±2 dB 20 Hz-20 kHz with a 3 dB soft boost at 8-15 kHz. Output impedance 30-40 ohm from MicroDot, 100 ohm from the DAD6001-BC. B&H lists the beige unit as no longer available.",
+  "sources": [
+    {"url": "https://www.bhphotovideo.com/c/product/1124206-REG/dpa_microphones_fiof00_2_ie2_b_d_fine.html/overview", "accessed": "2026-12-08", "what": "B&H spec table for FIOF00-2-IE2-B: capsule spec, boom, connectors"},
+    {"url": "https://www.prosoundweb.com/dpa-microphones-launches-dfine-in-ear-broadcast-headset-microphone/", "accessed": "2026-12-08", "what": "ProSoundWeb launch article 2015-02-17: product description, configurations, connectors"}
+  ],
+  "confidence": "confirmed (spec table via B&H); DPA site not read",
+  "ears": "stereo",
+  "fit": "in-ear (ear-hook mount with in-ear plugs)",
+  "fit_source": "https://www.prosoundweb.com/dpa-microphones-launches-dfine-in-ear-broadcast-headset-microphone/",
+  "introduced": {"year": 2015, "month": 2, "date_basis": "trade press launch article", "source": "https://www.prosoundweb.com/dpa-microphones-launches-dfine-in-ear-broadcast-headset-microphone/", "confidence": "confirmed", "original_model_year": null},
+  "discontinued": null,
+  "rrp": null,
+  "rrp_note": "No list price read."
+}

@@ -1,0 +1,25 @@
+{
+  "model": "Senal SMH-1020CH2",
+  "manufacturer": "Senal",
+  "variants": ["SMH-1020CH (earlier dual-sided; B&H page says cardioid dynamic, 'no longer available')", "SMH-1020CH2 (this file)"],
+  "in_category": true,
+  "category_note": "Dual-sided sibling of the SMH-1010CH, sold for TV/radio broadcast and sports. Mic response is inferred from the 1010CH listing, so treat as provisional.",
+  "mic": {"element": "dynamic", "polar_pattern": "supercardioid (B&H text for CH2; the earlier SMH-1020CH page says cardioid)", "frequency_response_hz": [50, 18000], "sensitivity": "-79 dB (from a search-result summary of the B&H listing, not seen on the page)", "max_spl_db": null, "impedance_ohm": 200, "phantom_power": "none (dynamic)", "onboard_dsp": "none published", "wideband": true},
+  "connectivity": {"termination": ["2.5 mm TRRS at headset (per search-result summary of B&H); output cables sold separately"], "native_usb": false, "usb_adc": {"bit_depth": null, "sample_rate_khz": null}, "split_mic_headphone_cables": null, "detachable_cable": true, "dual_usb_and_xlr": false},
+  "boom": {"length_mm": null, "extendable": false, "detachable": false, "side_swappable": true},
+  "headphones": {"type": "closed-back dynamic, dual-sided", "driver_mm": 40, "note": "40 mm neodymium; 9.9 oz per search-result summary"},
+  "price": [{"amount": 169.95, "currency": "USD", "seller": "B&H (kit-only listing)", "date": "2026-12-08"}],
+  "notes": "Frequency response 50 Hz-18 kHz is carried over from the SMH-1010CH B&H spec table and a Senal SMH-series manual snippet that could not be opened; marked inferred. The B&H CH2 specs tab was not retrievable (403 / empty).",
+  "sources": [
+    {"url": "https://www.bhphotovideo.com/c/product/1739441-REG/senal_smh_1020ch2_dual_sided_brodcast_comunication.html/specs", "accessed": "2026-12-08", "what": "B&H overview: supercardioid dynamic mic, 180-degree gooseneck, price"},
+    {"url": "https://www.bhphotovideo.com/c/product/1098505-REG/senal_smh_1010ch_dual_sided_broadcast_communication_headset.html", "accessed": "2026-12-08", "what": "Sibling SMH-1010CH spec table used for the inferred mic response"}
+  ],
+  "confidence": "inferred (mic response from sibling model)",
+  "ears": "stereo",
+  "fit": "over-ear (circumaural), closed-back (by analogy with 1010CH; not seen for CH2)",
+  "fit_source": "https://www.bhphotovideo.com/c/product/1391007-REG/senal_smh_1020ch_dual_sided_communication_headset.html",
+  "introduced": {"year": null, "month": null, "date_basis": null, "source": null, "confidence": "inferred", "original_model_year": null, "note": "No launch date found."},
+  "discontinued": null,
+  "rrp": null,
+  "rrp_note": "Only B&H retail price found."
+}
