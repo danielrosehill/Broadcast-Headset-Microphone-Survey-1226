@@ -1,0 +1,30 @@
+# Builds report/Broadcast-Headset-Microphone-Survey-1226.pdf from report/survey.typ
+# and data/headsets/*.json, then commits the PDF back. PDFs are never built locally.
+name: Build PDF
+on:
+  push:
+    branches: [main]
+    paths: ["data/headsets/**", "report/*.typ", "scripts/build_data.py", ".github/workflows/build-pdf.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - uses: typst-community/setup-typst@v4
+      - run: uv run scripts/build_data.py
+      - run: typst compile --root . report/survey.typ report/Broadcast-Headset-Microphone-Survey-1226.pdf
+      - uses: actions/upload-artifact@v4
+        with:
+          name: survey-pdf
+          path: report/Broadcast-Headset-Microphone-Survey-1226.pdf
+      - name: Commit PDF and normalised data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add report/*.pdf data/all.json
+          git diff --cached --quiet || git commit -m "Build PDF [skip ci]"
+          git push
