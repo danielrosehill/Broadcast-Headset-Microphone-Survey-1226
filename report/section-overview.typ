@@ -51,8 +51,8 @@
   v(6pt)
 
   // ---- Pareto chart ----
-  let W = 17cm
-  let H = 7.4cm
+  let W = 24cm
+  let H = 6.6cm
   let xmax = 700
   let ymax = 4.2
   let px(usd) = usd / xmax * W
@@ -73,7 +73,7 @@
     // parity lines
     #for r in refs {
       place(dx: 0pt, dy: py(r.quality_points), line(length: W, stroke: (paint: ink2, thickness: 0.6pt, dash: "dashed")))
-      place(dx: W - 3.2cm, dy: py(r.quality_points) - 10pt, text(7pt, fill: ink2)[#r.model.split(" (").at(0) parity])
+      place(dx: W - 3.4cm, dy: py(r.quality_points) + 3pt, text(7pt, fill: ink2)[#r.model.split(" (").at(0) parity level])
     }
     // frontier: step line (best quality reachable at each price)
     #for (i, m) in frontier.enumerate() {
@@ -92,23 +92,24 @@
     // references
     #for r in refs {
       place(dx: px(r.usd) - 4pt, dy: py(r.quality_points) - 4pt, ref-mark())
-      place(dx: px(r.usd) - 4pt, dy: py(r.quality_points) + 6pt, text(7pt, fill: ink)[#r.model.split(" (").at(0)])
+      place(dx: px(r.usd) - 4pt, dy: py(r.quality_points) - 15pt, text(7pt, fill: ink)[#r.model.split(" (").at(0) (desk)])
     }
     // direct labels for frontier points
     #for m in frontier {
-      place(dx: px(m.price_usd) + 7pt, dy: py(m.quality_points) + 3pt, text(7.5pt, weight: "bold", fill: ink, short(m)))
+      place(dx: px(m.price_usd) + 6pt, dy: py(m.quality_points) + 5pt, text(7.5pt, weight: "bold", fill: ink, short(m) + " · $" + str(calc.round(m.price_usd))))
     }
     // axis titles
     #place(dx: W / 2 - 1.5cm, dy: H + 14pt, text(8pt, fill: ink2)[Price (USD, list or street)])
     #place(dx: -30pt, dy: H / 2 + 1.2cm, rotate(-90deg, reflow: true, text(8pt, fill: ink2)[Quality points (0–4)]))
   ]
-  pad(left: 34pt, bottom: 26pt, chart)
   // legend
   text(8pt, fill: ink)[
     #box(mark("xlr")) XLR #h(10pt) #box(mark("usb")) Native USB #h(10pt) #box(mark("35")) 3.5 mm (incl. USB adapter) #h(10pt)
     #box(ref-mark()) Desk reference #h(10pt) #box(line(length: 14pt, stroke: 1.6pt + ink)) Frontier #h(10pt) #box(line(length: 14pt, stroke: (paint: ink2, dash: "dashed"))) Parity level
   ]
 
+  v(4pt)
+  pad(left: 34pt, bottom: 26pt, chart)
   block(fill: rgb("#e8f1fb"), inset: 8pt, radius: 3pt, width: 100%, text(9pt)[
     *Reading it.* On published specs, value tops out early. The *Audio-Technica ATH-M20xSTS* (US\$99) already matches the Samson Q2U on paper. The *AKG HSC 271* (about US\$270) is the cheapest headset at AT2020 level. Everything above US\$300 buys durability, isolation, headphone quality or broadcast-standard connectors, not a better mic spec. *[I]* The grades come from spec sheets, which manufacturers measure differently. They rank what is published, not how each mic sounds.
   ])
