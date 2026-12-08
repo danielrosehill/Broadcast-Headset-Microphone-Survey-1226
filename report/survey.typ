@@ -56,24 +56,31 @@
 #let award-card(label, ranking, why, extra) = {
   let ms = models.filter(m => m.at(ranking) != none).sorted(key: m => m.at(ranking))
   let w = ms.first()
-  block(width: 100%, fill: wash, stroke: (top: 3pt + accent), inset: 10pt, breakable: false)[
+  block(width: 100%, fill: wash, stroke: (top: 3pt + accent), inset: 8pt, breakable: false)[
+    #set text(size: 8.8pt)
     #mono(upper(label), size: 8pt, fill: accent, weight: "bold") \
     #v(1pt)
-    #text(size: 14pt, weight: "bold", fill: main, short(w))#if w.at("same_mic_as", default: ()).len() > 0 { text(size: 10pt, fill: main, " / " + w.same_mic_as.map(x => x.split(" ").slice(1).join(" ")).join(" / ")) } \
+    #text(size: 12.5pt, weight: "bold", fill: main, short(w))#if w.at("same_mic_as", default: ()).len() > 0 { text(size: 10pt, fill: main, " / " + w.same_mic_as.map(x => x.split(" ").slice(1).join(" ")).join(" / ")) } \
     #text(size: 9pt, fill: mute)[#usd(w.price_usd) · #w.element · #lower(w.pattern) · #fr-text(w) Hz · #w.connector] \
     #v(2pt)
-    #text(size: 9.5pt, why) \
+    #why \
     #v(2pt)
-    #text(size: 8.5pt, fill: mute)[Runners-up: #ms.slice(1).map(m => short(m) + " (" + usd(m.price_usd) + ")").join(", "). #extra]
+    #text(size: 7.8pt, fill: mute)[Runners-up: #ms.slice(1).map(m => short(m) + " (" + usd(m.price_usd) + ")").join(", "). #extra]
   ]
 }
-#let awards() = grid(columns: (1fr, 1fr), column-gutter: 10pt, rows: (auto),
+#let awards() = grid(columns: (1fr, 1fr), column-gutter: 8pt, row-gutter: 8pt,
   award-card("Best overall sound quality", "rank_quality",
     [The widest published response (20 Hz–20 kHz) at the highest output (25 mV/Pa), and the only headset that publishes its self-noise (22 dB(A)). It matches an AT2020 on paper. XLR only, needs 48 V phantom.],
     [Ranked on quality points, then low-end extension, then output.]),
   award-card("Best value for money", "rank_value",
     [Q2U-level spec (condenser, 50 Hz–20 kHz) for US\$99, with USB-A and USB-C adapters in the box, so it records straight into a phone or laptop. About 2× the quality points per dollar of the next best.],
     [Ranked on quality points per US\$100, among headsets at Q2U level or better.]),
+  award-card("Best without XLR (phone / laptop direct)", "rank_nonxlr",
+    [Same pick: the best-sounding headset you can plug straight into a phone or computer, with no interface and no phantom power. The ATH-M50xSTS-USB (US\$229) publishes the same mic spec and adds a built-in 24-bit/96 kHz converter; it ranks lower only because A-T doesn't publish its sensitivity.],
+    [3.5 mm, USB adapter or native USB. Same ranking rule as sound quality.]),
+  award-card("Best XLR without phantom power", "rank_xlr_nophantom",
+    [A dynamic mic with a 40 Hz–20 kHz published response, the widest of any dynamic here. It needs no phantom power, but its low output (1.4 mV/Pa) wants a clean preamp with about 55 dB of gain.],
+    [XLR headsets that need no 48 V for the mic. Same ranking rule.]),
 )
 
 // ======================= PAGE 1: BRIEF =======================

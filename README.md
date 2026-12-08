@@ -30,6 +30,8 @@ Mic element and polar pattern; frequency response (wideband vs narrowband); on-b
 
 - **Best overall sound quality (on paper): AKG HSC 271** (the HSC 171 has the same mic), about US$272. Runners-up: Sennheiser HME 27, DPA d:fine in-ear broadcast.
 - **Best value for money: Audio-Technica ATH-M20xSTS**, US$99. Runners-up: Senal SMH-1020CH2, Rode NTH-100M.
+- **Best without XLR (phone or laptop direct, no phantom power): ATH-M20xSTS** again. Runners-up: Rode NTH-100M, Senal SMH-1020CH2. The ATH-M50xSTS-USB publishes the same mic spec and adds a native 24/96 converter.
+- **Best XLR without phantom power: Audio-Technica BPHS1** (dynamic, 40 Hz–20 kHz, US$239). Runners-up: Sennheiser HMD 300, Senal SMH-1010CH.
 
 The full table is `docs/comparison.md`. Per-brand notes are in `docs/findings-*.md`.
 

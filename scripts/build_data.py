@@ -240,6 +240,31 @@ for m in by_q:  # same published mic (e.g. AKG HSC 171 vs 271) counts once; the 
     m["same_mic_as"] = [o["model"].split(" (")[0] for o in by_q if o is not m and (o["manufacturer"], o["element"], o["fr_low"], o["fr_high"], o["sens_mv_pa"]) == key]
     if rank == 3:
         break
+def rank_into(field, pool, n=3):
+    """Quality ranking within a pool; identical published mics from one maker count once."""
+    for m in out:
+        m.setdefault(field, None)
+    seen, r = set(), 0
+    for m in sorted(pool, key=lambda m: (-m["quality_points"], m["fr_low"], -(m["sens_mv_pa"] or 0), m["price_usd"] or 1e9)):
+        key = (m["manufacturer"], m["element"], m["fr_low"], m["fr_high"], m["sens_mv_pa"])
+        if key in seen:
+            continue
+        seen.add(key)
+        r += 1
+        m[field] = r
+        if r == n:
+            break
+
+
+def needs_phantom(m):
+    return m["power"].startswith("Phantom") or m["power"] == "Bias (P48 variant)"
+
+
+# Best non-XLR: plugs into a phone or computer without an XLR interface (3.5 mm, USB adapter or native USB).
+rank_into("rank_nonxlr", [m for m in ranked if m["connector"] not in ("XLR", "Proprietary")])
+# Best XLR headset that needs no phantom power (dynamic, or phantom only for ANC).
+rank_into("rank_xlr_nophantom", [m for m in ranked if m["connector"] == "XLR" and not needs_phantom(m)])
+
 q2u_pts = REFERENCES[0]["quality_points"]
 by_v = sorted([m for m in ranked if m["value_index"] is not None and m["quality_points"] >= q2u_pts], key=lambda m: -m["value_index"])
 for i, m in enumerate(by_v[:3]):
