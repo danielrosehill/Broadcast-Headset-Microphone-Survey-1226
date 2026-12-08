@@ -1,0 +1,92 @@
+{
+  "model": "Sennheiser HME 26-II",
+  "manufacturer": "Sennheiser",
+  "variants": [
+    "HME 26-II-100 (505779, 100 ohm, omni BKE 4-2)",
+    "HME 26-II-600 (505781, 600 ohm, omni)",
+    "HME 26-II-600(4) (505780, 600 ohm, cardioid BKE 4-4)",
+    "HME 26-II-100(4)-P48 (505778, 100 ohm, cardioid, P48 only, requires CABLE-II-X3K1-P48)",
+    "B&H also lists HME26-II-600-8 (omni, open-ended cable)",
+    "Sennheiser lists the 505xxx articles as EOL"
+  ],
+  "in_category": true,
+  "category_note": "Condenser broadcast headset with fully published mic specs; the cardioid (4) variants are the studio-relevant ones.",
+  "mic": {
+    "element": "pre-polarized condenser (BKE 4-2 omni / BKE 4-4 cardioid)",
+    "polar_pattern": "cardioid (BKE 4-4 variants) or omni (BKE 4-2 variants)",
+    "frequency_response_hz": [
+      40,
+      20000
+    ],
+    "sensitivity": "4 mV/Pa +/-2.5 dB",
+    "max_spl_db": 150,
+    "impedance_ohm": null,
+    "phantom_power": "5-15 V DC bias (min 4.7 kohm terminating impedance) on standard variants; P48 48 V phantom only on 505778 (amp in connector/earcup)",
+    "onboard_dsp": "none published (passive analogue mic; no on-board DSP in spec sheet)",
+    "wideband": true
+  },
+  "connectivity": {
+    "termination": [
+      "CABLE-II-X3K1-P48: XLR-3 male + 6.3 mm TRS (required for P48 variant, amp built into connector)",
+      "CABLE-II-X3K1 / X4F / X5 / 6 / 8 for bias-powered variants",
+      "open-ended cables available"
+    ],
+    "native_usb": false,
+    "usb_adc": {
+      "bit_depth": null,
+      "sample_rate_khz": null
+    },
+    "split_mic_headphone_cables": true,
+    "detachable_cable": true,
+    "dual_usb_and_xlr": false
+  },
+  "boom": {
+    "length_mm": null,
+    "extendable": null,
+    "detachable": null,
+    "side_swappable": true
+  },
+  "headphones": {
+    "type": "closed on-ear (supra-aural), stereo",
+    "driver_mm": null,
+    "note": "20-18,000 Hz; 100 or 600 ohm; ActiveGard; ~205 g without cable"
+  },
+  "price": [
+    {
+      "amount": 474.95,
+      "currency": "USD",
+      "seller": "B&H Photo (HME26-II-600-8 omni, special order, 2-4 weeks)",
+      "date": "2026-12-08"
+    },
+    {
+      "amount": 459,
+      "currency": "EUR",
+      "seller": "Thomann via AudioFu aggregator ('HME 26'); secondary",
+      "date": "2026-12-08"
+    }
+  ],
+  "notes": "Max SPL 150 dB at 0.5% THD. The brief's 'HME 26-II is the cardioid condenser' is only true for the (4) variants; plain -100/-600 are omni. Wiring a bias variant into a phantom input needs the correct cable. Boom length and extendability are not published in any Sennheiser source found (no telescoping boom is mentioned); recorded null, not false.",
+  "sources": [
+    {
+      "url": "https://www.fullcompass.com/common/files/47087-HMD26IIHMDC26IIHME26IIHD26PROInstructionManual.pdf",
+      "accessed": "2026-12-08",
+      "what": "Sennheiser HMD/HMDC/HME 26-II instruction manual (hosted by Full Compass): variants, article numbers, mic and headphone specs, cable pinouts"
+    },
+    {
+      "url": "https://assets.sennheiser.com/download/assets/Broadcast_Headsets_26_II_Series_Cable_Compatibility.pdf/0633e722e7b511f0b959ce3d75c40f07?attachment=true",
+      "accessed": "2026-12-08",
+      "what": "Sennheiser 26-II cable compatibility overview (Mar 2019)"
+    },
+    {
+      "url": "https://www.bhphotovideo.com/c/product/1093214-REG/sennheiser_hme_26_ii_600_8_hme26_ii_600ohm_pro_boomset_w_cbl_ii_8.html",
+      "accessed": "2026-12-08",
+      "what": "B&H price"
+    },
+    {
+      "url": "https://audiofu.com/best/headphone-microphone-combinations/for-professional",
+      "accessed": "2026-12-08",
+      "what": "Thomann EUR price (secondary)"
+    }
+  ],
+  "confidence": "confirmed (spec sheet)"
+}

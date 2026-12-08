@@ -1,0 +1,69 @@
+{
+  "model": "Sennheiser HMD 300 PRO (HMD 300 PRO, HMD 301 PRO, HMD 300-XQ-2)",
+  "manufacturer": "Sennheiser",
+  "variants": [
+    "HMD 300 PRO (506900) dual-sided, no cable",
+    "HMD 300-XQ-2 (506901) with modular XLR-3 + 1/4in cable",
+    "HMD 301 PRO (506903) single-sided",
+    "All EOL on sennheiser.com"
+  ],
+  "in_category": true,
+  "category_note": "Predecessor to HMD 300 (discontinued); mic spec published.",
+  "mic": {
+    "element": "dynamic (BMD 404, noise canceling)",
+    "polar_pattern": "hyper-cardioid (spec sheet; PDF text also says supercardioid)",
+    "frequency_response_hz": [
+      80,
+      16000
+    ],
+    "sensitivity": "0.4 mV/Pa at 1 kHz",
+    "max_spl_db": null,
+    "impedance_ohm": 300,
+    "phantom_power": "none (dynamic)",
+    "onboard_dsp": "none published (passive analogue mic; no on-board DSP in spec sheet)",
+    "wideband": true
+  },
+  "connectivity": {
+    "termination": [
+      "CABLE-II-X3K1-GOLD (508546)",
+      "CABLE-II-X4F (505784)",
+      "CABLE-II-X5 (505785)",
+      "CABLE-II-6 (508545) / CABLE-II-8 (505797)",
+      "XQ-2 includes XLR-3 + 1/4in"
+    ],
+    "native_usb": false,
+    "usb_adc": {
+      "bit_depth": null,
+      "sample_rate_khz": null
+    },
+    "split_mic_headphone_cables": true,
+    "detachable_cable": true,
+    "dual_usb_and_xlr": false
+  },
+  "boom": {
+    "length_mm": null,
+    "extendable": null,
+    "detachable": null,
+    "side_swappable": true
+  },
+  "headphones": {
+    "type": "closed circumaural",
+    "driver_mm": null,
+    "note": "64 ohm; 60-25,000 Hz; 319 g (242 g for 301)"
+  },
+  "price": [],
+  "notes": "Discontinued; no current price. Narrower mic range (80 Hz-16 kHz) than the HMD 300 (40 Hz-18 kHz). The spec sheet's feature text says 'supercardioid' but the table says hyper-cardioid.",
+  "sources": [
+    {
+      "url": "https://www.sennheiser.com/globalassets/digizuite/41632-en-sp_1185_v1.0_hmd_30x_pro_product_specification_en.pdf",
+      "accessed": "2026-12-08",
+      "what": "HMD 300 PRO series product specification"
+    },
+    {
+      "url": "https://www.sennheiser.com/globalassets/digizuite/40575-en-broadcast_headsets_hms_300_pro_overview_cable_compatibility.pdf",
+      "accessed": "2026-12-08",
+      "what": "cable compatibility overview (Sep 2021)"
+    }
+  ],
+  "confidence": "confirmed (spec sheet); EOL, no price"
+}

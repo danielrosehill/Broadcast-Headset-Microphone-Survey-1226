@@ -1,0 +1,80 @@
+{
+  "model": "Yamaha HPH-250M",
+  "manufacturer": "Yamaha",
+  "variants": [
+    "HPH-250M (stereo, black)"
+  ],
+  "in_category": false,
+  "category_note": "'HBH250M' as heard does not exist in search results; the real model is the Yamaha HPH-250M, a closed headphone with electret condenser boom mic, marketed for monitoring/communication ('broadcast, film sets, theater' per some retailers). Yamaha publishes only the mic element type; no pattern, frequency response or sensitivity for the mic, so it does not meet the brief's 'publishes mic specs' test.",
+  "mic": {
+    "element": "electret condenser",
+    "polar_pattern": null,
+    "frequency_response_hz": null,
+    "sensitivity": null,
+    "max_spl_db": null,
+    "impedance_ohm": null,
+    "phantom_power": "none (plug-in/bias powered via TRRS; not stated by Yamaha)",
+    "onboard_dsp": null,
+    "wideband": null
+  },
+  "connectivity": {
+    "termination": [
+      "3.5 mm (1/8in) stereo mini plug, 4-pole CTIA (TRRS)"
+    ],
+    "native_usb": false,
+    "usb_adc": {
+      "bit_depth": null,
+      "sample_rate_khz": null
+    },
+    "split_mic_headphone_cables": false,
+    "detachable_cable": null,
+    "dual_usb_and_xlr": false
+  },
+  "boom": {
+    "length_mm": null,
+    "extendable": null,
+    "detachable": null,
+    "side_swappable": null,
+    "notes": "Boom details not published in sources read; Yamaha official page and PDF manual were not retrievable (HTTP 403/404)."
+  },
+  "headphones": {
+    "type": "closed stereo",
+    "driver_mm": 40,
+    "frequency_range_hz": [
+      20,
+      20000
+    ],
+    "impedance_ohm": "35 (Musicorp, Yamaha-derived) vs 32 (AVLGEAR): conflicting",
+    "sensitivity": "95 dB/mW (Musicorp) vs 105 dB/mW (AVLGEAR): conflicting",
+    "cable_length_m": "2 (Musicorp) vs 1.5 (AVLGEAR): conflicting",
+    "weight_g": "approx. 245 (Musicorp) vs 210 (AVLGEAR): conflicting"
+  },
+  "price": [
+    {
+      "amount": 179.99,
+      "currency": "USD",
+      "seller": "AVLGEAR (avlgear.com; a second listing at $149.99 also seen)",
+      "date": "2026-12-08"
+    },
+    {
+      "amount": 179.99,
+      "currency": "USD",
+      "seller": "World of Stereo (MSRP $219; from search snippet)",
+      "date": "2026-12-08"
+    }
+  ],
+  "notes": "The '~US$180, 3.5 mm' recollection matches HPH-250M ($179.99). The '20 Hz-20 kHz' figure is the headphone response, not the mic. Retailer pages conflict on weight, cable length, impedance and sensitivity, and the Yamaha manual (au.yamaha.com/files/download/other_assets/3/1297113/hph250m_m8_om_a0.pdf) and Yamaha product pages could not be read, so only the shared facts are recorded as such.",
+  "sources": [
+    {
+      "url": "https://www.musicorp.com.au/pro-audio/yamaha-hph250m/693215-4925846/",
+      "accessed": "2026-12-08",
+      "what": "retailer page: electret condenser mic, 3.5 mm 4-pole CTIA, 20 Hz-20 kHz, 35 ohm, 95 dB/mW, 2 m, ~245 g"
+    },
+    {
+      "url": "https://avlgear.com/products/yamaha-hph-250m-headphones-with-condenser-boom-microphone",
+      "accessed": "2026-12-08",
+      "what": "retailer page: 40 mm driver, 3.5 mm TRRS, price $179.99"
+    }
+  ],
+  "confidence": "partial"
+}

@@ -1,0 +1,96 @@
+{
+  "model": "Audio-Technica ATH-M50xSTS-USB StreamSet",
+  "manufacturer": "Audio-Technica",
+  "variants": [
+    "Native USB-A, attached 2 m cable, USB-A to USB-C adapter included"
+  ],
+  "in_category": true,
+  "category_note": "Native-USB broadcast-style headset with on-board ADC; one of the few native-USB models.",
+  "mic": {
+    "element": "back electret condenser",
+    "polar_pattern": "cardioid (spec table: 'Unidirectional')",
+    "frequency_response_hz": [
+      50,
+      20000
+    ],
+    "sensitivity": "Sensitivity -44.5 dB is listed on the shared spec page only against the analog ATH-M50xSTS; not stated for the USB model (null)",
+    "max_spl_db": null,
+    "impedance_ohm": null,
+    "phantom_power": "none (USB bus power 5 V DC)",
+    "onboard_dsp": "Sidetone circuitry with earcup volume dial (press release); no noise-reduction DSP described",
+    "wideband": true
+  },
+  "connectivity": {
+    "termination": [
+      "USB Type-A (attached 2 m cable)",
+      "USB-A to USB-C adapter"
+    ],
+    "native_usb": true,
+    "usb_adc": {
+      "bit_depth": "16 / 24 bit",
+      "sample_rate_khz": "44.1 / 48 / 88.2 / 96"
+    },
+    "split_mic_headphone_cables": false,
+    "detachable_cable": false,
+    "dual_usb_and_xlr": false
+  },
+  "boom": {
+    "length_mm": null,
+    "extendable": false,
+    "detachable": null,
+    "side_swappable": null
+  },
+  "headphones": {
+    "type": "closed stereo",
+    "driver_mm": 45,
+    "frequency_response_hz": [
+      15,
+      28000
+    ]
+  },
+  "price": [
+    {
+      "amount": 219,
+      "currency": "USD",
+      "seller": "audio-technica.com US ('From' price, USB variant price not separated)",
+      "date": "2026-12-08"
+    },
+    {
+      "amount": 249,
+      "currency": "USD",
+      "seller": "B&H Photo (1745121-REG)",
+      "date": "2026-12-08"
+    },
+    {
+      "amount": 249,
+      "currency": "USD",
+      "seller": "Adorama (search snippet)",
+      "date": "2026-12-08"
+    },
+    {
+      "amount": 199,
+      "currency": "USD",
+      "seller": "Amazon.com (search snippet 2026-11-29, unverified)",
+      "date": "2026-12-08"
+    }
+  ],
+  "notes": "Boom length is not published on audio-technica.com or the B&H listing. Flexible boom arm that flips up to mute; no extension mechanism is described (not stated either way beyond that). B&H: 'built-in A to D converter capable of 24-bit / 96 kHz'. Launch MSRP $229. A limited-edition MIKU version is discontinued.",
+  "sources": [
+    {
+      "url": "https://www.audio-technica.com/en-us/ath-m50xsts",
+      "accessed": "2026-12-08",
+      "what": "spec table (USB rows)"
+    },
+    {
+      "url": "https://www.bhphotovideo.com/c/product/1745121-REG/audio_technica_ath_m50xsts_usb_ath_m50xsts_streaming_headset_with.html",
+      "accessed": "2026-12-08",
+      "what": "B&H listing, price, 24-bit/96 kHz"
+    },
+    {
+      "url": "https://www.audio-technica.com/en-us/press/audio-technica-introduces-ath-m50xsts-streamset-models-worlds-first-streaming-headsets",
+      "accessed": "2026-12-08",
+      "what": "sidetone, ADC"
+    }
+  ],
+  "confidence": "confirmed (spec sheet); mic sensitivity for USB null; boom length null"
+}

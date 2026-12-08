@@ -1,0 +1,78 @@
+{
+  "model": "Audio-Technica BPHS2C / BPHS2Ca (stereo, cardioid condenser)",
+  "manufacturer": "Audio-Technica",
+  "variants": [
+    "BPHS2C (older, has limiter switch)",
+    "BPHS2Ca (current, no limiter switch)",
+    "BPHS2C-UT (unterminated cable)",
+    "BPHS2Ca-XF4 (4-pin XLRF intercom)"
+  ],
+  "in_category": true,
+  "category_note": "Broadcast headset (news/sports) with published mic spec.",
+  "mic": {
+    "element": "back electret condenser",
+    "polar_pattern": "cardioid",
+    "frequency_response_hz": [
+      60,
+      15000
+    ],
+    "sensitivity": "-45 dB (5.6 mV) (0 dB = 1 V/Pa, 1 kHz)",
+    "max_spl_db": 140,
+    "impedance_ohm": 100,
+    "phantom_power": "11-52 V DC, 2 mA",
+    "onboard_dsp": null,
+    "wideband": true
+  },
+  "connectivity": {
+    "termination": [
+      "XLR3M (mic)",
+      "3.5 mm stereo plug (headphones) per A-T spec table; 6.3 mm per A-T BPHS2S text and B&H listing (A-T pages conflict)",
+      "headset end: 6-pin (TB6M jack on headset, TA6F on cable)"
+    ],
+    "native_usb": false,
+    "usb_adc": {
+      "bit_depth": null,
+      "sample_rate_khz": null
+    },
+    "split_mic_headphone_cables": true,
+    "detachable_cable": true,
+    "dual_usb_and_xlr": false
+  },
+  "boom": {
+    "length_mm": null,
+    "extendable": false,
+    "detachable": null,
+    "side_swappable": true
+  },
+  "headphones": {
+    "type": "closed on-ear",
+    "driver_mm": 45,
+    "frequency_response_hz": [
+      15,
+      28000
+    ]
+  },
+  "price": [
+    {
+      "amount": 419,
+      "currency": "USD",
+      "seller": "audio-technica.com US ('From')",
+      "date": "2026-12-08"
+    },
+    {
+      "amount": 439,
+      "currency": "USD",
+      "seller": "B&H Photo (1918663-REG, BPHS2Ca)",
+      "date": "2026-12-08"
+    }
+  ],
+  "notes": "This is the ~US$439 model in the brief; 'BPHS1-CCA' is not a real A-T name. Mic: dynamic range 106 dB, SNR 60 dB (A-weighted, 1 Pa), 140 dB SPL max (1 kHz, THD 1%). 3.0 m detachable cable. Weight 240 g. Headphones are ATH-M60x-derived 45 mm drivers. Boom: rigid with flexible gooseneck section, swivels to wear mic on left or right; length not published.",
+  "sources": [
+    {
+      "url": "https://www.audio-technica.com/en-us/bphs2c",
+      "accessed": "2026-12-08",
+      "what": "manufacturer spec table"
+    }
+  ],
+  "confidence": "confirmed (spec sheet); boom length null"
+}

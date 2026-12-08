@@ -1,0 +1,95 @@
+{
+  "model": "Beyerdynamic DT 290 MK II",
+  "manufacturer": "Beyerdynamic",
+  "variants": [
+    "DT 290 MK II 200/80 ohm (701610)",
+    "DT 290 MK II 200/250 ohm (701629)",
+    "DT 290 V.11 MK II 200/80 ohm with mic pre-amp (700525; 5-pin XLR cable K 190.39 for cameras)",
+    "DT 290 MK II LTD with limiter 80 ohm (498033) and 250 ohm (497851)",
+    "DT 280 MK II single-sided sibling (701599/701602), not covered here"
+  ],
+  "in_category": true,
+  "category_note": "Lightweight broadcast/intercom headset; mic spec published but narrowband-ish (40-12 kHz), so a weak choice for TTS-quality capture.",
+  "mic": {
+    "element": "dynamic",
+    "polar_pattern": "hypercardioid",
+    "frequency_response_hz": [
+      40,
+      12000
+    ],
+    "sensitivity": "approx. 1.3 mV/Pa at 5 cm (V.11 pre-amp version: approx. 1.5 V/Pa, needs 8-56 mA supply)",
+    "max_spl_db": null,
+    "impedance_ohm": 200,
+    "phantom_power": "none for standard; V.11 needs 8-56 mA current feed (not phantom)",
+    "onboard_dsp": "none published (V.11 has integrated mic pre-amp)",
+    "wideband": false
+  },
+  "connectivity": {
+    "termination": [
+      "Single-sided detachable cable, not included",
+      "K 190.00 open ends 1.5 m (431.575) / 3 m (441.937)",
+      "K 190.40 XLR-3 male + 6.35 mm jack (445.894; 3 m 446.750)",
+      "K 190.41 XLR-5 male (445.312)",
+      "K 190.28 XLR-4 female (445.304)",
+      "K 190.39 XLR-5 for V.11 (475.181)",
+      "WK 190.00 coiled open ends (448.176)"
+    ],
+    "native_usb": false,
+    "usb_adc": {
+      "bit_depth": null,
+      "sample_rate_khz": null
+    },
+    "split_mic_headphone_cables": true,
+    "detachable_cable": true,
+    "dual_usb_and_xlr": false
+  },
+  "boom": {
+    "length_mm": null,
+    "extendable": null,
+    "detachable": true,
+    "side_swappable": true
+  },
+  "headphones": {
+    "type": "closed circumaural",
+    "driver_mm": null,
+    "note": "10-30,000 Hz; 80 or 250 ohm; 240 g"
+  },
+  "price": [
+    {
+      "amount": 499.99,
+      "currency": "USD",
+      "seller": "Full Compass (DT 290 MK II 200/80), list 599.99, ships 14-17 business days",
+      "date": "2026-12-08"
+    },
+    {
+      "amount": 588.98,
+      "currency": "USD",
+      "seller": "Full Compass (DT290-MKII-3P-1/8-K with XLR-3 + 1/8in cable)",
+      "date": "2026-12-08"
+    }
+  ],
+  "notes": "Datasheet states 'ear pads, headband and gooseneck microphone are easy to replace' (boom detachable=true); mic holder rotates for left or right wear. Boom length not published for DT 290 (120 mm is published for the DT 297/797). Extendable: not mentioned, recorded null. The 'wideband' flag is false only in the sense that response stops at 12 kHz; it is not narrowband telephony.",
+  "sources": [
+    {
+      "url": "https://api.beyerdynamic.de/amfile/file/download/file/1614/",
+      "accessed": "2026-12-08",
+      "what": "DT 280/DT 290 datasheet E8 (04.23): mic specs, versions, gooseneck/replaceable parts"
+    },
+    {
+      "url": "https://api.beyerdynamic.de/amfile/file/download/file/588/",
+      "accessed": "2026-12-08",
+      "what": "beyerdynamic DT 200 series brochure: LTD variants, article numbers"
+    },
+    {
+      "url": "https://north-america.beyerdynamic.com/p/dt-290-mk-ii",
+      "accessed": "2026-12-08",
+      "what": "beyerdynamic NA page"
+    },
+    {
+      "url": "https://www.fullcompass.com/category/pro-audio-sound/headphones-earphones/headsets-broadcast-sportscaster/",
+      "accessed": "2026-12-08",
+      "what": "Full Compass price"
+    }
+  ],
+  "confidence": "confirmed (spec sheet)"
+}

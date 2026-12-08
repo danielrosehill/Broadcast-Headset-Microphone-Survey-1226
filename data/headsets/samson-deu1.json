@@ -1,0 +1,110 @@
+{
+  "model": "Samson DEU1 (DE5 headset mic + UP1 USB adapter)",
+  "manufacturer": "Samson",
+  "variants": [
+    "DEU1 bundle (SADEU1)",
+    "DE5 alone (3.5 mm, plug-in power)",
+    "Samson DE50x/DE10x/SE10x/SE60x are wireless-bodypack head-worn mics, not USB"
+  ],
+  "in_category": false,
+  "category_note": "Borderline. A real head-worn mic (double-ear frame, 5 mm back-electret capsule) marketed as a broadcast headset mic, with a published full mic spec, plus a USB-C adapter that gives plug-in USB. USB is NOT native to the mic: it is a separate analogue-to-digital dongle. No headphones, so it is a mic only; the UP1 has a 3.5 mm headphone out. Samson's own site lists it as unavailable; stock is thin.",
+  "mic": {
+    "element": "back electret condenser",
+    "polar_pattern": "omnidirectional",
+    "frequency_response_hz": [
+      20,
+      20000
+    ],
+    "sensitivity": "-42 dB re 1 V/Pa, -2 dB at 1 kHz (as published by retailers quoting Samson)",
+    "max_spl_db": 135,
+    "impedance_ohm": 2000,
+    "phantom_power": "bias voltage: UP1 supplies +3 VDC mic bias on the 3.5 mm tip",
+    "onboard_dsp": null,
+    "wideband": true
+  },
+  "connectivity": {
+    "termination": [
+      "3.5 mm mic plug into UP1 (3 m mic cable)",
+      "UP1: USB-C (USB 2.0) with USB-C to USB-A adapter",
+      "UP1: 3.5 mm headphone out"
+    ],
+    "native_usb": false,
+    "usb_adc": {
+      "bit_depth": 16,
+      "sample_rate_khz": "44.1 / 48"
+    },
+    "split_mic_headphone_cables": true,
+    "detachable_cable": null,
+    "dual_usb_and_xlr": false
+  },
+  "boom": {
+    "length_mm": null,
+    "extendable": null,
+    "detachable": null,
+    "side_swappable": null
+  },
+  "headphones": {
+    "type": "none",
+    "driver_mm": null
+  },
+  "price": [
+    {
+      "amount": 34.99,
+      "currency": "USD",
+      "seller": "B&H Photo (temporarily out of stock)",
+      "date": "2026-12-08"
+    },
+    {
+      "amount": 34.99,
+      "currency": "USD",
+      "seller": "Full Compass (ships 19-21 business days)",
+      "date": "2026-12-08"
+    },
+    {
+      "amount": 37.99,
+      "currency": "USD",
+      "seller": "Sam Ash",
+      "date": "2026-12-08"
+    },
+    {
+      "amount": 25.99,
+      "currency": "USD",
+      "seller": "Amazon.com (listing, 2 reviews)",
+      "date": "2026-12-08"
+    }
+  ],
+  "notes": "UP1 spec page: mic input frequency response 12 Hz-18 kHz +0/-1 dB, SNR >70 dB (retailer copy) / noise floor -89 dBFS, dynamic range 87 dB. So the chain is limited to 18 kHz by the dongle. Mic capsule spec (20 Hz-20 kHz, -42 dB, 135 dB SPL, 2 kOhm) comes from retailer copies that quote Samson; Samson's own DEU1 page excerpt listed only UP1 figures, so DE5 numbers are second-hand. UP1 DSP not stated. Boom details not published.",
+  "sources": [
+    {
+      "url": "https://samsontech.com/products/microphones/headworn-microphones/deu1/",
+      "accessed": "2026-12-08",
+      "what": "manufacturer page: UP1 specs (16-bit, 44.1/48 kHz, 12 Hz-18 kHz, USB-C), page says unavailable"
+    },
+    {
+      "url": "https://www.zosomusic.com/products/samson-deu1-broadcast-headset-microphone-bundle",
+      "accessed": "2026-12-08",
+      "what": "retailer copy of DE5 specs"
+    },
+    {
+      "url": "https://www.bhphotovideo.com/c/product/1731219-REG/samson_sadeu1_de5_double_ear_broadcast.html",
+      "accessed": "2026-12-08",
+      "what": "B&H US$34.99, out of stock"
+    },
+    {
+      "url": "https://www.fullcompass.com/prod/650695-samson-deu1-de5-double-ear-headset-mic-with-up1-usb-adapter",
+      "accessed": "2026-12-08",
+      "what": "Full Compass US$34.99"
+    },
+    {
+      "url": "https://www.samash.com/deu1-broadcast-headset-microphone-sadeu1xxx",
+      "accessed": "2026-12-08",
+      "what": "Sam Ash US$37.99"
+    },
+    {
+      "url": "https://www.amazon.com/Samson-Technologies-SADEU1-Condenser-Microphone/dp/B08TQRMHQP",
+      "accessed": "2026-12-08",
+      "what": "Amazon.com US$25.99"
+    }
+  ],
+  "confidence": "partial (UP1 from manufacturer; DE5 capsule spec from retailers quoting Samson)"
+}

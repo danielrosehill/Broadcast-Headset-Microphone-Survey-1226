@@ -1,0 +1,98 @@
+{
+  "model": "Sennheiser HMD 27",
+  "manufacturer": "Sennheiser",
+  "variants": [
+    "HMD 27 (506902, original article; EOL on sennheiser.com), sold without cable; 2024 relaunch sold by B&H/Thomann"
+  ],
+  "in_category": true,
+  "category_note": "Flagship dynamic-mic circumaural broadcast headset; full mic spec published.",
+  "mic": {
+    "element": "dynamic (BMD 434)",
+    "polar_pattern": "hyper-cardioid",
+    "frequency_response_hz": [
+      40,
+      18000
+    ],
+    "sensitivity": "0.5 mV/Pa at 1 kHz",
+    "max_spl_db": null,
+    "impedance_ohm": 300,
+    "phantom_power": "none (dynamic, balanced)",
+    "onboard_dsp": "none published (passive analogue mic; no on-board DSP in spec sheet)",
+    "wideband": true
+  },
+  "connectivity": {
+    "termination": [
+      "CABLE-II-X3K1-GOLD: XLR-3 male (mic) + 6.3 mm TRS (headphones)",
+      "CABLE-II-X4F (XLR-4F)",
+      "CABLE-II-X5 (XLR-5M)",
+      "CABLE-II-6 / CABLE-II-8 (open ends)"
+    ],
+    "native_usb": false,
+    "usb_adc": {
+      "bit_depth": null,
+      "sample_rate_khz": null
+    },
+    "split_mic_headphone_cables": true,
+    "detachable_cable": true,
+    "dual_usb_and_xlr": false
+  },
+  "boom": {
+    "length_mm": null,
+    "extendable": null,
+    "detachable": null,
+    "side_swappable": true
+  },
+  "headphones": {
+    "type": "closed circumaural, stereo",
+    "driver_mm": null,
+    "note": "64 ohm; ActiveGard switchable; ~240 g (250 g per quick guide)"
+  },
+  "price": [
+    {
+      "amount": 599,
+      "currency": "USD",
+      "seller": "BGS (bgs.cc), MSRP 699",
+      "date": "2026-12-08"
+    },
+    {
+      "amount": 549,
+      "currency": "EUR",
+      "seller": "Thomann via AudioFu aggregator; secondary",
+      "date": "2026-12-08"
+    }
+  ],
+  "notes": "IDENTIFICATION: Sennheiser article number 506902 is the HMD 27, not an HMD 26. The author's 'HMD 26' note is likely a mix-up with the 26 series on the same retailer pages. Spec sheet says 'modular concept of different cables and boom arms'; boom length not published. Two spec revisions disagree on headphone data (SP_1235: 8 Hz-18 kHz, quick guide 03/2024: 4-21 kHz) but agree on mic data. Article numbers: old 506899/506902/506978 are EOL on sennheiser.com; B&H sells HME 27 as 700323 and HMDC 27 as 700324 (2024 relaunch). Boom length and extendability are not published in any Sennheiser source found (no telescoping boom is mentioned); recorded null, not false.",
+  "sources": [
+    {
+      "url": "https://assets.sennheiser.com/download/assets/SP_1235_v1.0_HMx_27_Product_Specification_EN.pdf/aeab16d2e7ba11f088db768ee8e97aea",
+      "accessed": "2026-12-08",
+      "what": "Sennheiser HME/HMD/HMDC 27 product specification SP_1235 v1.0 (article numbers, mic specs)"
+    },
+    {
+      "url": "https://assets.sennheiser.com/download/assets/HME_D_DC+27_Quick+Guide_03_2024.pdf/aab8bd7ee7cc11f0804fbeb43c66122a?attachment=true",
+      "accessed": "2026-12-08",
+      "what": "Sennheiser 27 series quick guide 03/2024 (mic specs, cables; headphone figures differ from SP_1235)"
+    },
+    {
+      "url": "https://assets.sennheiser.com/download/assets/Broadcast_headsets_HMS_27_Overview_cable_compatibility_1.pdf/056187bee7b511f0804fbeb43c66122a",
+      "accessed": "2026-12-08",
+      "what": "Sennheiser 27 series cable compatibility (Sep 2021)"
+    },
+    {
+      "url": "https://www.bgs.cc/sennheiser-hmd-300-xq-2/",
+      "accessed": "2026-12-08",
+      "what": "BGS price"
+    },
+    {
+      "url": "https://audiofu.com/best/headphone-microphone-combinations/for-professional",
+      "accessed": "2026-12-08",
+      "what": "Thomann EUR price (secondary)"
+    },
+    {
+      "url": "https://www.exxactcorp.com/Sennheiser-506902-E3411027",
+      "accessed": "2026-12-08",
+      "what": "506902 identified as hyper-cardioid dynamic headset (retailer listing)"
+    }
+  ],
+  "confidence": "confirmed (spec sheet); prices from secondary sellers"
+}

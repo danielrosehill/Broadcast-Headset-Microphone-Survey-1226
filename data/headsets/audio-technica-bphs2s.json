@@ -1,0 +1,72 @@
+{
+  "model": "Audio-Technica BPHS2S / BPHS2Sa (mono single-ear, dynamic)",
+  "manufacturer": "Audio-Technica",
+  "variants": [
+    "BPHS2S (older)",
+    "BPHS2Sa (current)",
+    "BPHS2S-UT (unterminated BPCB3 cable)",
+    "BPHS2Sa-XF4"
+  ],
+  "in_category": true,
+  "category_note": "Broadcast headset (news/sports) with published mic spec.",
+  "mic": {
+    "element": "dynamic",
+    "polar_pattern": "hypercardioid",
+    "frequency_response_hz": [
+      50,
+      14000
+    ],
+    "sensitivity": "-57 dB (1.4 mV) (0 dB = 1 V/Pa, 1 kHz)",
+    "max_spl_db": null,
+    "impedance_ohm": 550,
+    "phantom_power": "none (dynamic; inferred)",
+    "onboard_dsp": null,
+    "wideband": true
+  },
+  "connectivity": {
+    "termination": [
+      "XLR3M (mic)",
+      "3.5 mm stereo plug (headphones) per A-T spec table; 6.3 mm per A-T BPHS2S text and B&H listing (A-T pages conflict)",
+      "headset end: 6-pin (TB6M jack on headset, TA6F on cable)"
+    ],
+    "native_usb": false,
+    "usb_adc": {
+      "bit_depth": null,
+      "sample_rate_khz": null
+    },
+    "split_mic_headphone_cables": true,
+    "detachable_cable": true,
+    "dual_usb_and_xlr": false
+  },
+  "boom": {
+    "length_mm": null,
+    "extendable": false,
+    "detachable": null,
+    "side_swappable": true
+  },
+  "headphones": {
+    "type": "closed on-ear, single ear (mono)",
+    "driver_mm": 45,
+    "frequency_response_hz": [
+      15,
+      28000
+    ]
+  },
+  "price": [
+    {
+      "amount": 339,
+      "currency": "USD",
+      "seller": "audio-technica.com US ('From')",
+      "date": "2026-12-08"
+    }
+  ],
+  "notes": "Single-ear (mono) headset, one 45 mm driver, 190 g. Brief calls the boom non-extending: A-T describes a rigid boom with a flexible gooseneck section that swivels; no extension described. 'BPHS2S-UT' = same headset with unterminated cable (en-us /bphs2s-ut returned 404; it is a selectable model on the BPHS2Sa page). Boom length not published.",
+  "sources": [
+    {
+      "url": "https://www.audio-technica.com/en-us/bphs2s",
+      "accessed": "2026-12-08",
+      "what": "manufacturer spec table"
+    }
+  ],
+  "confidence": "confirmed (spec sheet); boom length null"
+}

@@ -1,0 +1,82 @@
+{
+  "model": "Beyerdynamic MMX 300 PRO",
+  "manufacturer": "Beyerdynamic",
+  "variants": [
+    "MMX 300 PRO (730670, black)",
+    "MMX 300 PRO MANUFAKTUR (100081, customisable)"
+  ],
+  "in_category": false,
+  "category_note": "Judged OUT. It does meet the brief's 'publishes mic specs' sign (full element/pattern/response/sensitivity/SPL sheet), but it is marketed as a gaming headset, ends in 3.5 mm unbalanced with console adapter, and has no XLR/phantom option. Keep as a borderline reference for an unbalanced 3.5 mm condenser mic.",
+  "mic": {
+    "element": "condenser (back-electret)",
+    "polar_pattern": "cardioid",
+    "frequency_response_hz": [
+      20,
+      20000
+    ],
+    "sensitivity": "21.6 mV/Pa at 1 kHz",
+    "max_spl_db": 121,
+    "impedance_ohm": null,
+    "phantom_power": "AB powering (plug-in bias) 2-9 V, 0.6 mA; unbalanced; no phantom",
+    "onboard_dsp": "none published (passive analogue mic; no on-board DSP in spec sheet)",
+    "wideband": true
+  },
+  "connectivity": {
+    "termination": [
+      "Detachable 2.5 m cable with 2x 3.5 mm TRS (headphone + mic)",
+      "15 cm adapter to single 3.5 mm TRRS for consoles/phones"
+    ],
+    "native_usb": false,
+    "usb_adc": {
+      "bit_depth": null,
+      "sample_rate_khz": null
+    },
+    "split_mic_headphone_cables": true,
+    "detachable_cable": true,
+    "dual_usb_and_xlr": false
+  },
+  "boom": {
+    "length_mm": 190,
+    "extendable": null,
+    "detachable": null,
+    "side_swappable": null
+  },
+  "headphones": {
+    "type": "closed circumaural, STELLAR.45 driver",
+    "driver_mm": 45,
+    "note": "48 ohm; 5-40,000 Hz; 314 g"
+  },
+  "price": [
+    {
+      "amount": 329.99,
+      "currency": "USD",
+      "seller": "beyerdynamic North America (list 379.99)",
+      "date": "2026-12-08"
+    },
+    {
+      "amount": 299,
+      "currency": "EUR",
+      "seller": "beyerdynamic launch RRP, 2024-07-02 (not current)",
+      "date": "2026-12-08"
+    }
+  ],
+  "notes": "Boom approx. 190 mm; capsule 13 mm; a gooseneck pop screen ships in the box. Whether the boom detaches or extends is not stated in the datasheet (replacement parts listed are earpads, headband, cable). Side swap not stated. driver_mm 45 is from the STELLAR.45 name only.",
+  "sources": [
+    {
+      "url": "https://api.beyerdynamic.de/amfile/file/download/file/1759/",
+      "accessed": "2026-12-08",
+      "what": "MMX 300 PRO datasheet E2 (06.24)"
+    },
+    {
+      "url": "https://north-america.beyerdynamic.com/p/mmx-300-pro",
+      "accessed": "2026-12-08",
+      "what": "beyerdynamic NA page, price"
+    },
+    {
+      "url": "https://beyerdynamic.prezly.com/gaming-headset-with-studio-sound-beyerdynamic-releases-the-new-mmx-300-pro",
+      "accessed": "2026-12-08",
+      "what": "launch press release 2024-07-02"
+    }
+  ],
+  "confidence": "confirmed (spec sheet)"
+}

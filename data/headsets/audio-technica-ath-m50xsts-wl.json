@@ -1,0 +1,68 @@
+{
+  "model": "Audio-Technica ATH-M50xSTS-WL StreamSet (wireless)",
+  "manufacturer": "Audio-Technica",
+  "variants": [
+    "2.4 GHz USB-A transceiver; wired USB-C also"
+  ],
+  "in_category": true,
+  "category_note": "Wireless/USB streaming headset, same mic family; included as another current native-USB-style model.",
+  "mic": {
+    "element": "back electret condenser",
+    "polar_pattern": "cardioid (spec table: 'Unidirectional')",
+    "frequency_response_hz": [
+      50,
+      20000
+    ],
+    "sensitivity": null,
+    "max_spl_db": null,
+    "impedance_ohm": null,
+    "phantom_power": "none (battery / USB power)",
+    "onboard_dsp": null,
+    "wideband": true
+  },
+  "connectivity": {
+    "termination": [
+      "USB-A transceiver (2.4 GHz wireless)",
+      "USB-C to USB-A cable (wired use)"
+    ],
+    "native_usb": true,
+    "usb_adc": {
+      "bit_depth": "24 bit input (output 16 bit)",
+      "sample_rate_khz": "48"
+    },
+    "split_mic_headphone_cables": false,
+    "detachable_cable": false,
+    "dual_usb_and_xlr": false
+  },
+  "boom": {
+    "length_mm": null,
+    "extendable": false,
+    "detachable": null,
+    "side_swappable": null
+  },
+  "headphones": {
+    "type": "closed stereo",
+    "driver_mm": 45,
+    "frequency_response_hz": [
+      20,
+      22000
+    ]
+  },
+  "price": [
+    {
+      "amount": 299,
+      "currency": "USD",
+      "seller": "audio-technica.com US",
+      "date": "2026-12-08"
+    }
+  ],
+  "notes": "Boom length is not published on audio-technica.com or the B&H listing. Flexible boom arm that flips up to mute; no extension mechanism is described (not stated either way beyond that). Not a candidate for clean recording where a wired link is wanted; wireless audio path is lossy-unknown. Mic sensitivity not published on page.",
+  "sources": [
+    {
+      "url": "https://www.audio-technica.com/en-us/ath-m50xsts-wl",
+      "accessed": "2026-12-08",
+      "what": "manufacturer spec table"
+    }
+  ],
+  "confidence": "confirmed (spec sheet); sensitivity, boom length null"
+}

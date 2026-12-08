@@ -1,0 +1,101 @@
+{
+  "model": "Sennheiser HMD 26-II",
+  "manufacturer": "Sennheiser",
+  "variants": [
+    "HMD 26-II-100 (505771, 100 ohm/system, no cable)",
+    "HMD 26-II-100-8 (505772, open-ended cable)",
+    "HMD 26-II-600 (505773, 600 ohm)",
+    "HMD 26-II-600-8 (505774, open-ended cable)",
+    "HMD 26-II-600S (505775, single-sided mono)",
+    "HMD 26-II-600-X3K1 (505776, XLR-3 + 1/4in cable)",
+    "All 505xxx articles are marked EOL on sennheiser.com; B&H sells an 'HMD 26' (700318, dual-ear and single-ear) that appears to be the current relabel, unconfirmed"
+  ],
+  "in_category": true,
+  "category_note": "Classic sports-commentator headset; full mic spec published (type, pattern, response, sensitivity, impedance). Supra-aural (on-ear), not circumaural.",
+  "mic": {
+    "element": "dynamic (noise-compensating, BMD 424)",
+    "polar_pattern": "hypercardioid",
+    "frequency_response_hz": [
+      40,
+      16000
+    ],
+    "sensitivity": "0.4 mV/Pa at 1 kHz",
+    "max_spl_db": null,
+    "impedance_ohm": 300,
+    "phantom_power": "none (dynamic)",
+    "onboard_dsp": "none published (passive analogue mic; no on-board DSP in spec sheet)",
+    "wideband": true
+  },
+  "connectivity": {
+    "termination": [
+      "Headset has no fixed cable; detachable cable sold separately (unless noted)",
+      "CABLE-II-X3K1: XLR-3 male (mic) + 6.3 mm TRS jack (headphones)",
+      "CABLE-II-X4F: XLR-4 female",
+      "CABLE-II-X5: XLR-5 male",
+      "CABLE-II-6 / CABLE-II-8: open ends",
+      "Also compatible: CABLE-H-X3K1 / X4F / X5 / 6"
+    ],
+    "native_usb": false,
+    "usb_adc": {
+      "bit_depth": null,
+      "sample_rate_khz": null
+    },
+    "split_mic_headphone_cables": true,
+    "detachable_cable": true,
+    "dual_usb_and_xlr": false
+  },
+  "boom": {
+    "length_mm": null,
+    "extendable": null,
+    "detachable": null,
+    "side_swappable": true
+  },
+  "headphones": {
+    "type": "closed on-ear (supra-aural), stereo or single-sided (600S)",
+    "driver_mm": null,
+    "note": "20-18,000 Hz; 100 or 600 ohm; ActiveGard switchable limiter (105 dB); ~200 g without cable"
+  },
+  "price": [
+    {
+      "amount": 549,
+      "currency": "USD",
+      "seller": "B&H Photo (listed as 'HMD 26' 700318, dual-ear, no cable, in stock)",
+      "date": "2026-12-08"
+    },
+    {
+      "amount": 479,
+      "currency": "EUR",
+      "seller": "Thomann via AudioFu aggregator (HMD 26-II-100-8); secondary, aggregator page updated 2026-11-27",
+      "date": "2026-12-08"
+    }
+  ],
+  "notes": "Wording differs by source: the 26-II manual says hyper-cardioid; a Sennheiser product page for the 600S shows 'supercardioid'. Manual used. Sennheiser describes 'the short flexible part of the boom'; no length published. Mic can be worn left or right. The part number '506-902' the author heard is NOT this model: it is the HMD 27 (see sennheiser-hmd-27.json). Boom length and extendability are not published in any Sennheiser source found (no telescoping boom is mentioned); recorded null, not false.",
+  "sources": [
+    {
+      "url": "https://www.fullcompass.com/common/files/47087-HMD26IIHMDC26IIHME26IIHD26PROInstructionManual.pdf",
+      "accessed": "2026-12-08",
+      "what": "Sennheiser HMD/HMDC/HME 26-II instruction manual (hosted by Full Compass): variants, article numbers, mic and headphone specs, cable pinouts"
+    },
+    {
+      "url": "https://assets.sennheiser.com/download/assets/Broadcast_Headsets_26_II_Series_Cable_Compatibility.pdf/0633e722e7b511f0b959ce3d75c40f07?attachment=true",
+      "accessed": "2026-12-08",
+      "what": "Sennheiser 26-II cable compatibility overview (Mar 2019)"
+    },
+    {
+      "url": "https://www.sennheiser.com/en-us/catalog/products/headphones/hmd-26-s-a4e1cd2a/hmd-26-ii-600s-eol-505775",
+      "accessed": "2026-12-08",
+      "what": "Sennheiser page (EOL status, boom description)"
+    },
+    {
+      "url": "https://www.bhphotovideo.com/c/product/1821471-REG/sennheiser_700318_hmd_26_headset.html",
+      "accessed": "2026-12-08",
+      "what": "B&H price and availability"
+    },
+    {
+      "url": "https://audiofu.com/best/headphone-microphone-combinations/for-professional",
+      "accessed": "2026-12-08",
+      "what": "Thomann EUR price via aggregator (secondary)"
+    }
+  ],
+  "confidence": "confirmed (spec sheet)"
+}

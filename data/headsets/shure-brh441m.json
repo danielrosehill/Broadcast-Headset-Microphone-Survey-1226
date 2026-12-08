@@ -1,0 +1,84 @@
+{
+  "model": "Shure BRH441M",
+  "manufacturer": "Shure",
+  "variants": [
+    "BRH441M-LC (single-sided, no cable)"
+  ],
+  "in_category": true,
+  "category_note": "Shure markets as broadcast headset and publishes mic spec. Mic is dynamic with a communication-tuned (not full-range) response.",
+  "mic": {
+    "element": "dynamic (moving coil)",
+    "polar_pattern": "cardioid",
+    "frequency_response_hz": [
+      50,
+      15000
+    ],
+    "sensitivity": "-67.0 dBV/Pa (0.45 mV/Pa minimum) at 1 kHz, open circuit",
+    "max_spl_db": null,
+    "impedance_ohm": 200,
+    "phantom_power": "none (passive dynamic)",
+    "onboard_dsp": "none (analogue; flip-up boom mute)",
+    "wideband": true
+  },
+  "connectivity": {
+    "termination": [
+      "Shure 6-pin connector on headset (detachable cable, sold separately)",
+      "Optional cables: 3-pin XLR male mic + 1/4in stereo plug (BCASCA-NXLR3QI, 25 ft BCASCA-NXLR3QI-25); 4-pin XLR male or female; 5-pin XLR male"
+    ],
+    "native_usb": false,
+    "usb_adc": {
+      "bit_depth": null,
+      "sample_rate_khz": null
+    },
+    "split_mic_headphone_cables": null,
+    "detachable_cable": true,
+    "dual_usb_and_xlr": false
+  },
+  "boom": {
+    "length_mm": null,
+    "extendable": null,
+    "detachable": null,
+    "side_swappable": true,
+    "notes": "Flexible boom pivots 270 degrees for left or right wear; flip-up mute when raised vertically. Boom length not published. Extension not stated (null). Windscreen replaceable (BCAWS1)."
+  },
+  "headphones": {
+    "type": "closed-back circumaural, single-sided (one ear open)",
+    "driver_mm": 40,
+    "impedance_ohm": 300,
+    "sensitivity": "101 dB/mW at 1 kHz",
+    "frequency_range_hz": [
+      15,
+      27000
+    ],
+    "max_input_mw": 1000,
+    "weight_g_without_cable": 240
+  },
+  "price": [
+    {
+      "amount": 241,
+      "currency": "USD",
+      "seller": "Dale Pro Audio (BRH441M-LC, less cable)",
+      "date": "2026-12-08",
+      "stock": "in stock"
+    }
+  ],
+  "notes": "Sold as BRH441M-LC (less cable); a cable must be bought separately (BCASCA-NXLR3QI is the 3-pin XLR + 1/4in option; Markertek lists the 4-pin female at $58.95, 25 ft XLR/6.3mm at $89 on Shure). Markertek page says the headset is no longer available there; search snippets showed $219 at Markertek/Full Compass, not verified live. Spec sheet is dated 2017. Mic is the same as BRH440M. Shure also sells BRH31M (single-sided supra-aural, cardioid dynamic, bare-whip or XLR variants) and BRH50M; BRH31M not written up.",
+  "sources": [
+    {
+      "url": "https://www.markertek.com/Attachments/Specifications/Shure/BRH441M-LC-Specifications.pdf",
+      "accessed": "2026-12-08",
+      "what": "Shure BRH440M & BRH441M product specification sheet (c) 2017, hosted on markertek.com; mic and headphone specs"
+    },
+    {
+      "url": "https://www.shure.com/en-GB/products/microphones/brh441m-lc",
+      "accessed": "2026-12-08",
+      "what": "Shure product page: dynamic cardioid, 6-pin connector, boom pivots 270 deg, price 'Contact Sales'"
+    },
+    {
+      "url": "https://daleproaudio.com/products/shure-brh441m-lc-single-sided-broadcast-headset-requires-cable",
+      "accessed": "2026-12-08",
+      "what": "price/stock via page schema"
+    }
+  ],
+  "confidence": "confirmed (spec sheet)"
+}

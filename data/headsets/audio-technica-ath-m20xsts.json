@@ -1,0 +1,89 @@
+{
+  "model": "Audio-Technica ATH-M20xSTS StreamSet",
+  "manufacturer": "Audio-Technica",
+  "variants": [
+    "Single SKU in US. 3.5 mm 4-pole cable plus USB-A and USB-C adapters in the box. 'ATH-M20xSTS-USB' is not an A-T product name found on audio-technica.com (en-us /ath-m20xsts-usb returned 404) or at B&H; the USB mode is the adapter."
+  ],
+  "in_category": true,
+  "category_note": "Budget entry; mic spec table identical to ATH-M50xSTS (but wideband 50-20,000 Hz at 3 cm). Not a traditional broadcast headset; qualifies because it publishes element, pattern and response.",
+  "mic": {
+    "element": "back electret condenser",
+    "polar_pattern": "cardioid (marketing text: cardioid condenser; spec table: 'Unidirectional')",
+    "frequency_response_hz": [
+      50,
+      20000
+    ],
+    "sensitivity": "-44.5 dB (0 dB=1 V/Pa, at 1 kHz); mic response measured at 3 cm",
+    "max_spl_db": null,
+    "impedance_ohm": null,
+    "phantom_power": null,
+    "onboard_dsp": null,
+    "wideband": true
+  },
+  "connectivity": {
+    "termination": [
+      "3.5 mm gold-plated 4-pole mini-plug (TRRS), 2.0 m detachable cable",
+      "USB-A adapter (3.5 mm to USB-A)",
+      "USB-C adapter (3.5 mm to USB-C)"
+    ],
+    "native_usb": false,
+    "usb_adc": {
+      "bit_depth": "16/24 bit input (output 16/24/32 bit)",
+      "sample_rate_khz": "48, 96 input (output 48/96/192/384)",
+      "note": "Published as 'when using a conversion adapter'; whether the ADC is in the adapter is inferred."
+    },
+    "split_mic_headphone_cables": false,
+    "detachable_cable": true,
+    "dual_usb_and_xlr": false,
+    "usb_note": "Not native: the cable ends in 3.5 mm TRRS. USB comes from the bundled 3.5 mm to USB-A/USB-C conversion adapters (A-T: input 16/24-bit at 48/96 kHz when using a conversion adapter). Verified on audio-technica.com 2026-12-08."
+  },
+  "boom": {
+    "length_mm": null,
+    "extendable": false,
+    "detachable": null,
+    "side_swappable": null
+  },
+  "headphones": {
+    "type": "closed stereo",
+    "driver_mm": 40,
+    "frequency_response_hz": [
+      15,
+      20000
+    ]
+  },
+  "price": [
+    {
+      "amount": 99,
+      "currency": "USD",
+      "seller": "audio-technica.com US",
+      "date": "2026-12-08"
+    },
+    {
+      "amount": 99,
+      "currency": "USD",
+      "seller": "B&H Photo (item 1992076-REG)",
+      "date": "2026-12-08",
+      "note": "Temporarily out of stock on the access date"
+    },
+    {
+      "amount": 99,
+      "currency": "USD",
+      "seller": "Amazon.com (dp/B0HCN5MSQH, via search snippet)",
+      "date": "2026-12-08"
+    }
+  ],
+  "notes": "Boom length is not published on audio-technica.com or the B&H listing. Flexible boom arm that flips up to mute; no extension mechanism is described (not stated either way beyond that). Phantom/plug-in power requirement not published (analog TRRS). On-board DSP not mentioned on the spec page. Headset weight about 236 g (spec table) / 230 g (marketing). USB supported OS: Windows 11, macOS Sequoia/Tahoe.",
+  "sources": [
+    {
+      "url": "https://www.audio-technica.com/en-us/ath-m20xsts",
+      "accessed": "2026-12-08",
+      "what": "manufacturer product page + spec table"
+    },
+    {
+      "url": "https://www.bhphotovideo.com/c/product/1992076-REG/audio_technica_ath_m20xsts_streaming_headset.html",
+      "accessed": "2026-12-08",
+      "what": "B&H listing, price"
+    }
+  ],
+  "confidence": "confirmed (spec sheet) for mic numbers and ADC; boom length, DSP, phantom null"
+}

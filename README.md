@@ -15,3 +15,13 @@ A point-in-time survey of **broadcast headsets**: head-worn headphone + boom-mic
 ## Criteria in brief
 
 Mic element and polar pattern; frequency response (wideband vs narrowband); on-board DSP; termination (XLR, mini-XLR, 3.5 mm, native USB) and USB ADC resolution; phantom power; split vs single cable; detachable or extendable boom; mono vs stereo; dual USB + XLR. A rule of thumb for spotting the category: a broadcast headset publishes its mic specs, while business/call-centre headsets usually don't.
+
+## Findings so far (2026-12-08)
+
+The full table is `docs/comparison.md`. Per-brand notes are in `docs/findings-*.md`.
+
+- **The ATH-M20xSTS and ATH-M50xSTS have the same published mic specs.** Both: back-electret condenser, "unidirectional" (marketed as cardioid), −44.5 dB, 50–20,000 Hz at 3 cm. Checked on audio-technica.com. A-T doesn't say they share a capsule, so that part is inferred. The M20xSTS doesn't connect over USB natively: its 3.5 mm adapters do the conversion, at 16/24-bit and 48/96 kHz. The M50xSTS-USB has a built-in converter at up to 24-bit/96 kHz.
+- **Native USB is almost nonexistent.** Outside the A-T StreamSets, no broadcast headset with a published mic spec and native USB was found. The pro broadcast lines (Sennheiser HMD/HME, Beyerdynamic DT 2x7/797, AKG HSC/HSD, Shure BRH, A-T BPHS) all use XLR or a detachable multi-pin cable.
+- **No head-worn unit has both USB and XLR.** A-T sells separate analogue and USB StreamSets.
+- **No broadcast headset has an extendable boom.** Telescoping booms exist only on bodypack head-worn mics (DPA 4488/6066) and gaming headsets. Few makers publish boom length (Beyerdynamic DT 297/797: 120 mm gooseneck).
+- **Corrected names:** "BPHS1-CCA" is the A-T BPHS2C/BPHS2Ca. Sennheiser "506-902" is the HMD 27. Yamaha "HBH250M" is the HPH-250M. There's no "ATH-M20xSTS-USB".

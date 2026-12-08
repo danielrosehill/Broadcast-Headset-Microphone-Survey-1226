@@ -1,0 +1,69 @@
+{
+  "model": "Audio-Technica BPHS1",
+  "manufacturer": "Audio-Technica",
+  "variants": [
+    "BPHS1 (3-pin XLRM mic + 1/4 in headphone cable BPCB1)",
+    "BPHS1-XF4 (4-pin XLRF, intercom, BPCB4)"
+  ],
+  "in_category": true,
+  "category_note": "Classic broadcast headset, dynamic mic on gooseneck.",
+  "mic": {
+    "element": "dynamic",
+    "polar_pattern": "cardioid",
+    "frequency_response_hz": [
+      40,
+      20000
+    ],
+    "sensitivity": "-57 dB (1.4 mV) re 1 V at 1 Pa",
+    "max_spl_db": null,
+    "impedance_ohm": 560,
+    "phantom_power": "none (dynamic)",
+    "onboard_dsp": null,
+    "wideband": true
+  },
+  "connectivity": {
+    "termination": [
+      "XLR3M (mic)",
+      "6.3 mm (1/4 in) 3-conductor TRS (headphones)"
+    ],
+    "native_usb": false,
+    "usb_adc": {
+      "bit_depth": null,
+      "sample_rate_khz": null
+    },
+    "split_mic_headphone_cables": true,
+    "detachable_cable": true,
+    "dual_usb_and_xlr": false
+  },
+  "boom": {
+    "length_mm": null,
+    "extendable": false,
+    "detachable": null,
+    "side_swappable": true
+  },
+  "headphones": {
+    "type": "closed stereo, circumaural",
+    "driver_mm": 40,
+    "frequency_response_hz": [
+      20,
+      20000
+    ]
+  },
+  "price": [
+    {
+      "amount": 239,
+      "currency": "USD",
+      "seller": "audio-technica.com US ('From')",
+      "date": "2026-12-08"
+    }
+  ],
+  "notes": "Cable is 3.3 m with 8-pin connector at headset end. Gooseneck boom; no extension described. Phantom: dynamic element, none stated (inferred none). The brief's Amazon ~$240 / Adorama ~$379 prices were not re-verified.",
+  "sources": [
+    {
+      "url": "https://www.audio-technica.com/en-us/bphs1",
+      "accessed": "2026-12-08",
+      "what": "manufacturer spec table"
+    }
+  ],
+  "confidence": "confirmed (spec sheet); boom length null"
+}

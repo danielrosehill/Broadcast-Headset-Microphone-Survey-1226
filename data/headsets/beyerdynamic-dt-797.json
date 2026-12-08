@@ -1,0 +1,80 @@
+{
+  "model": "Beyerdynamic DT 797 PV",
+  "manufacturer": "Beyerdynamic",
+  "variants": [
+    "DT 797 PV 250 ohm (497894), with 1.5 m cable (XLR-3 male + 1/4in) per brochure; B&H lists no cable detail",
+    "DT 797 PV LTD with limiter and cable (497916)"
+  ],
+  "in_category": true,
+  "category_note": "DT 770 PRO-based closed headset with DT 297 condenser mic; mic spec fully published. Best isolation in the survey.",
+  "mic": {
+    "element": "condenser (back-electret)",
+    "polar_pattern": "cardioid",
+    "frequency_response_hz": [
+      40,
+      20000
+    ],
+    "sensitivity": "5 mV/Pa open circuit at 1 kHz (5.5 mV at 5 cm)",
+    "max_spl_db": 136,
+    "impedance_ohm": 300,
+    "phantom_power": "12-48 V phantom, XLR 3-pin male",
+    "onboard_dsp": "none published (passive analogue mic; no on-board DSP in spec sheet)",
+    "wideband": true
+  },
+  "connectivity": {
+    "termination": [
+      "Single-sided detachable cable: 3-pin XLR male + 6.35 mm stereo jack, 1.5 m (497894 delivery)"
+    ],
+    "native_usb": false,
+    "usb_adc": {
+      "bit_depth": null,
+      "sample_rate_khz": null
+    },
+    "split_mic_headphone_cables": true,
+    "detachable_cable": true,
+    "dual_usb_and_xlr": false
+  },
+  "boom": {
+    "length_mm": 120,
+    "extendable": null,
+    "detachable": null,
+    "side_swappable": true
+  },
+  "headphones": {
+    "type": "closed circumaural, 250 ohm, 5-30,000 Hz",
+    "driver_mm": null,
+    "note": "395 g without cable"
+  },
+  "price": [
+    {
+      "amount": 569.99,
+      "currency": "USD",
+      "seller": "B&H Photo (497894, in stock)",
+      "date": "2026-12-08"
+    }
+  ],
+  "notes": "Gooseneck 120 mm; capsule 19 mm; S/N 64 dB; larger capsule with improved bass vs DT 297. Pivoting gooseneck usable left or right, parkable upward. Cable detachability is stated for the 'DT 797' brochure (single-sided) but the web page lists no cable data. Extendable not stated.",
+  "sources": [
+    {
+      "url": "https://api.beyerdynamic.de/amfile/file/download/file/364/",
+      "accessed": "2026-12-08",
+      "what": "DT 797 datasheet E7 (04.23)"
+    },
+    {
+      "url": "https://api.beyerdynamic.de/amfile/file/download/file/588/",
+      "accessed": "2026-12-08",
+      "what": "DT 200 series brochure"
+    },
+    {
+      "url": "https://global.beyerdynamic.com/p/dt-797",
+      "accessed": "2026-12-08",
+      "what": "beyerdynamic product page"
+    },
+    {
+      "url": "https://www.bhphotovideo.com/c/product/1863898-REG/beyerdynamic_497894_headset_with_cardiod_condenser.html",
+      "accessed": "2026-12-08",
+      "what": "B&H price"
+    }
+  ],
+  "confidence": "confirmed (spec sheet)"
+}

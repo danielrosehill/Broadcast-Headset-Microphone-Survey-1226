@@ -1,0 +1,118 @@
+{
+  "model": "Sennheiser HMD 300 (HMD 300, HMD 300 S, HMD 300 X3K1)",
+  "manufacturer": "Sennheiser",
+  "variants": [
+    "HMD 300 (700315), dual-sided, no cable",
+    "HMD 300 S (700316), single-sided",
+    "HMD 300 X3K1 (700317), dual-sided with XLR-3M + 1/4in cable",
+    "Canford also sells pre-cabled XLR4F variants"
+  ],
+  "in_category": true,
+  "category_note": "Current entry-level Sennheiser broadcast line; full mic spec published. No HME 300 or HMDC 300 exists in any Sennheiser source found.",
+  "mic": {
+    "element": "dynamic (BMD 434-300)",
+    "polar_pattern": "hyper-cardioid (spec sheet); marketed as super-cardioid",
+    "frequency_response_hz": [
+      40,
+      18000
+    ],
+    "sensitivity": "0.5 mV/Pa at 1 kHz",
+    "max_spl_db": null,
+    "impedance_ohm": 300,
+    "phantom_power": "none (dynamic, balanced)",
+    "onboard_dsp": "none published (passive analogue mic; no on-board DSP in spec sheet)",
+    "wideband": true
+  },
+  "connectivity": {
+    "termination": [
+      "CABLE-X3K1 (700427): XLR-3 male + 6.3 mm TRS (included only on X3K1)",
+      "CABLE-X4F (505784)",
+      "CABLE-X5 (505785)",
+      "CABLE-6 (508545) / CABLE-8 (505797) open ends"
+    ],
+    "native_usb": false,
+    "usb_adc": {
+      "bit_depth": null,
+      "sample_rate_khz": null
+    },
+    "split_mic_headphone_cables": true,
+    "detachable_cable": true,
+    "dual_usb_and_xlr": false
+  },
+  "boom": {
+    "length_mm": null,
+    "extendable": null,
+    "detachable": null,
+    "side_swappable": true
+  },
+  "headphones": {
+    "type": "closed circumaural, dual-sided (single on S)",
+    "driver_mm": null,
+    "note": "64 ohm; 60-25,000 Hz; ActiveGard switchable (110 dB); 320 g (240 g for S)"
+  },
+  "price": [
+    {
+      "amount": 349,
+      "currency": "USD",
+      "seller": "B&H Photo (HMD 300 700315, in stock)",
+      "date": "2026-12-08"
+    },
+    {
+      "amount": 399,
+      "currency": "USD",
+      "seller": "BGS (HMD 300 X3K1), MSRP 479",
+      "date": "2026-12-08"
+    },
+    {
+      "amount": 349,
+      "currency": "EUR",
+      "seller": "Thomann via AudioFu (HMD 300 X3K1); secondary",
+      "date": "2026-12-08"
+    },
+    {
+      "amount": 190.8,
+      "currency": "GBP",
+      "seller": "Canford (HMD 300 S, ex VAT)",
+      "date": "2026-12-08"
+    }
+  ],
+  "notes": "Spec sheet says hyper-cardioid; Sennheiser web copy says super-cardioid; spec sheet used. Switchable left/right boom side. Boom length not published. Boom length and extendability are not published in any Sennheiser source found (no telescoping boom is mentioned); recorded null, not false.",
+  "sources": [
+    {
+      "url": "https://www.canford.co.uk/ProductResources/resources/S/Sennheiser/Headphones%20&%20Headsets/Headsets/2024%20HMD_E%20range/HMD_300_Family_Product_Specification_EN.pdf",
+      "accessed": "2026-12-08",
+      "what": "HMD 300 family product specification (hosted by Canford)"
+    },
+    {
+      "url": "https://www.sennheiser.com/en-us/catalog/products/headphones/hmd-300/hmd-300-700315",
+      "accessed": "2026-12-08",
+      "what": "Sennheiser product page"
+    },
+    {
+      "url": "https://assets.sennheiser.com/download/assets/HMD_300_300+S_300+X3K1_Quick_Guide_02_2026.pdf/b0bac6cce7cc11f097eaea55b5d2fb86?attachment=true",
+      "accessed": "2026-12-08",
+      "what": "Quick guide 02/2026"
+    },
+    {
+      "url": "https://www.bhphotovideo.com/c/product/1821468-REG/sennheiser_700315_hmd_300_headset.html",
+      "accessed": "2026-12-08",
+      "what": "B&H price"
+    },
+    {
+      "url": "https://bgs.cc/sennheiser-hmd-300-xq-2/",
+      "accessed": "2026-12-08",
+      "what": "BGS price"
+    },
+    {
+      "url": "https://www.canford.co.uk/Products/56-4172_SENNHEISER-HMD-300-S-HEADSET-Single-ear-64-ohms-dynamic-mic-without-cable",
+      "accessed": "2026-12-08",
+      "what": "Canford price"
+    },
+    {
+      "url": "https://audiofu.com/best/headphone-microphone-combinations/for-professional",
+      "accessed": "2026-12-08",
+      "what": "Thomann EUR (secondary)"
+    }
+  ],
+  "confidence": "confirmed (spec sheet)"
+}

@@ -1,0 +1,57 @@
+{
+  "model": "Sennheiser HMDC 26-II",
+  "manufacturer": "Sennheiser",
+  "variants": [
+    "HMDC 26-II-600 (505777), EOL; NoiseGard active noise compensation; must use Cable-B-7 with battery control unit (2x AA, ~60 h)"
+  ],
+  "in_category": true,
+  "category_note": "Broadcast headset with published mic specs; same BMD 424 dynamic mic as HMD 26-II, plus ANC headphones.",
+  "mic": {
+    "element": "dynamic (noise-compensating, BMD 424)",
+    "polar_pattern": "hyper-cardioid",
+    "frequency_response_hz": [
+      40,
+      16000
+    ],
+    "sensitivity": "0.4 mV/Pa at 1 kHz",
+    "max_spl_db": null,
+    "impedance_ohm": 300,
+    "phantom_power": "none for mic (ANC battery unit powers headphones)",
+    "onboard_dsp": "none published (passive analogue mic; no on-board DSP in spec sheet)",
+    "wideband": true
+  },
+  "connectivity": {
+    "termination": [
+      "Cable-B-7 (steel-wire) to battery-powered control unit (502470)"
+    ],
+    "native_usb": false,
+    "usb_adc": {
+      "bit_depth": null,
+      "sample_rate_khz": null
+    },
+    "split_mic_headphone_cables": true,
+    "detachable_cable": true,
+    "dual_usb_and_xlr": false
+  },
+  "boom": {
+    "length_mm": null,
+    "extendable": null,
+    "detachable": null,
+    "side_swappable": true
+  },
+  "headphones": {
+    "type": "closed on-ear with active noise compensation",
+    "driver_mm": null,
+    "note": "20-18,000 Hz; 600 ohm mono/1200 ohm stereo; 210 g"
+  },
+  "price": [],
+  "notes": "EOL; no current price found. Superseded by HMDC 27.",
+  "sources": [
+    {
+      "url": "https://www.fullcompass.com/common/files/47087-HMD26IIHMDC26IIHME26IIHD26PROInstructionManual.pdf",
+      "accessed": "2026-12-08",
+      "what": "Sennheiser HMD/HMDC/HME 26-II instruction manual (hosted by Full Compass): variants, article numbers, mic and headphone specs, cable pinouts"
+    }
+  ],
+  "confidence": "confirmed (spec sheet); price not found"
+}

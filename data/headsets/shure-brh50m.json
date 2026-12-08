@@ -1,0 +1,54 @@
+{
+  "model": "Shure BRH50M",
+  "manufacturer": "Shure",
+  "variants": [
+    "BRH50M (dual-sided, supra-aural)"
+  ],
+  "in_category": true,
+  "category_note": "Shure markets as broadcast headset; lightweight on-camera design. Numeric mic specs not found (spec sheet not located).",
+  "mic": {
+    "element": "dynamic",
+    "polar_pattern": "supercardioid",
+    "frequency_response_hz": null,
+    "sensitivity": null,
+    "max_spl_db": null,
+    "impedance_ohm": null,
+    "phantom_power": "none (passive dynamic, inferred from dynamic element - not stated)",
+    "onboard_dsp": null,
+    "wideband": null
+  },
+  "connectivity": {
+    "termination": [
+      "Single-side detachable Kevlar-reinforced cable with 3-pin XLR / 1/4in connectors (per Shure page)"
+    ],
+    "native_usb": false,
+    "usb_adc": {
+      "bit_depth": null,
+      "sample_rate_khz": null
+    },
+    "split_mic_headphone_cables": true,
+    "detachable_cable": true,
+    "dual_usb_and_xlr": false
+  },
+  "boom": {
+    "length_mm": null,
+    "extendable": null,
+    "detachable": null,
+    "side_swappable": true,
+    "notes": "Boom pivots 270 degrees (per Shure); length unpublished; extension not stated."
+  },
+  "headphones": {
+    "type": "closed-back supra-aural, dual-sided",
+    "driver_mm": null
+  },
+  "price": [],
+  "notes": "Shure page gives only qualitative mic description ('supercardioid', 'frequency response optimized for on-air broadcast'). Compatible with BRH440M/441M cables. Price not found.",
+  "sources": [
+    {
+      "url": "https://www.shure.com/en-US/products/microphones/brh50m-lc",
+      "accessed": "2026-12-08",
+      "what": "Shure product page: dynamic supercardioid, 270-degree boom, detachable XLR/1/4in cable"
+    }
+  ],
+  "confidence": "partial"
+}

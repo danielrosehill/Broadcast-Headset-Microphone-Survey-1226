@@ -49,19 +49,19 @@ Manufacturers that matter in this category so far: **Audio-Technica, Sennheiser,
 
 | Model | Seen at | Notes from the browse |
 |---|---|---|
-| Audio-Technica ATH-M20xSTS(-USB) | Amazon.com ~US$100 | Author's current headset. 3.5 mm, with USB-A and USB-C adapters in the box |
+| Audio-Technica ATH-M20xSTS (no -USB model: 3.5 mm + USB adapters) | Amazon.com ~US$100 | Author's current headset. 3.5 mm, with USB-A and USB-C adapters in the box |
 | Audio-Technica ATH-M50xSTS(-USB) | ~US$250 | Premium sibling. Same mic? Analogue (XLR) and digital (USB) variants |
 | Audio-Technica BPHS1 | Amazon ~US$240, Adorama ~US$379 | Dynamic, cardioid, 40–20,000 Hz. Mic on 3-pin XLRM, headphones on 1/4". Split cable |
-| Audio-Technica BPHS1-CCA / BPHS2C | ~US$439 | Back-electret condenser, cardioid, 60–15,000 Hz, 45 mm drivers, mini-XLR to XLR. Check the exact model name |
+| Audio-Technica BPHS2C / BPHS2Ca (heard as "BPHS1-CCA") | ~US$439 | Back-electret condenser, cardioid, 60–15,000 Hz, 45 mm drivers, mini-XLR to XLR |
 | Audio-Technica BPHS2S-UT | Amazon | First **mono** broadcast headset seen. Good mic, boom doesn't extend |
-| Sony (heard as "izone H6") | Amazon ~US$150 | Model name unclear: identify it |
+| Sony (heard as "izone H6", probably INZONE H5) | Amazon ~US$150 | Gaming headset, no published mic response: excluded. Identification inferred |
 | Rode NTH-100M | Amazon ~US$175 | Rode's headset mic |
-| Sennheiser HMD 26 / HME 26 (heard as "506-902") | Amazon, Adorama | Dynamic, hypercardioid (HMD 26). HME 26-II is the cardioid condenser variant |
+| Sennheiser HMD 27 (article no. 506902), HMD 26-II / HME 26-II | Amazon, Adorama | Dynamic, hypercardioid (HMD 26). HME 26-II is the cardioid condenser variant |
 | Beyerdynamic MMX 300 | Amazon | Gaming-marketed. Check if it qualifies |
 | Beyerdynamic DT 290, DT 797 | broadcastdesign.co.il | Broadcast line |
 | AKG HSD 271, HSD 171 | broadcastdesign.co.il, EU distributor €363 | Sold as broadcast/video-production gear |
-| Shure (model not noted) | broadcastdesign.co.il | Identify it |
-| Yamaha HBH250M (name as heard) | ~US$180 | 3.5 mm. Check the model name |
+| Shure BRH440M / BRH441M / BRH50M | broadcastdesign.co.il | Dynamic; BRH44xM cardioid 50–15,000 Hz |
+| Yamaha HPH-250M (heard as "HBH250M") | ~US$180 | 3.5 mm. Yamaha publishes no mic pattern/response: out of category |
 | Hollyland | — | Sold mainly as intercom. Probably out of scope |
 | A Philips model | Amazon | Borderline, probably out |
 | EPOS, Logitech, budget brands | — | Not in this category, per the author |

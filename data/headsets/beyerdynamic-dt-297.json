@@ -1,0 +1,121 @@
+{
+  "model": "Beyerdynamic DT 297 PV MK II",
+  "manufacturer": "Beyerdynamic",
+  "variants": [
+    "DT 297 PV MK II 80 ohm (701467)",
+    "DT 297 PV MK II 250 ohm (721042)",
+    "DT 297 V.11 MK II 80 ohm with integrated pre-amp (700533)",
+    "DT 297 PV MK II LTD with limiter 80 ohm (490881) / 250 ohm (498114)",
+    "DT 287 PV MK II single-sided sibling"
+  ],
+  "in_category": true,
+  "category_note": "Back-electret condenser broadcast headset, fully published mic spec, cardioid, 40-20 kHz; one of the best fits in the survey.",
+  "mic": {
+    "element": "condenser (back-electret)",
+    "polar_pattern": "cardioid",
+    "frequency_response_hz": [
+      40,
+      20000
+    ],
+    "sensitivity": "5 mV/Pa open circuit at 1 kHz (5.5 mV at 5 cm)",
+    "max_spl_db": 132,
+    "impedance_ohm": 300,
+    "phantom_power": "12-48 V phantom, integrated phantom supply in the PV; V.11 has own pre-amp (6-56 mA)",
+    "onboard_dsp": "none published (passive analogue mic; no on-board DSP in spec sheet)",
+    "wideband": true
+  },
+  "connectivity": {
+    "termination": [
+      "Detachable single-sided cable, not included",
+      "K 190.40 XLR-3 male + 6.35 mm jack",
+      "K 190.41 XLR-5",
+      "K 190.28 XLR-4F",
+      "K 190.00 open ends",
+      "K 190.39 XLR-5 for V.11"
+    ],
+    "native_usb": false,
+    "usb_adc": {
+      "bit_depth": null,
+      "sample_rate_khz": null
+    },
+    "split_mic_headphone_cables": true,
+    "detachable_cable": true,
+    "dual_usb_and_xlr": false
+  },
+  "boom": {
+    "length_mm": 120,
+    "extendable": null,
+    "detachable": null,
+    "side_swappable": true
+  },
+  "headphones": {
+    "type": "closed circumaural",
+    "driver_mm": null,
+    "note": "10-30,000 Hz; 80 or 250 ohm; 240 g"
+  },
+  "price": [
+    {
+      "amount": 529.99,
+      "currency": "USD",
+      "seller": "B&H Photo (80 ohm 701467, in stock)",
+      "date": "2026-12-08"
+    },
+    {
+      "amount": 419.99,
+      "currency": "USD",
+      "seller": "B&H Photo (250 ohm 721042, in stock)",
+      "date": "2026-12-08"
+    },
+    {
+      "amount": 362,
+      "currency": "USD",
+      "seller": "Thomann US (250 ohm; shown on search snippet, undated)",
+      "date": "2026-12-08"
+    },
+    {
+      "amount": 398,
+      "currency": "EUR",
+      "seller": "Thomann International (250 ohm new, from B-stock page)",
+      "date": "2026-12-08"
+    }
+  ],
+  "notes": "Gooseneck length 120 mm (spec sheet), capsule 19 mm. S/N 62 dB, current approx. 3.5 mA. Mic optimum distance 5-10 cm per datasheet (IRT recommendation). Boom pivots, can be worn left or right. Extendable not stated. Gooseneck replaceability is stated in the DT 280/290 datasheet only; for the 297 boom.detachable is therefore null (unconfirmed).",
+  "sources": [
+    {
+      "url": "https://api.beyerdynamic.de/amfile/file/download/file/1607/",
+      "accessed": "2026-12-08",
+      "what": "DT 297 datasheet E8/297 (04.23)"
+    },
+    {
+      "url": "https://api.beyerdynamic.de/amfile/file/download/file/367/",
+      "accessed": "2026-12-08",
+      "what": "DT 287/297 datasheet with versions"
+    },
+    {
+      "url": "https://global.beyerdynamic.com/p/dt-297-pv",
+      "accessed": "2026-12-08",
+      "what": "beyerdynamic product page"
+    },
+    {
+      "url": "https://www.bhphotovideo.com/c/product/1863899-REG/beyerdynamic_701467_headset_with_cardiod_condenser.html",
+      "accessed": "2026-12-08",
+      "what": "B&H 80 ohm"
+    },
+    {
+      "url": "https://www.bhphotovideo.com/c/product/1863915-REG/beyerdynamic_721042_dt_297_pv_mkii.html",
+      "accessed": "2026-12-08",
+      "what": "B&H 250 ohm"
+    },
+    {
+      "url": "https://www.thomannmusic.com/beyerdynamic_dt297pv250_mk_ii.htm",
+      "accessed": "2026-12-08",
+      "what": "Thomann US"
+    },
+    {
+      "url": "https://www.thomann.de/intl/beyerdynamic_dt_297_pv_250_mkii_b_stock.htm",
+      "accessed": "2026-12-08",
+      "what": "Thomann EUR"
+    }
+  ],
+  "confidence": "confirmed (spec sheet)"
+}

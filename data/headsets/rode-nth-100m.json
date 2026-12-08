@@ -1,0 +1,59 @@
+{
+  "model": "Rode NTH-100M",
+  "manufacturer": "Rode",
+  "variants": [
+    "NTH-100M (headphones + NTH-Mic, black or white)",
+    "NTH-100 (headphones only, no mic)",
+    "NTH-Mic (standalone detachable boom mic, fits NTH-100 and NTH-50)",
+    "No USB variant found: Rode product page, datasheet and B&H list none (confirmed absence from those pages, not a proof of non-existence)"
+  ],
+  "in_category": true,
+  "category_note": "Rode markets it for media, broadcast, podcasting and streaming and publishes a mic datasheet (pattern, 20 Hz-20 kHz, SNR, max SPL). Analogue only, so there is no USB ADC and no DSP stage. Mic is omnidirectional, which is a poor fit for a noisy room but suits close-spoken capture.",
+  "mic": {
+    "element": "condenser (electret; datasheet says 'permanently polarized' with JFET impedance converter; B&H says electret-condenser)",
+    "polar_pattern": "omnidirectional",
+    "frequency_response_hz": [20, 20000],
+    "sensitivity": null,
+    "max_spl_db": 106,
+    "impedance_ohm": null,
+    "phantom_power": "plug-in power (bias) from the TRRS input; voltage not published",
+    "onboard_dsp": "none (inferred: passive analogue mic with JFET only, no digital stage)",
+    "wideband": true
+  },
+  "connectivity": {
+    "termination": [
+      "3.5 mm TRRS on 2.4 m detachable cable (headphone + mic)",
+      "splitter cable (separate mic and headphone 3.5 mm)",
+      "3.5 mm to 1/4 in adaptor",
+      "mic attaches to earcup via 3.5 mm bayonet-locking jack"
+    ],
+    "native_usb": false,
+    "usb_adc": {"bit_depth": null, "sample_rate_khz": null},
+    "split_mic_headphone_cables": true,
+    "detachable_cable": true,
+    "dual_usb_and_xlr": false
+  },
+  "boom": {
+    "length_mm": 123,
+    "extendable": false,
+    "detachable": true,
+    "side_swappable": null
+  },
+  "headphones": {"type": "closed stereo, circumaural, dynamic, 32 ohm, 5 Hz-35 kHz", "driver_mm": 40},
+  "price": [
+    {"amount": 175.12, "currency": "USD", "seller": "B&H Photo", "date": "2026-12-08"},
+    {"amount": 175.12, "currency": "USD", "seller": "Amazon.com (page snapshot dated 2026-11-29)", "date": "2026-12-08"},
+    {"amount": 150.12, "currency": "EUR", "seller": "Amazon.de (page snapshot dated 2026-12-04)", "date": "2026-12-08"},
+    {"amount": 69.00, "currency": "USD", "seller": "Rode US store (NTH-Mic alone)", "date": "2026-12-08"}
+  ],
+  "notes": "Mic length 123 mm is the whole NTH-Mic (datasheet); B&H calls it a 4.8 in boom. 'extendable: false' is inferred: no source describes an extension mechanism. Datasheet also gives mic SNR 67 dB and dynamic range 92 dB at max input. Mic sensitivity and impedance are not published. Rode's own NTH-Mic web page has an empty spec table; the numbers come from the PDF datasheet. One review (PC Gamer) and the search summary disagreed on cardioid vs omni; the datasheet says Omnidirectional and is used here. Launch price was reported as US$189 (Sound On Sound era, not re-verified).",
+  "sources": [
+    {"url": "https://edge.rode.com/pdf/products/1072/NTH-100M_DS_02.pdf", "accessed": "2026-12-08", "what": "manufacturer datasheet: NTH-Mic polar pattern, 20 Hz-20 kHz, SNR, max SPL, headphone specs, in-the-box"},
+    {"url": "https://rode.com/en-us/products/nth-mic", "accessed": "2026-12-08", "what": "manufacturer page: NTH-Mic US$69, condenser capsule, detachable locking connector (spec table empty)"},
+    {"url": "https://www.bhphotovideo.com/c/product/1736508-REG/rode_nth_100m_professional_closed_back_over_ear.html", "accessed": "2026-12-08", "what": "retailer: price US$175.12, omni electret-condenser"},
+    {"url": "https://www.bhphotovideo.com/c/product/1736509-REG/rode_nth_mic_detachable_boom_microphone.html", "accessed": "2026-12-08", "what": "retailer: 4.8 in boom, omni, TRRS jack, splitter + 8 ft cable"},
+    {"url": "https://www.amazon.com/Rode-NTH-100M-Professional-Over-Ear-Microphone/dp/B0BLGQFGJR", "accessed": "2026-12-08", "what": "Amazon.com price US$175.12"},
+    {"url": "https://www.amazon.de/R%C3%98DE-NTH-100M-Professional-Broadcasting-Podcasting-black/dp/B0BLGQFGJR", "accessed": "2026-12-08", "what": "Amazon.de price EUR 150.12"}
+  ],
+  "confidence": "confirmed (manufacturer datasheet) for mic pattern/response/SPL; partial overall (sensitivity, impedance, bias voltage unpublished)"
+}

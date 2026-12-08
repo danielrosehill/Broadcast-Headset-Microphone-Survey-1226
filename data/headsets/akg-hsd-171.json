@@ -1,0 +1,80 @@
+{
+  "model": "AKG HSD 171",
+  "manufacturer": "AKG",
+  "variants": [
+    "HSD 171 (stereo, on-ear)"
+  ],
+  "in_category": true,
+  "category_note": "Publishes mic element, pattern, frequency range, sensitivity, max SPL and noise on a manufacturer spec table; sold for broadcast/commentary. Fits the category.",
+  "mic": {
+    "element": "dynamic",
+    "polar_pattern": "hypercardioid",
+    "frequency_response_hz": [
+      60,
+      17000
+    ],
+    "sensitivity": "1 mV/Pa (-60 dBV)",
+    "max_spl_db": "124 dB (1% THD) / 128 dB (3% THD)",
+    "impedance_ohm": "<=600 (recommended load >=2000)",
+    "phantom_power": "none (passive dynamic)",
+    "onboard_dsp": "none (analogue; only auto-mute microswitch on boom)",
+    "wideband": true,
+    "equivalent_noise_dba": 15
+  },
+  "connectivity": {
+    "termination": [
+      "6-pin mini XLR (headset end, locking)",
+      "3-pin XLR male (mic)",
+      "1/4in TRS (headphones)"
+    ],
+    "native_usb": false,
+    "usb_adc": {
+      "bit_depth": null,
+      "sample_rate_khz": null
+    },
+    "split_mic_headphone_cables": true,
+    "detachable_cable": true,
+    "dual_usb_and_xlr": false
+  },
+  "boom": {
+    "length_mm": null,
+    "extendable": null,
+    "detachable": null,
+    "side_swappable": true,
+    "notes": "Flexible gooseneck-style boom with shock-mounted transducer, swivels 270 degrees for left or right side; auto-mutes when raised (noiseless microswitch). Boom length not published in any source checked; whether it extends is not stated (null)."
+  },
+  "headphones": {
+    "type": "closed-back, supraaural (on-ear), stereo",
+    "driver_mm": null,
+    "impedance_ohm": 55,
+    "sensitivity": "94 dB SPL/mW",
+    "frequency_range_hz": [
+      18,
+      26000
+    ],
+    "weight_g": 255
+  },
+  "price": [
+    {
+      "amount": 470,
+      "currency": "USD",
+      "seller": "SHI (MSRP only, from search-result snippet; page returned HTTP 403)",
+      "date": "2026-12-08",
+      "stock": "unknown; Connection.com lists temporarily out of stock (search snippet)"
+    }
+  ],
+  "notes": "Cable: brochure lists a 3 m (10 ft) separable coiled cable (2 x 3-conductor, 6-pin mini XLR to 3-pin XLR + 1/4in TRS) in the system spec, but Thomann and Dale list the headset 'cable not included' (sold as a separate cable, e.g. Thomann article 260783/260784) - check the SKU. Headphone driver diameter not published. Brochure dated 09/2005-era print code; Harman support pages returned HTTP 403 so current Harman spec page was not read. Retail listings conflicting figures (e.g. Reverb mixing headphone 16-28000 Hz into mic) were ignored in favour of the brochure. No newer AKG broadcast headset found (searches 2026-12-08); AKG's 2026 releases were C-Series studio mics. Studiospares lists an HSC171 MKII as discontinued. No verified live retail price found; the only figure is an MSRP seen in a search snippet.",
+  "sources": [
+    {
+      "url": "https://archive.org/download/manualsonline-id-f737147a-d837-3cc4-05b4-c1c7741721a4/f737147a-d837-3cc4-05b4-c1c7741721a4.pdf",
+      "accessed": "2026-12-08",
+      "what": "AKG Professional Headsets HSC/HSD brochure (PROA 1538, 09/05); manufacturer spec table, via archive.org mirror of manualsonline copy. Covers mic, headphone, connector, cable, weight. Boom length not given"
+    },
+    {
+      "url": "https://www.shi.com/product/35877062/AKG-HSD171-Headset",
+      "accessed": "2026-12-08",
+      "what": "MSRP $470 (search snippet; not fetched)"
+    }
+  ],
+  "confidence": "confirmed (spec sheet) for mic/connectivity; boom length unpublished"
+}

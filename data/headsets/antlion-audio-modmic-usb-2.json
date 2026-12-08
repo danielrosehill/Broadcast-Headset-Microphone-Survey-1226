@@ -1,0 +1,107 @@
+{
+  "model": "Antlion Audio ModMic USB 2 (GDL-2500)",
+  "manufacturer": "Antlion Audio",
+  "variants": [
+    "ModMic USB 2: native USB, single uni-directional capsule (this file)",
+    "ModMic USB (original): dual capsule omni/uni switch, 16-bit/48 kHz; omni 50 Hz-20 kHz, uni 100 Hz-10 kHz per Antlion page; superseded, still listed as 'renewed' stock",
+    "ModMic Uni 2+: analogue 3.5 mm, US$64.95",
+    "ModMic Wireless: 2.4 GHz, US$149.95"
+  ],
+  "in_category": false,
+  "category_note": "Not a headset: an add-on boom mic that clips (adhesive base + magnetic clasp) onto any headphones, so it is a head-worn mic with native USB. Included because it is the only native-USB head-worn mic found with a published sensitivity/SPL/SNR and no stated DSP, and it lets the author pair it with headphones of choice. Mic frequency response is NOT published for the USB 2.",
+  "mic": {
+    "element": "condenser (Micro Center listing; Antlion page does not name the element)",
+    "polar_pattern": "unidirectional (cardioid)",
+    "frequency_response_hz": null,
+    "sensitivity": "-36 dB +/-3 dB",
+    "max_spl_db": 110,
+    "impedance_ohm": 2200,
+    "phantom_power": "none (USB powered; capsule operating voltage 1-10 Vdc, 3.0 Vdc standard)",
+    "onboard_dsp": null,
+    "wideband": null
+  },
+  "connectivity": {
+    "termination": [
+      "USB-A plug, 2 m cable",
+      "USB-A to USB-C adapter in box"
+    ],
+    "native_usb": true,
+    "usb_adc": {
+      "bit_depth": 16,
+      "sample_rate_khz": 48
+    },
+    "split_mic_headphone_cables": false,
+    "detachable_cable": null,
+    "dual_usb_and_xlr": false
+  },
+  "boom": {
+    "length_mm": null,
+    "extendable": null,
+    "detachable": true,
+    "side_swappable": null
+  },
+  "headphones": {
+    "type": "none (mic only; use your own headphones)",
+    "driver_mm": null
+  },
+  "price": [
+    {
+      "amount": 99.95,
+      "currency": "USD",
+      "seller": "Amazon.com (page snapshot 2026-12-03)",
+      "date": "2026-12-08"
+    },
+    {
+      "amount": 99.99,
+      "currency": "USD",
+      "seller": "Micro Center",
+      "date": "2026-12-08"
+    },
+    {
+      "amount": 99.95,
+      "currency": "USD",
+      "seller": "Antlion Audio collection page",
+      "date": "2026-12-08"
+    },
+    {
+      "amount": 79.96,
+      "currency": "USD",
+      "seller": "Antlion Audio per third-party gamingmics.com, checked 2026-11-30 (conflicts with the US$99.95 list; unresolved, possibly a sale)",
+      "date": "2026-12-08"
+    }
+  ],
+  "notes": "ADC: 16-bit, max 48 kHz, dynamic range 96 dB, THD+N -89 to -96 dB (Antlion). SNR 67 dB typ (Antlion lists both 70 and 67 typ in the same table; 67 used by Micro Center). Not compatible with Xbox. Whether the ADC chip applies any DSP is not stated. Boom length and flexibility are not published. 16-bit/48 kHz is lower than the AT STS-USB models (24-bit/96 kHz) but adequate for 24 kHz bandwidth ASR/TTS corpora if the mic response is flat, which is unpublished.",
+  "sources": [
+    {
+      "url": "https://antlionaudio.com/products/modmic-usb-2",
+      "accessed": "2026-12-08",
+      "what": "manufacturer spec: pattern, sensitivity, SPL, ADC, USB-A + USB-C adapter"
+    },
+    {
+      "url": "https://antlionaudio.com/collections/microphones/mod-mic",
+      "accessed": "2026-12-08",
+      "what": "manufacturer comparison table with prices"
+    },
+    {
+      "url": "https://www.microcenter.com/product/684011/antlion-audio-modmic-usb-2-attachable-noise-cancelling-microphone",
+      "accessed": "2026-12-08",
+      "what": "retailer: condenser, US$99.99, SNR 67 dB, impedance 2.2 kOhm"
+    },
+    {
+      "url": "https://www.amazon.com/ModMic-Attachable-Gaming-Microphone-Headphones/dp/B0D4RGKMGR",
+      "accessed": "2026-12-08",
+      "what": "Amazon.com US$99.95"
+    },
+    {
+      "url": "https://gamingmics.com/attachable/modmic-usb-2",
+      "accessed": "2026-12-08",
+      "what": "third-party: US$79.96 maker price checked 2026-11-30; attachment method"
+    },
+    {
+      "url": "https://AntlionAudio.com/products/modmic-usb",
+      "accessed": "2026-12-08",
+      "what": "original ModMic USB spec incl. omni 50 Hz-20 kHz and uni 100 Hz-10 kHz"
+    }
+  ],
+  "confidence": "partial (manufacturer page; frequency response, DSP, boom length unpublished)"
+}

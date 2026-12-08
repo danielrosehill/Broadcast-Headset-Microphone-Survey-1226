@@ -1,0 +1,93 @@
+{
+  "model": "Sennheiser HMDC 27",
+  "manufacturer": "Sennheiser",
+  "variants": [
+    "HMDC 27 (506978 old EOL / 700324 B&H), includes CABLE-II-X3K1 per SP_1235 (B&H says no cable)"
+  ],
+  "in_category": true,
+  "category_note": "Top-of-line ANC broadcast headset; same BMD 434 dynamic mic as HMD 27.",
+  "mic": {
+    "element": "dynamic (BMD 434)",
+    "polar_pattern": "hyper-cardioid",
+    "frequency_response_hz": [
+      40,
+      18000
+    ],
+    "sensitivity": "0.5 mV/Pa at 1 kHz",
+    "max_spl_db": null,
+    "impedance_ohm": 300,
+    "phantom_power": "P48 phantom (12-48 V, <=10 mA) powers the NoiseGard ANC, not the dynamic mic",
+    "onboard_dsp": "none published (passive analogue mic; no on-board DSP in spec sheet)",
+    "wideband": true
+  },
+  "connectivity": {
+    "termination": [
+      "CABLE-II-X3K1-GOLD: XLR-3 male (mic) + 6.3 mm TRS (headphones)",
+      "CABLE-II-X4F (XLR-4F)",
+      "CABLE-II-X5 (XLR-5M)",
+      "CABLE-II-6 / CABLE-II-8 (open ends)"
+    ],
+    "native_usb": false,
+    "usb_adc": {
+      "bit_depth": null,
+      "sample_rate_khz": null
+    },
+    "split_mic_headphone_cables": true,
+    "detachable_cable": true,
+    "dual_usb_and_xlr": false
+  },
+  "boom": {
+    "length_mm": null,
+    "extendable": null,
+    "detachable": null,
+    "side_swappable": true
+  },
+  "headphones": {
+    "type": "closed circumaural with ANR (15 dB additional)",
+    "driver_mm": null,
+    "note": "600 ohm ANR on / 200 ohm off; ~240 g"
+  },
+  "price": [
+    {
+      "amount": 649,
+      "currency": "USD",
+      "seller": "B&H Photo (700324, in stock)",
+      "date": "2026-12-08"
+    },
+    {
+      "amount": 649,
+      "currency": "EUR",
+      "seller": "Thomann via AudioFu aggregator; secondary",
+      "date": "2026-12-08"
+    }
+  ],
+  "notes": "Spec sheet says 'modular concept of different cables and boom arms'; boom length not published. Two spec revisions disagree on headphone data (SP_1235: 8 Hz-18 kHz, quick guide 03/2024: 4-21 kHz) but agree on mic data. Article numbers: old 506899/506902/506978 are EOL on sennheiser.com; B&H sells HME 27 as 700323 and HMDC 27 as 700324 (2024 relaunch). Boom length and extendability are not published in any Sennheiser source found (no telescoping boom is mentioned); recorded null, not false. Sennheiser's own 'HMDC 27 (EOL)' page lists 506978 as no longer purchasable.",
+  "sources": [
+    {
+      "url": "https://assets.sennheiser.com/download/assets/SP_1235_v1.0_HMx_27_Product_Specification_EN.pdf/aeab16d2e7ba11f088db768ee8e97aea",
+      "accessed": "2026-12-08",
+      "what": "Sennheiser HME/HMD/HMDC 27 product specification SP_1235 v1.0 (article numbers, mic specs)"
+    },
+    {
+      "url": "https://assets.sennheiser.com/download/assets/HME_D_DC+27_Quick+Guide_03_2024.pdf/aab8bd7ee7cc11f0804fbeb43c66122a?attachment=true",
+      "accessed": "2026-12-08",
+      "what": "Sennheiser 27 series quick guide 03/2024 (mic specs, cables; headphone figures differ from SP_1235)"
+    },
+    {
+      "url": "https://assets.sennheiser.com/download/assets/Broadcast_headsets_HMS_27_Overview_cable_compatibility_1.pdf/056187bee7b511f0804fbeb43c66122a",
+      "accessed": "2026-12-08",
+      "what": "Sennheiser 27 series cable compatibility (Sep 2021)"
+    },
+    {
+      "url": "https://www.bhphotovideo.com/c/product/1821477-REG/sennheiser_700324_hmdc_27_headset.html",
+      "accessed": "2026-12-08",
+      "what": "B&H price"
+    },
+    {
+      "url": "https://www.sennheiser.com/en-us/catalog/products/microphones/hmdc-27/hmdc-27-eol-506978",
+      "accessed": "2026-12-08",
+      "what": "Sennheiser EOL page"
+    }
+  ],
+  "confidence": "confirmed (spec sheet)"
+}
