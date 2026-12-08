@@ -13,7 +13,7 @@ Full detail and sources: `docs/analysis-technology.md`. *[SS]* = the figure was 
   if v.len() == 0 { np } else { [#calc.round(calc.min(..v), digits: 2)–#calc.round(calc.max(..v), digits: 2)] }
 }
 #table(
-  columns: (auto, 1fr, auto, auto, auto), stroke: none, inset: (x: 4pt, y: 3pt),
+  columns: (5.5cm, 1fr, auto, auto, auto), stroke: none, inset: (x: 4pt, y: 3pt),
   fill: (x, y) => if y > 0 and calc.even(y) { luma(246) },
   table.hline(stroke: 0.6pt),
   table.header(..([Family], [Typical use, strengths and weaknesses], [Models here], [Sens. mV/Pa], [Top end (Hz)]).map(c => text(weight: "bold", size: 8pt, c))),

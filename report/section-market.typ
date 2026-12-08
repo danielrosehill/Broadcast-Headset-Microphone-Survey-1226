@@ -49,7 +49,7 @@ Live streaming and creators are growing fastest. Sports commentary is mature, an
   ..yrs.map(y => {
     let ms = models.filter(m => m.intro_year == y)
     (text(8.5pt, str(y)),
-     [#box(width: ms.len() / maxn * 5cm, height: 7pt, fill: rgb("#1a5fb4"), radius: 1pt) #h(4pt) #text(7.5pt, ms.map(m => short(m)).join(", "))])
+     [#box(width: ms.len() / maxn * 3.5cm, height: 7pt, fill: rgb("#1a5fb4"), radius: 1pt) #h(4pt) #text(7.5pt, ms.map(m => short(m)).join(", "))])
   }).flatten()
 )
 #text(8pt)[#models.filter(m => m.intro_year == none).len() models have no known introduction year. Several years are inferred; see the by-manufacturer tables.]
